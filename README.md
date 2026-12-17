@@ -1,7 +1,14 @@
 # PLDC Learning Hub – Mã nguồn và hướng dẫn triển khai
 
 Website ôn tập môn Pháp luật Việt Nam đại cương (SP1007) – HCMUT.
-Bản đang chạy sẵn: liên kết Claude Artifact mà bạn đã nhận (có thể chia sẻ công khai từ menu Share).
+**Website đang chạy:** https://hoangtrung1702ut-design.github.io/pldc-learning-hub/
+
+Triển khai hiện tại:
+- **Hosting:** GitHub Pages (miễn phí). Mỗi lần đẩy thay đổi lên nhánh `main`, workflow `.github/workflows/pages.yml` tự đưa thư mục `site/` lên lại trong khoảng 1 phút.
+- **Tài khoản & tiến độ:** Supabase dự án `pldc-learning-hub` (gói Free, vùng Singapore). Bảng `public.progress` bật Row Level Security – mỗi người chỉ đọc/ghi được dữ liệu của chính mình. Đăng ký không cần xác nhận email; Site URL đã đặt về địa chỉ trên.
+- `site/config.js` chỉ chứa URL và khóa **anon (công khai)**. Không có khóa service_role nào trong kho mã.
+- `pages.json` (văn bản bài giảng dùng để kiểm tra trích dẫn) **không** được đưa lên kho công khai; `build.py` tự bỏ qua bước kiểm tra trang khi thiếu tệp này.
+- Nếu một lần triển khai báo lỗi tạm thời, vào tab **Actions** của kho → chọn lần chạy → **Re-run all jobs**.
 
 ## 1. Cấu trúc thư mục
 
