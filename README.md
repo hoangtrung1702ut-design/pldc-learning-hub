@@ -1,0 +1,98 @@
+# PLDC Learning Hub – Mã nguồn và hướng dẫn triển khai
+
+Website ôn tập môn Pháp luật Việt Nam đại cương (SP1007) – HCMUT.
+Bản đang chạy sẵn: liên kết Claude Artifact mà bạn đã nhận (có thể chia sẻ công khai từ menu Share).
+
+## 1. Cấu trúc thư mục
+
+```
+site/                 ← toàn bộ website (đưa thư mục này lên Vercel)
+  index.html          giao diện + logic (HTML/CSS/JS thuần, không cần build)
+  bank.json           ngân hàng câu hỏi đã dựng (sinh ra từ bank/ bằng build.py)
+  config.js           cấu hình Supabase (để trống = chế độ khách)
+bank/                 ngân hàng câu hỏi gốc, tách theo chương (sửa ở đây)
+  ch1.json ch2.json ch3a.json ch3b.json ch4.json ch5a.json ch5b.json
+build.py              kiểm tra dữ liệu + dựng site/bank.json + báo cáo
+supabase_schema.sql   bảng lưu tiến độ + chính sách bảo mật (RLS)
+INVENTORY.md          báo cáo kiểm kê ngân hàng câu hỏi
+review_list.txt       danh sách câu cần kiểm tra thủ công
+```
+
+## 2. Ba cách lưu tiến độ (tự động chọn)
+
+| Cách | Khi nào | Dữ liệu |
+|---|---|---|
+| Chế độ khách | Luôn có, không cần đăng ký | Lưu trong trình duyệt đang dùng |
+| Tài khoản Claude | Mở qua link Claude Artifact khi đã đăng nhập Claude | Lưu riêng tư theo tài khoản, đồng bộ nhiều thiết bị |
+| Supabase | Bản tự triển khai trên Vercel, đã điền `config.js` | Đăng ký/đăng nhập email, lưu trên máy chủ, RLS chặn truy cập chéo |
+
+Khi đăng nhập, dữ liệu khách đang có được gộp vào tài khoản.
+
+## 3. Thiết lập cơ sở dữ liệu Supabase (miễn phí)
+
+1. Vào https://supabase.com → **New project** (chọn region Singapore cho nhanh).
+2. **SQL Editor → New query**, dán toàn bộ `supabase_schema.sql` → **Run**.
+3. **Authentication → Sign In / Providers → Email**: bật Email. Muốn bạn bè đăng ký xong dùng ngay thì tắt *Confirm email*; nếu bật, họ phải bấm link xác nhận trong email.
+4. **Authentication → URL Configuration**: đặt *Site URL* là địa chỉ Vercel của bạn (sau bước 4).
+5. **Project Settings → API**: sao chép *Project URL* và khóa *anon public* (hoặc *publishable*).
+
+## 4. Cấu hình môi trường
+
+Mở `site/config.js` và điền:
+
+```js
+window.PLDC_CONFIG = {
+  supabaseUrl: "https://xxxx.supabase.co",
+  supabaseAnonKey: "eyJhbGciOi..."   // khóa anon/publishable – được phép để công khai
+};
+```
+
+Khóa anon được thiết kế để nằm ở phía trình duyệt; an toàn là nhờ RLS trong `supabase_schema.sql`. **Không bao giờ** dán khóa `service_role` vào đây.
+
+## 5. Đưa website lên Internet (Vercel)
+
+Cách nhanh nhất (không cần cài gì):
+1. Tạo kho GitHub mới, tải toàn bộ thư mục dự án lên.
+2. Vào https://vercel.com → **Add New → Project** → chọn kho vừa tạo.
+3. *Framework Preset*: **Other**; *Root Directory*: `site`; không có lệnh build.
+4. **Deploy** → nhận đường dẫn dạng `https://pldc-learning-hub.vercel.app`.
+5. Quay lại Supabase bước 3.4 để điền Site URL.
+
+Mỗi lần bạn đẩy thay đổi lên GitHub, Vercel tự triển khai lại. Có thể dùng Netlify, Cloudflare Pages hoặc GitHub Pages tương tự (chỉ là website tĩnh).
+
+Chạy thử trên máy: `cd site && python -m http.server 8000` rồi mở http://localhost:8000 (không mở trực tiếp file index.html vì trình duyệt chặn tải bank.json).
+
+## 6. Bổ sung hoặc sửa câu hỏi
+
+1. Mở file chương tương ứng trong `bank/` và thêm một đối tượng:
+
+```json
+{"id":"D86","ch":3,"tp":"Thừa kế theo pháp luật","ty":"mcq","d":2,
+ "q":"Nội dung câu hỏi (giữ nguyên văn đề gốc)",
+ "o":["Phương án A","Phương án B","Phương án C","Phương án D"],
+ "a":1,
+ "st":"v",
+ "nt":"Ghi chú kiểm chứng (nếu có)",
+ "srcAns":"Đáp án theo tài liệu đề thi (nếu đề có đáp án)",
+ "e":"Giải thích bản chất kiến thức và vì sao đáp án đúng",
+ "s":["Bước 1…","Bước 2…"],
+ "w":["Lý do phương án A sai/đúng","…","…","…"],
+ "k":"Kiến thức trọng tâm cần nhớ",
+ "law":"Điều … BLDS 2015",
+ "ref":[["TK",29],["TK",40]],
+ "cur":"Ghi chú quy định hiện hành nếu luật đã thay đổi (không bắt buộc)"}
+```
+
+   - `ty`: `mcq` (trắc nghiệm), `tf` (Đúng/Sai, `o` = `["Đúng","Sai"]`), `essay` (tự luận – dùng `model` thay cho `o`, `a`, `w`).
+   - `st`: `v` đã kiểm chứng, `r` cần kiểm tra lại, `old` đáp án theo luật cũ.
+   - `d`: 1 nhớ, 2 hiểu, 3 vận dụng.
+   - `ref`: mã tài liệu bài giảng + số trang/slide: `SL1` (slide Chương 1), `PL` (Chương_1_p2.pdf), `DS1` (Chương_3_P1.pdf), `TK` (Chương_3_P2.pdf – thừa kế), `DL` (slide đòi lại tài sản), `LD` (Chương 4 lao động), `HS` (Chương_2.pdf – luật hình sự), `SL5` (slide Chương 5).
+2. Thêm câu vào một đề/bộ trong `build.py` (danh sách `EXAMS`). Một câu xuất hiện ở nhiều đề chỉ khai báo một lần; nếu đề khác xáo phương án, khai báo `perm` (thứ tự phương án hiển thị) và `ot` (chữ khác bản gốc) cho đề đó.
+3. Chạy `python build.py`. Script dừng và báo lỗi nếu thiếu trường, sai chỉ số đáp án, sai hoán vị, trang tài liệu không tồn tại hoặc câu chưa thuộc đề nào. (Kiểm tra trang tài liệu cần file `pages.json` – mục lục trang bài giảng; nếu không có, xóa đoạn kiểm tra `ref` trong build.py.)
+4. Đưa `site/bank.json` mới lên (Vercel tự cập nhật). Tiến độ người dùng giữ nguyên vì được lưu theo mã câu.
+
+**Không đổi mã `id` của câu đã có** – tiến độ của người dùng gắn với mã này.
+
+## 7. Phím tắt khi làm bài
+
+A–E (hoặc 1–5) chọn đáp án · ← → chuyển câu · F đánh dấu · H ẩn/hiện giải thích.
