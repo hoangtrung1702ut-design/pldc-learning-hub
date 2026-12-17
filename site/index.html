@@ -387,7 +387,7 @@ function submitExam(force){const left=SS.ids.filter(id=>SS.ans[id]==null).length
  S.exams[SS.exam]={t:Date.now(),c,n,score};S.hist.push({t:Date.now(),label:SS.label,mode:'exam',n,c,dur:Math.round((SS.end-SS.start)/1000)});S.resume=null;save();location.hash='#result';route()}
 V.result=()=>{if(!SS||!SS.res)return `<div class="card empty"><h2>Chưa có kết quả</h2><a class="btn pri" href="#exams">Luyện đề</a></div>`;
  const {c,n,score}=SS.res;const un=SS.ids.filter(id=>SS.ans[id]==null).length,w=n-c-un;const dur=(SS.end-SS.start)/1000;
- return `<h1 class="pg">Kết quả: ${esc(SS.label)}</h1><div class="grid g3"><div class="card"><div class="kpi" style="color:var(--navy)">${score}/10</div><span class="mute">Tổng điểm</span></div>
+ return `<h1 class="pg">Kết quả: ${esc(SS.label)}</h1><div class="grid g3"><div class="card"><div class="kpi" style="color:light-dark(#0f2a5f,#9cc3f5)">${score}/10</div><span class="mute">Tổng điểm</span></div>
  <div class="card"><div class="kpi">${pct(c,n)}%</div><span class="mute">Tỷ lệ chính xác</span></div><div class="card"><div class="kpi">${fmtT(dur)}</div><span class="mute">Thời gian hoàn thành</span></div></div>
  <div class="card sec"><div class="row" style="gap:24px"><span><b style="color:var(--ok);font-size:22px">${c}</b> câu đúng</span><span><b style="color:var(--bad);font-size:22px">${w}</b> câu sai</span><span><b style="font-size:22px">${un}</b> câu chưa trả lời</span></div>
  <div class="bar g" style="margin-top:10px"><i style="width:${pct(c,n)}%"></i></div></div>
