@@ -10,6 +10,21 @@ Triển khai hiện tại:
 - `pages.json` (văn bản bài giảng dùng để kiểm tra trích dẫn) **không** được đưa lên kho công khai; `build.py` tự bỏ qua bước kiểm tra trang khi thiếu tệp này.
 - Nếu một lần triển khai báo lỗi tạm thời, vào tab **Actions** của kho → chọn lần chạy → **Re-run all jobs**.
 
+## Kiểm thử tự động
+
+```bash
+pip install playwright && playwright install chromium   # một lần
+python3 test/e2e.py                                      # chạy 52 kiểm tra (Supabase được giả lập, không chạm dữ liệu thật)
+```
+
+Bộ kiểm thử bao gồm: tiếp tục lượt đang làm dở (kể cả câu tự luận), tải lại trang, chuyển chương, sổ tay câu sai, luyện đề (đồng hồ, nộp bài, hết giờ tự nộp), đồng bộ số liệu giữa các trang, hiển thị cả 195 câu, dữ liệu phiên hỏng, mất kết nối máy chủ, giao diện di động. Nếu máy dùng Chrome cài sẵn, sửa `executable_path` trong `test/e2e.py`.
+
+## Quy tắc dữ liệu tiến độ
+
+- Mọi trang (trang chủ, thống kê, sổ tay, ôn chương) đọc cùng một nguồn: đối tượng tiến độ `S` (lưu ở `localStorage` khóa `pldc.v1`, và bảng `public.progress` khi đăng nhập).
+- Một câu sai rời sổ tay khi trả lời đúng **2 lần liên tiếp**, khi bấm “Đã nắm vững”, hoặc khi xóa khỏi danh sách.
+- Lượt đang làm dở được lưu kèm thời điểm thay đổi (`rt`); khi gộp dữ liệu giữa máy và tài khoản, lượt mới hơn được giữ.
+
 ## 1. Cấu trúc thư mục
 
 ```
