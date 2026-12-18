@@ -173,7 +173,7 @@ function toast(m){const t=document.createElement('div');t.className='toast';t.te
 
 /* ---------- state & storage ---------- */
 const KEY='pldc.v1';
-const blank=()=>({v:1,q:{},hist:[],days:{},resume:null,prefs:{hideExp:false,shuffle:false},exams:{}});
+const blank=()=>({v:1,q:{},hist:[],days:{},resume:null,rt:0,prefs:{hideExp:false,shuffle:false},exams:{}});
 let S=blank();
 function loadLocal(){try{const x=JSON.parse(localStorage.getItem(KEY)||'null');if(x&&x.v===1)return Object.assign(blank(),x)}catch(e){}return null}
 function saveLocal(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
@@ -184,12 +184,17 @@ function merge(a,b){ // giữ dữ liệu nhiều hơn / mới hơn cho từng c
   r.hist.sort((x,y)=>x.t-y.t);r.hist=r.hist.slice(-150);
   r.days=Object.assign({},a.days);for(const [k,v] of Object.entries(b.days||{})){const o=r.days[k];if(!o||v.n>o.n)r.days[k]=v}
   r.exams=Object.assign({},b.exams,a.exams);
-  if(!r.resume&&b.resume)r.resume=b.resume;
+  const ra=a.rt||(a.resume&&(a.resume.upd||a.resume.start))||0,rb=b.rt||(b.resume&&(b.resume.upd||b.resume.start))||0;
+  if(rb>=ra){r.resume=b.resume||null;r.rt=b.rt||rb}else{r.resume=a.resume||null;r.rt=a.rt||ra}
+  r.resume=cleanSession(r.resume);
   return r}
 let remote=null,saveT=null,saving=false,dirty=false;
 function save(){saveLocal();if(!remote)return;dirty=true;clearTimeout(saveT);saveT=setTimeout(flush,1200)}
-async function flush(){if(!remote||saving||!dirty)return;saving=true;dirty=false;try{await remote.put(S)}catch(e){console.warn(e);dirty=true}saving=false;if(dirty)saveT=setTimeout(flush,3000)}
+async function flush(){if(!remote||saving||!dirty)return;saving=true;dirty=false;
+ try{await Promise.race([remote.put(S),new Promise((_,rej)=>setTimeout(()=>rej(new Error('Hết thời gian chờ lưu')),15000))])}catch(e){console.warn('Lưu lên máy chủ thất bại',e);dirty=true}
+ saving=false;if(dirty)saveT=setTimeout(flush,5000)}
 addEventListener('pagehide',()=>{saveLocal()});
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden'){saveLocal();if(dirty){clearTimeout(saveT);flush()}}});
 
 /* Adapter 1: tài khoản Claude (khi mở qua liên kết chia sẻ) – dữ liệu riêng tư theo từng người */
 async function tryClaude(){
@@ -203,7 +208,7 @@ async function tryClaude(){
   remote={put:s=>ref.set(JSON.parse(JSON.stringify(s)))};
   let name='';try{const me=await u.me();name=me?.name||''}catch(e){}
   user={mode:'claude',label:name?('Đã đồng bộ: '+name):'Đã đồng bộ tài khoản'};
-  saveLocal();dirty=true;flush();return true}
+  syncSession();saveLocal();dirty=true;flush();return true}
 
 /* Adapter 2: Supabase (khi tự triển khai, cấu hình trong config.js) */
 let sb=null;
@@ -214,14 +219,14 @@ async function trySupabase(){
   user={mode:'sb-guest',label:'Chế độ khách · Đăng nhập'};
   const {data}=await sb.auth.getSession();
   if(data.session)await sbAttach(data.session.user);
-  sb.auth.onAuthStateChange((ev,ses)=>{if(ev==='SIGNED_IN'&&ses&&user.mode!=='sb')sbAttach(ses.user).then(route);if(ev==='SIGNED_OUT'){remote=null;user={mode:'sb-guest',label:'Chế độ khách · Đăng nhập'};S=blank();saveLocal();route()}});
+  sb.auth.onAuthStateChange((ev,ses)=>{if(ev==='SIGNED_IN'&&ses&&user.mode!=='sb')sbAttach(ses.user).then(route);if(ev==='SIGNED_OUT'){remote=null;user={mode:'sb-guest',label:'Chế độ khách · Đăng nhập'};S=blank();SS=null;saveLocal();route()}});
   return true}
 async function sbAttach(u){
   const {data,error}=await sb.from('progress').select('data').eq('user_id',u.id).maybeSingle();
-  if(error){toast('Không đọc được dữ liệu tài khoản');return}
+  if(error){console.warn('Đọc tiến độ tài khoản thất bại',error);toast('Không đọc được dữ liệu tài khoản – đang dùng dữ liệu trên máy này');return}
   if(data&&data.data&&data.data.v===1)S=merge(Object.assign(blank(),data.data),S);
   remote={put:async s=>{const {error}=await sb.from('progress').upsert({user_id:u.id,data:s,updated_at:new Date().toISOString()});if(error)throw error}};
-  user={mode:'sb',label:'Tài khoản: '+u.email,email:u.email};saveLocal();dirty=true;flush()}
+  user={mode:'sb',label:'Tài khoản: '+u.email,email:u.email};syncSession();saveLocal();dirty=true;flush()}
 
 /* ---------- dữ liệu ---------- */
 async function loadBank(){
@@ -242,23 +247,47 @@ function srcText(q){return q.src.map(s=>EX[s.exam].name+' – câu '+s.no+(s.pag
 function refText(q){if(!q.ref.length)return 'Nội dung này không có trong các slide đã cung cấp – căn cứ trực tiếp vào điều luật.';const g={};for(const [d,p] of q.ref)(g[d]=g[d]||[]).push(p);return Object.entries(g).map(([d,ps])=>D.docs[d].name+', '+D.docs[d].unit+' '+ps.join(', ')).join('; ')}
 
 /* ---------- ghi nhận kết quả ---------- */
-function record(q,ok){
+const MASTER=2; // số lần đúng liên tiếp để một câu sai được coi là đã nắm vững
+function record(q,ok,quiet){
   const p=Object.assign({n:0,c:0},S.q[q.id]);p.n++;if(ok)p.c++;p.last=ok?1:0;p.t=Date.now();
-  if(!ok){p.wr=true;p.m=false}
+  if(!ok){p.wr=true;p.m=false;p.sk=0}
+  else if(p.wr&&!p.m){p.sk=(p.sk||0)+1;if(p.sk>=MASTER){p.m=true;if(!quiet)toast('Đúng '+MASTER+' lần liên tiếp – câu này chuyển sang “đã nắm vững”')}}
   S.q[q.id]=p;const d=today();const x=S.days[d]||{n:0,c:0};x.n++;if(ok)x.c++;S.days[d]=x;save()}
 
 /* ---------- phiên làm bài ---------- */
 let SS=null,tick=null;
-function newSession(o){
-  const ids=o.ids.filter(id=>QM[id]);if(!ids.length){toast('Không có câu hỏi phù hợp');return}
+/* Chuẩn hóa một phiên đọc từ bộ nhớ (localStorage/máy chủ): bỏ ID không còn trong ngân hàng, bổ sung trường thiếu, giới hạn vị trí câu. */
+function cleanSession(x){
+  if(!x||typeof x!=='object'||!Array.isArray(x.ids)||x.submitted)return null;
+  if(!D)return x; // ngân hàng chưa tải – kiểm tra lại sau
+  const ids=x.ids.filter(id=>QM[id]);if(!ids.length)return null;
+  if(x.exam&&!EX[x.exam])return null;if(x.src&&!EX[x.src])x.src=null;
+  for(const k of ['ans','done','self','notes','order'])if(!x[k]||typeof x[k]!=='object')x[k]={};
+  const cur=x.ids[x.i];x.ids=ids;let i=ids.indexOf(cur);if(i<0)i=Math.min(Math.max(0,+x.i||0),ids.length-1);x.i=i;
+  if(!x.start)x.start=Date.now();if(!x.back)x.back='#home';if(!x.label)x.label='Lượt ôn tập';if(!x.mode)x.mode='practice';
+  return x}
+function setResume(x){S.resume=x;S.rt=Date.now();if(x)x.upd=S.rt}
+/* Phiên đang mở (SS) và phiên đã lưu (S.resume) phải là một – gọi sau khi gộp dữ liệu tài khoản. */
+function syncSession(){S.resume=cleanSession(S.resume);if(!SS||!SS.submitted)SS=S.resume}
+function nav(h){if(location.hash===h)route();else location.hash=h}
+function resumeSession(){const r=cleanSession(S.resume);
+  if(!r||r.submitted){S.resume=null;save();toast('Lượt ôn tập trước không còn – hãy chọn chương để bắt đầu');nav('#chapters');return}
+  SS=r;S.resume=r;nav('#quiz')}
+function sessionProgress(x){return x.ids.filter(id=>x.mode==='exam'?x.ans[id]!=null:x.done[id]).length}
+function newSession(o,ok){
+  const ids=[...new Set(o.ids)].filter(id=>QM[id]);if(!ids.length){toast('Không có câu hỏi phù hợp');return}
+  const r=cleanSession(S.resume);
+  const k0=r?sessionProgress(r):0;
+  if(!ok&&r&&k0>0&&(r.mode==='exam'||k0<r.ids.length)){const k=k0;
+    dialog(`<h2>Bạn đang có một lượt làm dở</h2><p><b>${esc(r.label)}</b> – đang ở câu ${r.i+1}/${r.ids.length}, đã ${r.mode==='exam'?'trả lời':'làm'} ${k} câu.</p><p class="small mute">${r.mode==='exam'?'Bài thi chưa nộp: bắt đầu lượt mới sẽ <b>bỏ các câu đã chọn</b> trong bài thi này.':'Kết quả các câu đã làm vẫn được lưu trong thống kê và sổ tay; chỉ vị trí của lượt cũ bị thay thế.'}</p><div class="row"><button class="btn pri" data-yes>Bắt đầu lượt mới</button><button class="btn" data-no data-resume>Tiếp tục lượt cũ</button></div>`,()=>newSession(o,true));return}
   SS={mode:o.mode,label:o.label,ids,i:0,ans:{},done:{},self:{},notes:{},start:Date.now(),exam:o.exam||null,time:o.time||0,submitted:false,
       order:{},back:o.back||'#home'};
   SS.src=o.src||null;
   if(S.prefs.shuffle&&!SS.exam&&!SS.src)for(const id of ids){const q=QM[id];if(q.ty==='mcq'&&!q.o.some(x=>/(^|\s)[A-E](,| và)/.test(x)))SS.order[id]=shuf(q.o.map((_,i)=>i))}
-  S.resume=SS;save();location.hash='#quiz';route()}
-function orderOf(q){const X=SS.exam||SS.src;if(X){const it=EX[X].items.find(x=>x.id===q.id);return it?.perm||q.o.map((_,i)=>i)}return SS.order[q.id]||q.o.map((_,i)=>i)}
-function optText(q,i){const X=SS.exam||SS.src;if(X){const it=EX[X].items.find(x=>x.id===q.id);if(it?.ot&&it.ot[i]!=null)return it.ot[i]}return q.o[i]}
-function stemOf(q){const X=SS.exam||SS.src;if(X){const it=EX[X].items.find(x=>x.id===q.id);if(it?.q)return it.q}return q.q}
+  setResume(SS);save();if(location.hash.startsWith('#exam-'))location.replace('#quiz');nav('#quiz')}
+function orderOf(q){const base=(q.o||[]).map((_,i)=>i);if(!base.length)return base;const X=SS.exam||SS.src;if(X){const it=EX[X]?.items.find(x=>x.id===q.id);return it?.perm||base}return SS.order?.[q.id]||base}
+function optText(q,i){const X=SS.exam||SS.src;if(X){const it=EX[X]?.items.find(x=>x.id===q.id);if(it?.ot&&it.ot[i]!=null)return it.ot[i]}return (q.o||[])[i]}
+function stemOf(q){const X=SS.exam||SS.src;if(X){const it=EX[X]?.items.find(x=>x.id===q.id);if(it?.q)return it.q}return q.q}
 
 /* ---------- views ---------- */
 const V={};
@@ -267,7 +296,7 @@ V.home=()=>{
   const ring=(()=>{const p=T?a.done/T:0,R=80,C=2*Math.PI*R;return `<svg class="ring" viewBox="0 0 200 200" role="img" aria-label="Tiến độ ${pct(a.done,T)}%"><circle cx="100" cy="100" r="${R}" fill="none" stroke="rgba(255,255,255,.15)" stroke-width="18"/><circle cx="100" cy="100" r="${R}" fill="none" stroke="#9cc3f5" stroke-width="18" stroke-linecap="round" stroke-dasharray="${C*p} ${C}" ${p?'':'visibility="hidden"'} transform="rotate(-90 100 100)"/><text x="100" y="96" text-anchor="middle" font-size="40" font-weight="800" fill="#fff">${pct(a.done,T)}%</text><text x="100" y="124" text-anchor="middle" font-size="14" fill="#cfe0fb">${a.done}/${T} câu đã làm</text></svg>`})();
   const H=S.hist.slice(-5).reverse();
   return `<section class="hero"><div><h1>PLDC Learning Hub</h1><p>Nền tảng ôn tập Pháp luật Việt Nam đại cương (SP1007) – câu hỏi trích từ đề thi, bộ câu hỏi trên lớp, có giải thích chi tiết và căn cứ bài giảng cho từng câu.</p>
-  <div class="row">${r&&!r.submitted?`<a class="btn w" href="#quiz">Tiếp tục: ${esc(r.label)} (câu ${r.i+1}/${r.ids.length})</a>`:`<a class="btn w" href="#chapters">Bắt đầu ôn tập</a>`}<a class="btn o" href="#exams">Luyện đề thi</a></div>
+  <div class="row">${r&&!r.submitted?`<button class="btn w" id="resume">Tiếp tục: ${esc(r.label)} (câu ${r.i+1}/${r.ids.length})</button>`:`<a class="btn w" href="#chapters">Bắt đầu ôn tập</a>`}<a class="btn o" href="#exams">Luyện đề thi</a></div>
   <div class="hstat"><div><b>${T}</b><span>câu hỏi</span></div><div><b>${D.chapters.length}</b><span>chương</span></div><div><b>${D.exams.length}</b><span>đề thi & bộ câu hỏi</span></div></div></div>
   <div>${ring}<p class="small" style="text-align:center;color:#cfe0fb;margin:8px 0 0">Tỷ lệ đúng ${a.acc}% · ${a.w} câu trong sổ tay</p></div></section>
   <section class="sec grid g3">
@@ -329,19 +358,20 @@ function startExam(id,practice){const e=EX[id];const ids=e.items.filter(it=>QM[i
  if(practice)return newSession({mode:'practice',label:e.name+' (luyện)',ids,back:'#exams',src:id});
  newSession({mode:'exam',label:e.name,ids,exam:id,time:e.time,back:'#exams'})}
 
-V.quiz=()=>{if(!SS){if(S.resume&&!S.resume.submitted)SS=S.resume;else return `<div class="card empty"><h2>Chưa có lượt ôn tập</h2><p class="mute">Chọn một chương hoặc một đề để bắt đầu.</p><a class="btn pri" href="#chapters">Ôn theo chương</a></div>`}
+V.quiz=()=>{if(!SS){const r=cleanSession(S.resume);if(r&&!r.submitted)SS=S.resume=r;else return `<div class="card empty"><h2>Chưa có lượt ôn tập</h2><p class="mute">Chọn một chương hoặc một đề để bắt đầu.</p><a class="btn pri" href="#chapters">Ôn theo chương</a></div>`}
  if(SS.submitted&&SS.mode==='exam'&&!SS.review){location.hash='#result';return ''}
+ if(SS.submitted&&SS.mode!=='exam'&&!SS.review){location.hash='#result';return ''}
  const id=SS.ids[SS.i],q=QM[id],n=SS.ids.length,isEx=SS.mode==='exam'&&!SS.review;const p=qp(id);
- const ord=orderOf(q),chosen=SS.ans[id],answered=chosen!=null&&(!isEx);const showFb=SS.mode!=='exam'?SS.done[id]:SS.review;
+ const ord=q.ty==='essay'?[]:orderOf(q),chosen=SS.ans[id];const showFb=SS.mode!=='exam'?(SS.done[id]||SS.submitted):SS.review;
  const st=ST[q.st];
  let opts='';
  if(q.ty==='essay'){opts=`<label class="small mute" for="note">Viết dàn ý câu trả lời của bạn (không bắt buộc):</label><textarea id="note">${esc(SS.notes[id]||'')}</textarea>
-   ${SS.done[id]?'':`<div class="row" style="margin-top:12px"><button class="btn pri" id="showModel">Xem đáp án mẫu</button></div>`}`}
+   ${SS.done[id]||SS.submitted?'':`<div class="row" style="margin-top:12px"><button class="btn pri" id="showModel">Xem đáp án mẫu</button></div>`}`}
  else opts=`<div class="opts" role="group" aria-label="Các phương án">${ord.map((oi,k)=>{let cls='';if(showFb){if(oi===q.a)cls='ok';else if(oi===chosen)cls='bad'}else if(oi===chosen)cls='sel';
    return `<button class="op ${cls}" data-o="${oi}" ${showFb?'disabled':''}><span class="lt">${L[k]}</span><span>${esc(optText(q,oi))}</span></button>`}).join('')}</div>`;
  let fb='';
  if(showFb&&q.ty!=='essay'){const ok=chosen===q.a;fb=chosen==null?`<div class="fb bad">Bạn chưa trả lời câu này. Đáp án đúng: ${L[ord.indexOf(q.a)]}.</div>`:`<div class="fb ${ok?'ok':'bad'}">${ok?'Chính xác!':'Chưa đúng.'} Đáp án đúng là ${L[ord.indexOf(q.a)]}. ${esc(optText(q,q.a))}</div>`}
- if(showFb&&q.ty==='essay'){fb=`<div class="exp"><h4>Đáp án mẫu</h4><div class="model">${esc(q.model)}</div>${SS.self[id]==null&&SS.mode!=='exam'?`<p style="margin-top:12px"><b>Tự đánh giá:</b></p><div class="row"><button class="btn sm" data-self="1">Tôi làm đúng ý chính</button><button class="btn sm" data-self="0">Tôi làm chưa đúng</button></div>`:''}</div>`}
+ if(showFb&&q.ty==='essay'){fb=`<div class="exp"><h4>Đáp án mẫu</h4><div class="model">${esc(q.model)}</div>${SS.self[id]==null&&SS.mode!=='exam'&&!SS.submitted?`<p style="margin-top:12px"><b>Tự đánh giá:</b></p><div class="row"><button class="btn sm" data-self="1">Tôi làm đúng ý chính</button><button class="btn sm" data-self="0">Tôi làm chưa đúng</button></div>`:''}</div>`}
  const hide=S.prefs.hideExp&&!SS.showExp?.[id];
  const exp=showFb?(hide?`<div class="exp"><button class="btn soft sm" id="tgExp">Hiện giải thích chi tiết</button></div>`:explain(q,ord)):'';
  const side=isEx||SS.mode==='exam'?examSide():practiceSide();
@@ -350,8 +380,19 @@ V.quiz=()=>{if(!SS){if(S.resume&&!S.resume.submitted)SS=S.resume;else return `<d
   <div class="row" style="margin-top:12px"><span class="chip">Chương ${q.ch}. ${esc(chName(q.ch).name)}</span><span class="chip">${esc(q.tp)}</span><span class="chip">${TY[q.ty]}</span>${!isEx?`<span class="chip">${DIF[q.d]}</span>`:''}</div>
   <div class="qtext">${esc(stemOf(q))}</div>${opts}${fb}${exp}
   <div class="navq"><div class="row"><button class="btn" id="prev" ${SS.i===0?'disabled':''}>← Câu trước</button><button class="btn" id="flag">${p.f?'Bỏ đánh dấu':'Đánh dấu ôn sau'}</button>${!isEx?`<a class="btn soft" href="#learn-${q.ch}">Kiến thức chương</a>`:''}</div>
-  ${SS.i<n-1?`<button class="btn pri" id="next">Câu tiếp theo →</button>`:(isEx?`<button class="btn pri" id="submit">Nộp bài</button>`:`<button class="btn pri" id="finish">${SS.review?'Về kết quả':'Hoàn thành'}</button>`)}</div>
+  ${SS.i<n-1?`<button class="btn pri" id="next">Câu tiếp theo →</button>`:(isEx?`<button class="btn pri" id="submit">Nộp bài</button>`:`<button class="btn pri" id="finish">${SS.review||SS.submitted?'Về kết quả':'Hoàn thành'}</button>`)}</div>
   <p class="small mute kbd" style="margin-top:14px">Phím tắt: A–E chọn đáp án · ← → chuyển câu · F đánh dấu${!isEx?' · H ẩn/hiện giải thích':''}</p></div>${side}</div>`};
+function practiceResult(){const {c,n}=SS.res,T=SS.ids.length,un=T-n,w=n-c;const dur=(SS.end-SS.start)/1000;
+ const ch=+(String(SS.back).match(/^#chapter-(\d+)$/)||[])[1]||0;let next='';
+ if(ch){const s=chStat(ch);const nx=D.chapters.find(x=>x.n===ch+1);next=s.done===s.total?`<div class="card sec"><b>Bạn đã làm đủ ${s.total}/${s.total} câu của Chương ${ch}</b> – tỷ lệ đúng ${s.acc}%.${nx?` <a class="btn pri sm" href="#chapter-${nx.n}" style="margin-left:8px">Sang Chương ${nx.n}. ${esc(nx.name)} →</a>`:' Bạn đã đi hết các chương – hãy thử <a href="#exams">luyện đề thi</a>.'}</div>`:`<p class="small mute sec">Chương ${ch}: đã làm ${s.done}/${s.total} câu.</p>`}
+ return `<h1 class="pg">Kết quả: ${esc(SS.label)}</h1><div class="grid g3"><div class="card"><div class="kpi">${c}/${n}</div><span class="mute">Câu đúng / đã làm</span></div>
+ <div class="card"><div class="kpi">${pct(c,n)}%</div><span class="mute">Tỷ lệ đúng</span></div><div class="card"><div class="kpi">${fmtT(dur)}</div><span class="mute">Thời gian</span></div></div>
+ <div class="card sec"><div class="row" style="gap:24px"><span><b style="color:var(--ok);font-size:22px">${c}</b> đúng</span><span><b style="color:var(--bad);font-size:22px">${w}</b> sai</span><span><b style="font-size:22px">${un}</b> chưa làm</span></div><div class="bar g" style="margin-top:10px"><i style="width:${pct(c,T)}%"></i></div></div>${next}
+ <div class="row sec"><button class="btn pri" id="review">Xem lại lượt này</button>${w+un?`<button class="btn soft" id="retryWrong">Luyện lại ${w+un} câu sai/chưa làm</button>`:''}<a class="btn" href="${esc(SS.back)}">Quay lại</a></div>
+ <div class="card sec scroll"><h2>Từng câu</h2><table class="stack"><thead><tr><th>Câu</th><th>Kết quả</th><th>Bạn chọn</th><th>Đáp án</th><th>Chủ đề</th></tr></thead><tbody>
+ ${SS.ids.map((id,k)=>{const q=QM[id],es=q.ty==='essay',ord=es?[]:orderOf(q),a=SS.ans[id],d=SS.done[id];
+  const res=!d?'<span class="chip">Chưa làm</span>':isOk(id)?'<span class="chip ok">Đúng</span>':'<span class="chip bad">Sai</span>';
+  return `<tr><td><button class="btn sm" data-rv="${k}">${k+1}</button></td><td>${res}</td><td>${es?(SS.self[id]==null?'–':SS.self[id]?'Tự chấm: đạt':'Tự chấm: chưa đạt'):a==null?'–':L[ord.indexOf(a)]}</td><td>${es?'Đáp án mẫu':L[ord.indexOf(q.a)]}</td><td>${esc(q.tp)}</td></tr>`}).join('')}</tbody></table></div>`}
 function explain(q,ord){const letter=oi=>L[ord.indexOf(oi)];
  return `<div class="exp"><div class="row between"><h3 style="margin:0">Giải thích chi tiết</h3><button class="btn sm" id="tgExp">Ẩn giải thích</button></div>
  ${q.ty!=='essay'?`<h4>Đáp án chính xác</h4><p><b>${letter(q.a)}. ${esc(q.o[q.a])}</b></p>`:''}
@@ -367,25 +408,29 @@ function practiceSide(){const c=SS.ids.filter(id=>SS.done[id]&&(QM[id].ty==='ess
  return `<aside class="card side"><h3>Tiến độ lượt này</h3><p class="small mute">${d}/${SS.ids.length} câu · đúng ${c}</p>${palette((id,k)=>{let s=k===SS.i?'cur ':'';if(SS.done[id]){const ok=QM[id].ty==='essay'?SS.self[id]===1:SS.ans[id]===QM[id].a;s+=ok?'ok':'bad'}if(qp(id).f)s+=' flag';return s})}
  <p style="margin-top:14px"><label class="chk small"><input type="checkbox" id="hideExp" ${S.prefs.hideExp?'checked':''} style="width:20px;height:20px"> Ẩn giải thích (tự kiểm tra trước)</label></p>
  <p><label class="chk small"><input type="checkbox" id="shuf" ${S.prefs.shuffle?'checked':''} style="width:20px;height:20px"> Đảo thứ tự phương án (lượt sau)</label></p>
- <a class="btn sm" href="${SS.back}">Thoát (tiến độ đã lưu)</a></aside>`}
+ ${SS.submitted?`<a class="btn sm" href="#result">← Kết quả</a>`:`<a class="btn sm" href="${esc(SS.back)}">Thoát (tiến độ đã lưu)</a>`}</aside>`}
 function examSide(){const e=EX[SS.exam];const el=(Date.now()-SS.start)/1000;const left=SS.time?SS.time*60-el:null;const ans=SS.ids.filter(id=>SS.ans[id]!=null).length;
  if(SS.review)return `<aside class="card side"><h3>Xem lại bài thi</h3>${palette((id,k)=>(k===SS.i?'cur ':'')+(SS.ans[id]==null?'':SS.ans[id]===QM[id].a?'ok':'bad'))}<p style="margin-top:12px"><a class="btn sm" href="#result">← Kết quả</a></p></aside>`;
  return `<aside class="card side"><h3>${esc(e.name)}</h3><div class="timer ${left!=null&&left<300?'low':''}" id="timer">${left!=null?fmtT(left):fmtT(el)}</div><p class="small mute">${left!=null?'Thời gian còn lại':'Thời gian đã làm (đề không quy định thời gian)'}</p>
  <p class="small">Đã trả lời ${ans}/${SS.ids.length}</p>${palette((id,k)=>(k===SS.i?'cur ':'')+(SS.ans[id]!=null?'done':'')+(qp(id).f?' flag':''))}
  <p class="small mute" style="margin-top:8px">Ô xanh nhạt: đã trả lời · viền dưới vàng: đã đánh dấu</p><button class="btn pri" id="submit2" style="width:100%;margin-top:10px">Nộp bài</button></aside>`}
 
-function choose(oi){const id=SS.ids[SS.i],q=QM[id];
- if(SS.mode==='exam'){if(SS.submitted)return;SS.ans[id]=oi;S.resume=SS;save();render();return}
- if(SS.done[id])return;SS.ans[id]=oi;SS.done[id]=true;record(q,oi===q.a);S.resume=SS;save();render()}
-function finishPractice(){const n=SS.ids.filter(id=>SS.done[id]).length;const c=SS.ids.filter(id=>SS.done[id]&&(QM[id].ty==='essay'?SS.self[id]===1:SS.ans[id]===QM[id].a)).length;
- if(n)S.hist.push({t:Date.now(),label:SS.label,mode:SS.mode,n,c,dur:Math.round((Date.now()-SS.start)/1000)});S.hist=S.hist.slice(-150);S.resume=null;const back=SS.back;SS=null;save();toast(`Hoàn thành: ${c}/${n} câu đúng`);location.hash=back}
-function submitExam(force){const left=SS.ids.filter(id=>SS.ans[id]==null).length;
+function choose(oi){if(!SS||SS.submitted)return;const id=SS.ids[SS.i],q=QM[id];if(!q||q.ty==='essay')return;
+ if(SS.mode==='exam'){SS.ans[id]=oi;setResume(SS);save();render();return}
+ if(SS.done[id])return;SS.ans[id]=oi;SS.done[id]=true;record(q,oi===q.a);setResume(SS);save();render()}
+const isOk=id=>QM[id].ty==='essay'?SS.self[id]===1:SS.ans[id]===QM[id].a;
+function finishPractice(ok){if(!SS||SS.submitted)return;const n=SS.ids.filter(id=>SS.done[id]).length,left=SS.ids.length-n;
+ if(!ok&&left){dialog(`<h2>Kết thúc lượt ôn?</h2><p>Còn <b>${left}</b> câu chưa làm trong lượt này. Các câu đã làm vẫn được lưu.</p><div class="row"><button class="btn pri" data-yes>Kết thúc và xem kết quả</button><button class="btn" data-no>Làm tiếp</button></div>`,()=>finishPractice(true));return}
+ const c=SS.ids.filter(id=>SS.done[id]&&isOk(id)).length;SS.submitted=true;SS.end=Date.now();SS.review=false;SS.res={c,n,score:null};
+ if(n)S.hist.push({t:SS.end,label:SS.label,mode:SS.mode,n,c,dur:Math.round((SS.end-SS.start)/1000)});S.hist=S.hist.slice(-150);setResume(null);save();nav('#result')}
+function submitExam(force){if(!SS||SS.submitted||SS.mode!=='exam')return;const left=SS.ids.filter(id=>SS.ans[id]==null).length;
  if(!force){dialog(`<h2>Nộp bài?</h2><p>${left?`Bạn còn <b>${left}</b> câu chưa trả lời.`:'Bạn đã trả lời tất cả các câu.'} Sau khi nộp, đáp án và giải thích sẽ hiện ra.</p><div class="row"><button class="btn pri" data-yes>Nộp bài</button><button class="btn" data-no>Làm tiếp</button></div>`,()=>submitExam(true));return}
  clearInterval(tick);SS.submitted=true;SS.end=Date.now();let c=0;
- for(const id of SS.ids){const q=QM[id];if(SS.ans[id]!=null){const ok=SS.ans[id]===q.a;if(ok)c++;record(q,ok)}}
+ for(const id of SS.ids){const q=QM[id];if(SS.ans[id]!=null){const ok=SS.ans[id]===q.a;if(ok)c++;record(q,ok,true)}}
  const n=SS.ids.length,score=Math.round(c*100/n)/10;SS.res={c,n,score};
- S.exams[SS.exam]={t:Date.now(),c,n,score};S.hist.push({t:Date.now(),label:SS.label,mode:'exam',n,c,dur:Math.round((SS.end-SS.start)/1000)});S.resume=null;save();location.hash='#result';route()}
-V.result=()=>{if(!SS||!SS.res)return `<div class="card empty"><h2>Chưa có kết quả</h2><a class="btn pri" href="#exams">Luyện đề</a></div>`;
+ S.exams[SS.exam]={t:Date.now(),c,n,score};S.hist.push({t:Date.now(),label:SS.label,mode:'exam',n,c,dur:Math.round((SS.end-SS.start)/1000)});S.hist=S.hist.slice(-150);setResume(null);save();nav('#result')}
+V.result=()=>{if(!SS||!SS.res)return `<div class="card empty"><h2>Chưa có kết quả</h2><p class="mute">Kết quả hiện ngay sau khi bạn nộp bài hoặc hoàn thành một lượt ôn. Điểm lần gần nhất của mỗi đề vẫn được lưu ở trang Luyện đề.</p><div class="row" style="justify-content:center"><a class="btn pri" href="#exams">Luyện đề</a><a class="btn" href="#chapters">Ôn theo chương</a></div></div>`;
+ if(SS.mode!=='exam')return practiceResult();
  const {c,n,score}=SS.res;const un=SS.ids.filter(id=>SS.ans[id]==null).length,w=n-c-un;const dur=(SS.end-SS.start)/1000;
  return `<h1 class="pg">Kết quả: ${esc(SS.label)}</h1><div class="grid g3"><div class="card"><div class="kpi" style="color:light-dark(#0f2a5f,#9cc3f5)">${score}/10</div><span class="mute">Tổng điểm</span></div>
  <div class="card"><div class="kpi">${pct(c,n)}%</div><span class="mute">Tỷ lệ chính xác</span></div><div class="card"><div class="kpi">${fmtT(dur)}</div><span class="mute">Thời gian hoàn thành</span></div></div>
@@ -397,10 +442,10 @@ V.result=()=>{if(!SS||!SS.res)return `<div class="card empty"><h2>Chưa có kế
 
 V.mistakes=()=>{const f=+(sessionStorage.getItem('mf')||0);let qs=D.questions.filter(q=>qp(q.id).wr&&!qp(q.id).m);const all=qs.length;if(f)qs=qs.filter(q=>q.ch===f);
  const mastered=D.questions.filter(q=>qp(q.id).m).length;
- return `<h1 class="pg">Sổ tay câu hỏi sai</h1><p class="mute">Câu trả lời sai được tự động lưu ở đây cho đến khi bạn đánh dấu đã nắm vững hoặc xóa khỏi danh sách. Đã nắm vững: ${mastered} câu.</p>
+ return `<h1 class="pg">Sổ tay câu hỏi sai</h1><p class="mute">Câu trả lời sai được tự động lưu ở đây. Một câu rời sổ tay khi bạn trả lời đúng ${MASTER} lần liên tiếp, bấm “Đã nắm vững” hoặc xóa khỏi danh sách. Đã nắm vững: ${mastered} câu.</p>
  <div class="row sec"><select id="mf" style="width:auto"><option value="0">Tất cả chương (${all})</option>${D.chapters.map(c=>`<option value="${c.n}" ${f===c.n?'selected':''}>Chương ${c.n}. ${esc(c.name)}</option>`).join('')}</select>
  <button class="btn pri" id="redoAll" ${qs.length?'':'disabled'}>Làm lại toàn bộ (${qs.length})</button></div>
- ${qs.length?`<div class="grid sec">${qs.map(q=>{const p=qp(q.id);return `<details class="card"><summary style="cursor:pointer;list-style:none"><div class="row between"><span class="chip">Chương ${q.ch} · ${esc(q.tp)}</span><span class="small mute">Sai ${p.n-(p.c||0)}/${p.n} lần${p.last?' · lần gần nhất đúng':''}</span></div><p style="margin:10px 0 0;font-weight:600">${esc(q.q.length>220?q.q.slice(0,220)+'…':q.q)}</p></summary>
+ ${qs.length?`<div class="grid sec">${qs.map(q=>{const p=qp(q.id);return `<details class="card"><summary style="cursor:pointer;list-style:none"><div class="row between"><span class="chip">Chương ${q.ch} · ${esc(q.tp)}</span><span class="small mute">Sai ${p.n-(p.c||0)}/${p.n} lần${p.sk?` · đúng liên tiếp ${p.sk}/${MASTER}`:''}</span></div><p style="margin:10px 0 0;font-weight:600">${esc(q.q.length>220?q.q.slice(0,220)+'…':q.q)}</p></summary>
   <div class="exp">${q.ty==='essay'?`<h4>Đáp án mẫu</h4><div class="model">${esc(q.model)}</div>`:`<h4>Đáp án đúng</h4><p><b>${esc(q.o[q.a])}</b></p>`}<h4>Giải thích</h4><p>${esc(q.e)}</p>${q.s?`<ol>${q.s.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>`:''}<div class="key" style="margin-top:10px">${esc(q.k)}</div>${q.nt?`<div class="note">${esc(q.nt)}</div>`:''}</div>
   <div class="row" style="margin-top:12px"><button class="btn sm pri" data-redo="${q.id}">Làm lại câu này</button><button class="btn sm" data-master="${q.id}">Đã nắm vững</button><button class="btn sm" data-rm="${q.id}">Xóa khỏi danh sách</button></div></details>`}).join('')}</div>`
  :`<div class="card empty sec"><h2>Sổ tay đang trống</h2><p class="mute">${all?'Không có câu sai trong chương này.':'Bạn chưa trả lời sai câu nào – hoặc đã nắm vững tất cả.'}</p><a class="btn pri" href="#chapters">Ôn tập tiếp</a></div>`}`};
@@ -454,74 +499,84 @@ V.account=()=>{const sbOn=!!(window.PLDC_CONFIG||{}).supabaseUrl;
 V.notfound=()=>`<div class="card empty"><h2>Không tìm thấy trang</h2><a class="btn pri" href="#home">Về trang chủ</a></div>`;
 
 /* ---------- router ---------- */
-function route(){const h=(location.hash||'#home').slice(1);let html;clearInterval(tick);
+function errView(e){console.error(e);return `<div class="card empty"><h2>Đã xảy ra lỗi khi hiển thị trang</h2><p class="mute">${esc(e&&e.message||e)}</p><p class="small mute">Tiến độ của bạn vẫn được giữ nguyên.</p><div class="row" style="justify-content:center"><a class="btn pri" href="#home">Về trang chủ</a><button class="btn" onclick="location.reload()">Tải lại trang</button></div></div>`}
+function route(){if(!D)return;const h=(location.hash||'#home').slice(1);let html;clearInterval(tick);
  const [k,arg]=h.split(/-(.+)/);
- if(k==='chapter')html=V.chapter(+arg);else if(k==='learn')html=V.learn(+arg);else if(k==='exam'){startExam(arg);return}
- else if(V[k])html=V[k]();else html=V.notfound();
+ try{if(k==='chapter')html=V.chapter(+arg);else if(k==='learn')html=V.learn(+arg);else if(k==='exam'){location.replace('#exams');if(EX[arg])startExam(arg);return}
+ else if(V[k]&&k!=='notfound')html=V[k]();else html=V.notfound()}catch(e){html=errView(e)}
+ if(location.hash.slice(1)!==h&&(location.hash||'#home').slice(1)!==h)return; // trang đã chuyển hướng trong lúc dựng
  app.innerHTML=html;$('#who').textContent=user.label;
  for(const a of document.querySelectorAll('nav.main a'))a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+(k==='chapter'||k==='learn'?'chapters':k==='quiz'||k==='result'?(SS&&SS.mode==='exam'?'exams':'chapters'):k));
  if(k==='quiz'&&SS&&SS.mode==='exam'&&!SS.submitted)tick=setInterval(updTimer,1000);
  if(k!=='quiz')scrollTo(0,0)}
-function render(){const y=scrollY;app.innerHTML=V.quiz();$('#who').textContent=user.label;if(SS&&SS.mode==='exam'&&!SS.submitted){clearInterval(tick);tick=setInterval(updTimer,1000)}scrollTo(0,y)}
-function go(k){SS.i=Math.max(0,Math.min(SS.ids.length-1,k));S.resume=SS.submitted?null:SS;save();app.innerHTML=V.quiz();scrollTo(0,0);const el=$('.qtext');el&&el.focus?.()}
+function render(){const y=scrollY;let html;try{html=V.quiz()}catch(e){html=errView(e)}app.innerHTML=html;$('#who').textContent=user.label;if(SS&&SS.mode==='exam'&&!SS.submitted){clearInterval(tick);tick=setInterval(updTimer,1000)}scrollTo(0,y)}
+function go(k){if(!SS)return;SS.i=Math.max(0,Math.min(SS.ids.length-1,k));if(!SS.submitted)setResume(SS);save();let html;try{html=V.quiz()}catch(e){html=errView(e)}app.innerHTML=html;scrollTo(0,0);const el=$('.qtext');el&&el.focus?.()}
 function updTimer(){if(!SS||SS.mode!=='exam'||SS.submitted){clearInterval(tick);return}const el=$('#timer');const e=(Date.now()-SS.start)/1000;
  if(SS.time){const left=SS.time*60-e;if(left<=0){clearInterval(tick);toast('Hết giờ – bài đã được nộp tự động');submitExam(true);return}if(el){el.textContent=fmtT(left);el.classList.toggle('low',left<300)}}else if(el)el.textContent=fmtT(e)}
-function dialog(html,yes){const d=document.createElement('div');d.className='dlg';d.innerHTML=`<div class="card" role="dialog" aria-modal="true">${html}</div>`;document.body.appendChild(d);
- d.addEventListener('click',e=>{if(e.target.closest('[data-yes]')){d.remove();yes&&yes(d)}else if(e.target.closest('[data-no]')||e.target===d)d.remove()});d.querySelector('button')?.focus();return d}
+function dialog(html,yes){document.querySelector('.dlg')?.remove();const d=document.createElement('div');d.className='dlg';d.innerHTML=`<div class="card" role="dialog" aria-modal="true">${html}</div>`;document.body.appendChild(d);
+ d.addEventListener('click',e=>{if(e.target.closest('[data-yes]')){d.remove();yes&&yes(d)}else if(e.target.closest('[data-resume]')){d.remove();resumeSession()}else if(e.target.closest('[data-no]')||e.target===d)d.remove()});
+ d.addEventListener('keydown',e=>{if(e.key==='Escape')d.remove()});d.querySelector('button')?.focus();return d}
 async function copy(t,msg){try{await navigator.clipboard.writeText(t);toast(msg)}catch(e){dialog(`<h2>Sao chép thủ công</h2><textarea readonly style="min-height:200px">${esc(t)}</textarea><div class="row" style="margin-top:10px"><button class="btn" data-no>Đóng</button></div>`)}}
 
 /* ---------- events ---------- */
-app.addEventListener('click',e=>{const t=e.target.closest('button,[data-go]');if(!t)return;
+app.addEventListener('click',e=>{const t=e.target.closest('button,[data-go]');if(!t||t.disabled)return;
+ if(t.id==='resume'){resumeSession();return}
+ const needSS=['prev','next','finish','submit','submit2','flag','tgExp','showModel','review','retryWrong'].includes(t.id)||t.dataset.o!=null||t.dataset.go!=null||t.dataset.self!=null||t.dataset.rv!=null;
+ if(needSS&&!SS){nav('#home');return}
  if(t.dataset.o!=null){choose(+t.dataset.o);return}
  if(t.dataset.go!=null){go(+t.dataset.go);return}
  if(t.id==='prev')return go(SS.i-1);if(t.id==='next')return go(SS.i+1);
- if(t.id==='finish'){if(SS.review){SS.review=false;location.hash='#result';route()}else finishPractice();return}
+ if(t.id==='finish'){if(SS.review||SS.submitted){SS.review=false;nav('#result')}else finishPractice();return}
  if(t.id==='submit'||t.id==='submit2')return submitExam(false);
  if(t.id==='flag'){const id=SS.ids[SS.i];const p=Object.assign({n:0,c:0},S.q[id]);p.f=!p.f;S.q[id]=p;save();render();return}
  if(t.id==='tgExp'){const id=SS.ids[SS.i];SS.showExp=SS.showExp||{};if(S.prefs.hideExp)SS.showExp[id]=!SS.showExp[id];else{S.prefs.hideExp=true;SS.showExp[id]=false}save();render();return}
- if(t.id==='showModel'){const id=SS.ids[SS.i];SS.notes[id]=$('#note')?.value||'';SS.done[id]=true;S.resume=SS;save();render();return}
- if(t.dataset.self!=null){const id=SS.ids[SS.i];SS.self[id]=+t.dataset.self;record(QM[id],t.dataset.self==='1');S.resume=SS;save();render();return}
+ if(t.id==='showModel'){if(SS.submitted)return;const id=SS.ids[SS.i];SS.notes[id]=$('#note')?.value||'';SS.done[id]=true;setResume(SS);save();render();return}
+ if(t.dataset.self!=null){if(SS.submitted)return;const id=SS.ids[SS.i];if(SS.self[id]!=null)return;SS.self[id]=+t.dataset.self;record(QM[id],t.dataset.self==='1');setResume(SS);save();render();return}
  if(t.dataset.exam){startExam(t.dataset.exam);return}if(t.dataset.practice){startExam(t.dataset.practice,true);return}
- if(t.id==='review'){SS.review=true;SS.i=0;location.hash='#quiz';route();return}
- if(t.dataset.rv!=null){SS.review=true;SS.i=+t.dataset.rv;location.hash='#quiz';route();return}
- if(t.id==='retryWrong'){const ids=SS.ids.filter(id=>SS.ans[id]!==QM[id].a);newSession({mode:'practice',label:'Luyện lại câu sai – '+SS.label,ids,back:'#exams'});return}
+ if(t.id==='review'){SS.review=true;SS.i=0;nav('#quiz');return}
+ if(t.dataset.rv!=null){SS.review=true;SS.i=+t.dataset.rv;nav('#quiz');return}
+ if(t.id==='retryWrong'){const ids=SS.mode==='exam'?SS.ids.filter(id=>SS.ans[id]!==QM[id].a):SS.ids.filter(id=>!SS.done[id]||!isOk(id));newSession({mode:'practice',label:'Luyện lại câu sai – '+SS.label.replace(/^Luyện lại câu sai – /,''),ids,back:SS.mode==='exam'?'#exams':SS.back});return}
  if(t.dataset.redo){newSession({mode:'practice',label:'Làm lại câu '+t.dataset.redo,ids:[t.dataset.redo],back:location.hash});return}
  if(t.id==='redoAll'){const f=+(sessionStorage.getItem('mf')||0);newSession({mode:'practice',label:'Sổ tay câu sai',ids:D.questions.filter(q=>qp(q.id).wr&&!qp(q.id).m&&(!f||q.ch===f)).map(q=>q.id),back:'#mistakes'});return}
- if(t.dataset.master){const p=S.q[t.dataset.master];p.m=true;save();toast('Đã chuyển sang “đã nắm vững”');route();return}
- if(t.dataset.rm){const p=S.q[t.dataset.rm];p.wr=false;save();toast('Đã xóa khỏi sổ tay');route();return}
+ if(t.dataset.master){const p=S.q[t.dataset.master];if(p){p.m=true;save();toast('Đã chuyển sang “đã nắm vững”')}route();return}
+ if(t.dataset.rm){const id=t.dataset.rm;dialog(`<h2>Xóa câu ${esc(id)} khỏi sổ tay?</h2><p class="small mute">Lịch sử làm bài của câu này vẫn được giữ trong thống kê.</p><div class="row"><button class="btn pri" data-yes>Xóa khỏi sổ tay</button><button class="btn" data-no>Hủy</button></div>`,()=>{const p=S.q[id];if(p){p.wr=false;p.sk=0;save();toast('Đã xóa khỏi sổ tay')}route()});return}
  if(t.dataset.topic){const ids=qsOf(+t.dataset.ch).filter(q=>q.tp===t.dataset.topic).map(q=>q.id);newSession({mode:'practice',label:t.dataset.topic,ids,back:'#learn-'+t.dataset.ch});return}
  if(t.id==='practiceFound'){readSearch();const ids=searchQs()[1].map(q=>q.id);newSession({mode:'practice',label:'Kết quả tìm kiếm',ids,back:'#search'});return}
  if(t.id==='exp'){copy(JSON.stringify(S),'Đã sao chép dữ liệu tiến độ');return}
  if(t.id==='expCsv'){const rows=[['ma','chuong','chu_de','so_lan','so_lan_dung','lan_gan_nhat','nam_vung']];for(const q of D.questions){const p=qp(q.id);if(p.n)rows.push([q.id,q.ch,q.tp,p.n,p.c||0,p.last?'dung':'sai',p.m?'co':''])}copy(rows.map(r=>r.map(x=>'"'+String(x).replace(/"/g,'""')+'"').join(',')).join('\n'),'Đã sao chép bảng kết quả');return}
  if(t.id==='imp'){dialog(`<h2>Nhập dữ liệu</h2><p class="small mute">Dán dữ liệu đã sao chép. Dữ liệu sẽ được gộp với tiến độ hiện tại.</p><textarea id="impt"></textarea><div class="row" style="margin-top:10px"><button class="btn pri" data-yes>Nhập</button><button class="btn" data-no>Hủy</button></div>`,d=>{try{const x=JSON.parse(d.querySelector('#impt').value);if(x.v!==1)throw 0;S=merge(S,x);save();toast('Đã nhập dữ liệu');route()}catch(e){toast('Dữ liệu không hợp lệ')}});return}
- if(t.id==='reset'){dialog(`<h2>Xóa toàn bộ tiến độ?</h2><p>Mọi lịch sử, sổ tay câu sai và thống kê sẽ bị xóa. Không thể hoàn tác.</p><div class="row"><button class="btn pri" data-yes>Xóa</button><button class="btn" data-no>Hủy</button></div>`,()=>{S=blank();SS=null;save();route()});return}
+ if(t.id==='reset'){dialog(`<h2>Xóa toàn bộ tiến độ?</h2><p>Mọi lịch sử, sổ tay câu sai và thống kê sẽ bị xóa. Không thể hoàn tác.</p><div class="row"><button class="btn pri" data-yes>Xóa</button><button class="btn" data-no>Hủy</button></div>`,()=>{const keepPrefs=S.prefs;S=blank();S.prefs=keepPrefs;S.rt=Date.now();SS=null;save();toast('Đã xóa toàn bộ tiến độ');route()});return}
  if(t.id==='sbOut'){sb.auth.signOut();return}
- if(t.dataset.act){e.preventDefault();sbAuth(t.dataset.act);return}
+ if(t.dataset.act){e.preventDefault();if(!authBusy)sbAuth(t.dataset.act);return}
 });
 app.addEventListener('change',e=>{const t=e.target;
- if(t.id==='hideExp'){S.prefs.hideExp=t.checked;SS.showExp={};save();render()}
+ if(t.id==='hideExp'){S.prefs.hideExp=t.checked;if(SS)SS.showExp={};save();render()}
  if(t.id==='shuf'){S.prefs.shuffle=t.checked;save();toast(t.checked?'Lượt ôn sau sẽ đảo thứ tự phương án':'Đã tắt đảo phương án')}
  if(t.id==='mf'){sessionStorage.setItem('mf',t.value);route()}});
 app.addEventListener('input',e=>{if(e.target.id==='note'&&SS){SS.notes[SS.ids[SS.i]]=e.target.value}});
 app.addEventListener('submit',e=>{e.preventDefault();const f=e.target;if(f.id==='chf'){startChapter(+location.hash.split('-')[1],f)}if(f.id==='sf'){readSearch();route()}});
 function readSearch(){sessionStorage.setItem('sq',JSON.stringify({t:$('#st').value,ch:$('#sch').value,d:$('#sd').value,st:$('#sst').value,f:$('#sfl').checked}))}
+let authBusy=false;
 async function sbAuth(act){const em=$('#em').value.trim(),pw=$('#pw').value,msg=$('#sbmsg');if(!em||pw.length<6){msg.textContent='Nhập email và mật khẩu từ 6 ký tự.';return}
- msg.textContent='Đang xử lý…';const r=act==='up'?await sb.auth.signUp({email:em,password:pw,options:{emailRedirectTo:location.origin+location.pathname}}):await sb.auth.signInWithPassword({email:em,password:pw});
- if(r.error){msg.textContent='Lỗi: '+r.error.message;return}if(act==='up'&&!r.data.session){msg.textContent='Đã đăng ký. Hãy mở email để xác nhận rồi đăng nhập.';return}msg.textContent='Đăng nhập thành công.'}
-addEventListener('keydown',e=>{if(location.hash!=='#quiz'||!SS||/INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName)||e.ctrlKey||e.metaKey||e.altKey)return;
- const k=e.key.toUpperCase(),q=QM[SS.ids[SS.i]];
+ authBusy=true;const btns=document.querySelectorAll('#sbf button');btns.forEach(b=>b.disabled=true);msg.textContent='Đang xử lý…';let r;
+ try{r=act==='up'?await sb.auth.signUp({email:em,password:pw,options:{emailRedirectTo:location.origin+location.pathname}}):await sb.auth.signInWithPassword({email:em,password:pw})}catch(e){r={error:e}}
+ finally{authBusy=false;btns.forEach(b=>b.disabled=false)}
+ if(r.error){msg.textContent='Lỗi: '+(r.error.message||r.error);return}if(act==='up'&&!r.data.session){msg.textContent='Đã đăng ký. Hãy mở email để xác nhận rồi đăng nhập.';return}msg.textContent='Đăng nhập thành công.'}
+addEventListener('keydown',e=>{if(location.hash!=='#quiz'||!SS||document.querySelector('.dlg')||/INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName)||e.ctrlKey||e.metaKey||e.altKey)return;
+ const k=e.key.toUpperCase(),q=QM[SS.ids[SS.i]];if(!q)return;
  if(k==='ARROWRIGHT'&&SS.i<SS.ids.length-1)go(SS.i+1);else if(k==='ARROWLEFT'&&SS.i>0)go(SS.i-1);
  else if(k==='F')$('#flag')?.click();else if(k==='H')$('#tgExp')?.click();
- else if(q.ty!=='essay'){const idx=L.indexOf(k)>=0?L.indexOf(k):'12345'.indexOf(e.key);if(idx>=0&&idx<q.o.length&&!(SS.mode==='exam'&&SS.submitted)&&!(SS.mode!=='exam'&&SS.done[q.id]))choose(orderOf(q)[idx])}});
-addEventListener('hashchange',()=>{if(location.hash==='#quiz'&&!SS&&S.resume)SS=S.resume;route()});
+ else if(q.ty!=='essay'){const idx=L.indexOf(k)>=0?L.indexOf(k):'12345'.indexOf(e.key);if(idx>=0&&idx<q.o.length&&!SS.submitted&&!(SS.mode!=='exam'&&SS.done[q.id]))choose(orderOf(q)[idx])}});
+addEventListener('hashchange',()=>{if(location.hash==='#quiz'&&!SS){const r=cleanSession(S.resume);if(r)SS=S.resume=r}route()});
 
 /* ---------- khởi động ---------- */
 (async()=>{try{D=await loadBank()}catch(e){app.innerHTML=`<div class="card empty"><h2>Không tải được ngân hàng câu hỏi</h2><p class="mute">${esc(e.message)}</p><button class="btn pri" onclick="location.reload()">Thử lại</button></div>`;return}
  for(const q of D.questions)QM[q.id]=q;for(const e of D.exams)EX[e.id]=e;
  const l=loadLocal();if(l)S=l;
- if(S.resume&&!S.resume.submitted)SS=S.resume;
+ syncSession();
  route();
- try{if(await trySupabase()){route();return}}catch(e){console.warn('supabase',e)}
+ const cfg=window.PLDC_CONFIG||{};if(cfg.supabaseUrl)$('#who').textContent='Đang kết nối tài khoản…';
+ try{if(await trySupabase()){route();return}}catch(e){console.warn('supabase',e);user={mode:'guest',label:'Chế độ khách (chưa kết nối máy chủ)'};$('#who').textContent=user.label;toast('Không kết nối được máy chủ – tiến độ đang lưu trên trình duyệt này')}
  try{if(await tryClaude()){route()}}catch(e){console.warn('claude db',e)}
 })();
 }
