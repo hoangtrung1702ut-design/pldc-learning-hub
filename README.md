@@ -17,7 +17,11 @@ pip install playwright && playwright install chromium   # một lần
 python3 test/e2e.py                                      # chạy 52 kiểm tra (Supabase được giả lập, không chạm dữ liệu thật)
 ```
 
-Bộ kiểm thử bao gồm: tiếp tục lượt đang làm dở (kể cả câu tự luận), tải lại trang, chuyển chương, sổ tay câu sai, luyện đề (đồng hồ, nộp bài, hết giờ tự nộp), đồng bộ số liệu giữa các trang, hiển thị cả 195 câu, dữ liệu phiên hỏng, mất kết nối máy chủ, giao diện di động. Nếu máy dùng Chrome cài sẵn, sửa `executable_path` trong `test/e2e.py`.
+Bộ kiểm thử bao gồm: tiếp tục lượt đang làm dở, tải lại trang, chuyển chương, sổ tay câu sai, luyện đề (đồng hồ, nộp bài, hết giờ tự nộp), đồng bộ số liệu giữa các trang, hiển thị cả 195 câu, dữ liệu phiên hỏng, mất kết nối máy chủ, giao diện di động. Nếu máy dùng Chrome cài sẵn, sửa `executable_path` trong `test/e2e.py`.
+
+## Cập nhật 22/12/2026 – Bỏ câu tự luận
+
+Đề thi cuối kỳ thật của môn không có câu tự luận, nên 15 câu trước đây ở dạng tự luận (P14–P18, D79, D84, D85, H47–H51, H58, H60) đã được chuyển thành trắc nghiệm 4 phương án, có đáp án và giải thích từng phương án, để luyện thi sát với đề thi thật. Ngân hàng câu hỏi hiện có 195 câu, gồm 168 trắc nghiệm và 27 nhận định Đúng/Sai, không còn câu tự luận nào. Mã nguồn vẫn hỗ trợ loại `essay` (phòng khi cần dùng lại sau này) nhưng hiện không có câu nào thuộc loại đó.
 
 ## Quy tắc dữ liệu tiến độ
 

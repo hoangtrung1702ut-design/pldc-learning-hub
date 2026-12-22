@@ -17,7 +17,9 @@ Ngày lập: 17/12/2026
 | Câu cần kiểm tra lại | 17 |
 | Câu có đáp án theo luật cũ | 2 |
 
-Loại câu: trắc nghiệm 153, nhận định Đúng/Sai 27, tự luận ngắn 15.
+Loại câu: trắc nghiệm 168, nhận định Đúng/Sai 27, tự luận ngắn 0.
+
+> Cập nhật 22/12/2026: 15 câu trước đây là tự luận ngắn (P14–P18, D79, D84, D85, H47–H51, H58, H60) đã được chuyển thành trắc nghiệm 4 phương án vì đề thi cuối kỳ thật không có câu tự luận. Số liệu ở trên đã cập nhật theo thay đổi này; các mục còn lại của báo cáo (lập ngày 17/12/2026) chưa viết lại toàn bộ.
 
 ## 2. Số câu theo chương và chủ đề
 
@@ -103,7 +105,7 @@ Loại câu: trắc nghiệm 153, nhận định Đúng/Sai 27, tự luận ng�
 | P08 | Cần kiểm tra lại | Đề thi HK243 – Ca 2 (bản nhớ lại) – câu 28 | Đề nhớ lại: bản PDF không giữ được định dạng gạch dưới nên không biết chính xác phần nào bị gạch. Đáp án “Chế tài” đúng nếu phần gạch dưới là “Bồi thường thiệt hại”; nếu gạch dưới “nếu làm mất hoặc hư hỏng tài sản cầm giữ” thì đáp án là “Giả định”. |
 | P10 | Cần kiểm tra lại | Câu hỏi PLDC 252 (slide trên lớp) – câu 11 | Câu trên slide 252 không kèm đáp án. Slide Chương 1 (p2) lấy ví dụ “cấm vượt đèn đỏ” cho điều luật không đủ 3 bộ phận, nên đáp án “chỉ có quy định” phù hợp với bài giảng. Một số tài liệu tách “ông, bà / anh, chị, em” thành giả định → nên hỏi lại giảng viên. |
 | P13 | Cần kiểm tra lại | Câu hỏi PLDC 252 (slide trên lớp) – câu 10 | Câu trên slide 252 không kèm đáp án. Theo cách phân tích quy phạm “chỉ nêu cách xử sự bắt buộc” trong bài giảng, đáp án là “chỉ có quy định”. Một số tài liệu coi “từng loại chất thải” là giả định → nên hỏi lại giảng viên. |
-| P15 | Cần kiểm tra lại | Câu hỏi PLDC 252 (slide trên lớp) – câu 13 | Câu tự luận trên slide 252, không có đáp án gốc. Điểm chắc chắn: có quy định cấm, không có chế tài. |
+| P15 | Cần kiểm tra lại | Câu hỏi PLDC 252 (slide trên lớp) – câu 13 | Nguyên là câu tự luận trên slide 252, không có đáp án gốc; từ 22/12/2026 đã chuyển thành trắc nghiệm 4 phương án. Điểm chắc chắn: có quy định cấm, không có chế tài; cách tách giả định/chế tài vẫn nên hỏi lại giảng viên. |
 | D13 | Cần kiểm tra lại | Đề thi cuối kỳ HK211 – Ca 3 – câu 28; Đề thi cuối kỳ HK211 – Ca 2 – câu 17 | MÂU THUẪN với đề gốc: trong file đề HK211 Ca 3, phương án A (thường là đáp án của người ra đề) là 75 triệu. Tính theo Điều 651 BLDS, bà Linh (mẹ của Bình) còn sống nên cũng thuộc hàng thừa kế thứ nhất của Bình → 225 : 4 = 56,25 triệu. Đáp án 75 triệu chỉ đúng nếu bỏ qua bà Linh. Website chọn 56,25 triệu theo điều luật; hãy hỏi lại giảng viên. |
 | D39 | Cần kiểm tra lại | Đề thi HK243 – Ca 2 (bản nhớ lại) – câu 32 | Đề nhớ lại (HK243), không có đáp án gốc. Đáp án dựa trên sơ đồ “đòi lại tài sản” trong slide; điểm còn tranh luận: nữ trang trong két sắt có được coi là rời “theo ý chí” của A hay không. |
 | D46 | Cần kiểm tra lại | Đề tham khảo – câu 14 | Đề tham khảo không có đáp án. “Đúng” dựa trên quyền định đoạt của người thừa kế sau thời điểm mở thừa kế; một số giảng viên chấm “Sai” vì đề cao ý chí người lập di chúc – nên hỏi lại. |
