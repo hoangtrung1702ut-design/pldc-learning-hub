@@ -1,145 +1,711 @@
 [
-{"id":"H42","ch":5,"tp":"Hình phạt","ty":"mcq","d":1,
-"q":"Đối tượng nào sau đây KHÔNG bị áp dụng hình phạt tử hình?",
-"o":["Người không có quốc tịch.","Người phạm tội về kinh tế.","Người phạm tội lần đầu.","Người từ đủ 75 tuổi trở lên."],
-"a":3,"st":"v",
-"e":"Khoản 2 Điều 40 BLHS 2015: không áp dụng tử hình đối với người dưới 18 tuổi khi phạm tội, phụ nữ có thai, phụ nữ đang nuôi con dưới 36 tháng tuổi, người đủ 75 tuổi trở lên khi phạm tội hoặc khi xét xử. Quốc tịch, loại tội hay việc phạm tội lần đầu không phải căn cứ loại trừ.",
-"w":["Sai.","Sai: một số tội kinh tế vẫn có thể bị tử hình (dù Luật 86/2025 đã bỏ tử hình ở 8 tội).","Sai.","Đúng."],
-"k":"Không áp dụng tử hình: người dưới 18 tuổi; phụ nữ có thai/nuôi con dưới 36 tháng; người từ đủ 75 tuổi.",
-"law":"Điều 40 BLHS 2015 (sửa đổi 2025).","ref":[["HS",72],["HS",73],["SL5",80],["SL5",82]],
-"cur":"Luật sửa đổi BLHS số 86/2025/QH15 (hiệu lực 01/7/2025) bỏ hình phạt tử hình ở 8 tội danh (trong đó có tham ô tài sản, nhận hối lộ) và bổ sung trường hợp không thi hành án tử hình đối với người mắc bệnh ung thư giai đoạn cuối. Slide bài giảng còn nhắc trường hợp nộp lại 3/4 tài sản tham ô – nội dung này đã thay đổi theo luật mới."},
-
-{"id":"H43","ch":5,"tp":"Phân loại tội phạm","ty":"mcq","d":2,
-"q":"Hãy xác định loại tội phạm tại khoản 6 Điều 309 BLHS 2015. Biết rằng “Điều 309. Tội sản xuất, tàng trữ, vận chuyển, sử dụng, phát tán, mua bán trái phép hoặc chiếm đoạt chất phóng xạ, vật liệu hạt nhân. 1. Người nào sản xuất, tàng trữ, vận chuyển, sử dụng, phát tán, mua bán trái phép hoặc chiếm đoạt chất phóng xạ, vật liệu hạt nhân, thì bị phạt tù từ 02 năm đến 07 năm. …6. Người phạm tội còn có thể bị phạt tiền từ 5.000.000 đồng đến 50.000.000 đồng, phạt quản chế hoặc cấm cư trú từ 01 năm đến 05 năm”.",
-"o":["Chỉ có tội phạm ít nghiêm trọng.","Chỉ có tội phạm nghiêm trọng.","Tội ít nghiêm trọng và nghiêm trọng.","Không phân loại tội phạm"],
-"a":3,"st":"v",
-"e":"Khoản 6 chỉ quy định hình phạt bổ sung (“người phạm tội còn có thể bị…”), không phải khung hình phạt chính → không dùng để phân loại tội phạm.",
-"w":["Sai.","Sai: khoản 1 mới là tội nghiêm trọng.","Sai.","Đúng."],
-"k":"Chỉ khung hình phạt chính mới dùng để phân loại tội phạm.","law":"Điều 9 BLHS 2015.","ref":[["HS",22],["HS",27]]},
-
-{"id":"H44","ch":5,"tp":"Phân loại tội phạm","ty":"mcq","d":2,
-"q":"Ông X bị Viện kiểm sát truy tố về tội “tài trợ khủng bố” căn cứ vào khoản 1 Điều 300 Bộ luật Hình sự năm 2015 và bị đề nghị mức án 5 năm 1 tháng tù giam. Sau khi xét xử, Tòa án tuyên 7 năm tù giam đối với ông X. Biết rằng “Điều 300. Tội tài trợ khủng bố. 1. Người nào huy động, hỗ trợ tiền, tài sản dưới bất kỳ hình thức nào cho tổ chức, cá nhân khủng bố, thì bị phạt tù từ 05 năm đến 10 năm. 2. Người chuẩn bị phạm tội này, thì bị phạt tù từ 01 năm đến 05 năm. 3. Người phạm tội còn có thể bị phạt quản chế, cấm cư trú từ 01 đến 05 năm hoặc tịch thu một phần hoặc toàn bộ tài sản”. Hành vi phạm tội của ông X thuộc loại tội phạm nào?",
-"o":["Rất nghiêm trọng","Nghiêm trọng","Ít nghiêm trọng","Đặc biệt nghiêm trọng"],
-"a":0,"st":"v",
-"e":"Ông X bị xét xử theo khoản 1 (05 – 10 năm). Mức cao nhất 10 năm → trên 7 đến 15 năm → rất nghiêm trọng. Mức VKS đề nghị (5 năm 1 tháng) hay Tòa tuyên (7 năm) không quyết định loại tội.",
-"w":["Đúng.","Sai: bẫy theo mức Tòa tuyên 7 năm.","Sai.","Sai."],
-"k":"Phân loại theo khung, không theo bản án.","law":"Điều 9, 300 BLHS 2015.","ref":[["HS",23],["SL5",30]]},
-
-{"id":"H45","ch":5,"tp":"Phân loại tội phạm","ty":"mcq","d":2,
-"q":"Khoản 3 Điều 181 BLHS 1999: “Phạm tội trong trường hợp rất nghiêm trọng hoặc đặc biệt nghiêm trọng thì bị phạt tù từ 10 năm đến 20 năm”. Hãy xác định loại tội phạm của khoản 3 Điều 181.",
-"o":["Tội phạm rất nghiêm trọng và đặc biệt nghiêm trọng","Tội phạm nghiêm trọng và rất nghiêm trọng","Chỉ có một loại tội phạm đặc biệt nghiêm trọng","Chỉ có một loại tội phạm rất nghiêm trọng"],
-"a":2,"st":"v",
-"e":"Mỗi khung hình phạt chỉ tương ứng một loại tội phạm, xác định theo mức cao nhất của khung: 20 năm → đặc biệt nghiêm trọng. Cụm từ “trường hợp rất nghiêm trọng hoặc đặc biệt nghiêm trọng” trong điều luật mô tả tình tiết định khung, không phải phân loại tội phạm – đây là bẫy.",
-"w":["Sai: bẫy theo câu chữ điều luật.","Sai.","Đúng.","Sai."],
-"k":"Một khung = một loại tội; nhìn mức cao nhất của khung.","law":"Điều 8 BLHS 1999; Điều 9 BLHS 2015.","ref":[["HS",23],["HS",27]]},
-
-{"id":"H46","ch":5,"tp":"Tổng hợp hình phạt","ty":"mcq","d":3,
-"q":"Theo khoản 4 Điều 168 Bộ luật Hình sự năm 2015, ông Vinh bị kết án về tội cướp tài sản và bị xử phạt 20 năm tù. Đang chấp hành án trong trại giam được 4 năm, ông Vinh phạm tội cố ý gây thương tích cho bạn tù và bị xử phạt 15 năm tù về tội phạm này. Thời gian thực tế chấp hành hình phạt của ông Vinh là:",
-"o":["34 năm tù giam","30 năm tù giam","31 năm tù giam","35 năm tù giam"],
-"a":0,"st":"v",
-"s":["Phạm tội mới khi đang chấp hành án → khoản 2 Điều 56.","Hình phạt chung = (20 − 4) + 15 = 31 → tối đa 30 năm.","Thời gian thực tế chấp hành = 4 năm đã chấp hành + 30 năm = 34 năm."],
-"e":"Câu hỏi về “thời gian thực tế chấp hành” khác câu hỏi “tổng hợp hình phạt” (đáp án 30 năm). Giới hạn 30 năm áp dụng cho hình phạt chung, nên trên thực tế người phạm tội mới khi đang thi hành án có thể ở tù quá 30 năm.",
-"w":["Đúng.","Bẫy: là hình phạt chung, không phải thời gian thực tế.","Sai: chưa áp dụng mức tối đa 30 năm.","Sai."],
-"k":"Tội mới khi đang thi hành án: thời gian thực tế = đã chấp hành + HPC (≤ 30).","law":"Điều 55, 56 BLHS 2015.","ref":[["HS",94],["SL5",117]]},
-
-{"id":"H47","ch":5,"tp":"Phân loại tội phạm","ty":"essay","d":2,
-"q":"Hãy xác định có bao nhiêu loại tội phạm tại Điều 208 và kể tên cụ thể loại tội phạm tại từng khoản. Biết rằng: “Điều 208. Tội làm, tàng trữ, vận chuyển, lưu hành công cụ chuyển nhượng giả hoặc các giấy tờ có giá giả khác. 1. … thì bị phạt tù từ 02 năm đến 07 năm. 2. … có trị giá tương ứng từ 10.000.000 đồng đến dưới 100.000.000 đồng, thì bị phạt tù từ 05 năm đến 10 năm. 3. … từ 100.000.000 đồng đến dưới 300.000.000 đồng, thì bị phạt tù từ 10 năm đến 15 năm. 4. … từ 300.000.000 đồng trở lên, thì bị phạt tù từ 15 năm đến 20 năm. 5. Người phạm tội còn có thể bị phạt tiền từ 10.000.000 đồng đến 100.000.000 đồng hoặc tịch thu một phần hoặc toàn bộ tài sản.”",
-"model":"• Khoản 1 (cao nhất 7 năm): tội nghiêm trọng.\n• Khoản 2 (cao nhất 10 năm): tội rất nghiêm trọng.\n• Khoản 3 (cao nhất 15 năm): tội rất nghiêm trọng.\n• Khoản 4 (cao nhất 20 năm): tội đặc biệt nghiêm trọng.\n• Khoản 5: hình phạt bổ sung → không phân loại.\n⇒ Điều 208 có 1 tội danh và 3 loại tội phạm: nghiêm trọng, rất nghiêm trọng, đặc biệt nghiêm trọng.",
-"st":"v","e":"Một điều luật quy định một tội danh nhưng có thể xếp vào nhiều loại tội phạm (slide “Lưu ý” Chương VI). Khoản 3 có mức cao nhất đúng 15 năm → vẫn là rất nghiêm trọng (trên 7 đến 15).",
-"k":"Đếm loại tội: xét từng khoản có khung hình phạt chính; bỏ khoản hình phạt bổ sung.","law":"Điều 9, 208 BLHS 2015.","ref":[["HS",22],["HS",23],["HS",27]],
-"cur":"Luật 86/2025/QH15 có điều chỉnh mức phạt tiền ở một số tội; cách phân loại theo khung tù không thay đổi."},
-
-{"id":"H48","ch":5,"tp":"Tổng hợp hình phạt","ty":"essay","d":3,
-"q":"A phạm tội trộm cắp tài sản bị Tòa án xử phạt 2 năm cải tạo không giam giữ theo khoản 1 Điều 173 BLHS 2015. Chấp hành hình phạt cải tạo không giam giữ được 12 tháng thì A lại phạm tội cố ý gây thương tích theo khoản 2 Điều 134 BLHS 2015 và bị tạm giam 3 tháng ngay sau khi gây án. Đối với tội cố ý gây thương tích, A bị Tòa án tuyên 3 năm tù. Hãy tổng hợp hình phạt của hai bản án nói trên.",
-"model":"1) Đang chấp hành án mà phạm tội mới → khoản 2 Điều 56.\n2) Phần CTKGG chưa chấp hành: 24 − 12 = 12 tháng CTKGG = 4 tháng tù (3 ngày CTKGG = 1 ngày tù).\n3) Hình phạt chung: 3 năm + 4 tháng = 3 năm 4 tháng tù.\n4) Trừ 3 tháng tạm giam → A còn phải chấp hành 3 năm 1 tháng tù.",
-"st":"v","e":"Chỉ quy đổi phần CTKGG còn lại của bản án trước.",
-"k":"Tội mới: (phần chưa chấp hành, quy đổi) + HP mới, rồi trừ tạm giam.","law":"Điều 36, 38, 55, 56 BLHS 2015.","ref":[["SL5",112],["SL5",117],["SL5",138]]},
-
-{"id":"H49","ch":5,"tp":"Án treo","ty":"essay","d":2,
-"q":"B bị Tòa án tuyên phạt 3 năm tù về tội “Trộm cắp tài sản”, nhưng cho hưởng án treo với thời gian thử thách là 5 năm. Sau 02 năm thử thách, B cố ý vi phạm nghĩa vụ của người được hưởng án treo (theo Luật Thi hành án hình sự) 2 lần thì hậu quả pháp lý đối với B là gì?",
-"model":"Theo khoản 5 Điều 65 BLHS 2015: trong thời gian thử thách, nếu người được hưởng án treo cố ý vi phạm nghĩa vụ theo Luật Thi hành án hình sự từ 02 lần trở lên thì Tòa án CÓ THỂ quyết định buộc người đó phải chấp hành hình phạt tù của bản án đã cho hưởng án treo.\n→ B có thể bị buộc chấp hành 3 năm tù. Thời gian thử thách đã trải qua (2 năm) không được trừ vào 3 năm tù; nếu trước đó B bị tạm giữ, tạm giam thì thời gian đó được trừ.",
-"st":"v","e":"“Có thể” – Tòa án cân nhắc, không bắt buộc. Khác với phạm tội mới trong thời gian thử thách (bắt buộc chấp hành và tổng hợp).",
-"k":"Vi phạm nghĩa vụ ≥ 2 lần → Tòa có thể buộc chấp hành án tù.","law":"Khoản 5 Điều 65 BLHS 2015.","ref":[["SL5",124],["SL5",127],["SL5",134]]},
-
-{"id":"H50","ch":5,"tp":"Án treo","ty":"essay","d":3,
-"q":"A phạm tội (tội X) và bị Tòa án tuyên phạt 2 năm tù nhưng cho hưởng án treo với thời gian thử thách là 4 năm. Chấp hành được 2 năm thử thách thì A bị đưa ra xét xử về một tội phạm khác (tội Y). Hãy tổng hợp hình phạt đối với A trong trường hợp nếu tội phạm Y Tòa án tuyên phạt cải tạo không giam giữ 2 năm.",
-"model":"Đề không nói tội Y được thực hiện khi nào → xét 2 trường hợp:\n(1) Tội Y thực hiện TRONG thời gian thử thách (tội mới): buộc chấp hành 2 năm tù của bản án treo và tổng hợp: 2 năm CTKGG = 8 tháng tù → hình phạt chung 2 năm 8 tháng tù (khoản 5 Điều 65, Điều 56).\n(2) Tội Y thực hiện TRƯỚC khi được hưởng án treo: không tổng hợp với bản án cho hưởng án treo; A đồng thời chấp hành 2 bản án – 2 năm CTKGG và án treo 2 năm tù (Điều 7 NQ 02/2018/NQ-HĐTP).",
-"st":"v","nt":"Slide 252 có phiên bản trắc nghiệm của câu này ghi rõ “tội phạm mới” với đáp án 2 năm 8 tháng tù.",
-"e":"Phân biệt thời điểm thực hiện tội phạm là chìa khóa của mọi bài án treo.",
-"k":"Tội mới → tổng hợp; tội cũ → chấp hành song song.","law":"Điều 56, 65 BLHS 2015; Điều 7 NQ 02/2018.","ref":[["SL5",126],["SL5",129],["SL5",131]]},
-
-{"id":"H51","ch":5,"tp":"Tổng hợp hình phạt","ty":"essay","d":3,
-"q":"Ông Minh phạm hai tội. Tội đánh bạc (2 năm cải tạo không giam giữ và bị phạt tiền 20 triệu đồng) và tội buôn bán hàng cấm (3 năm tù giam và bị phạt tiền 50 triệu đồng, cấm hành nghề 2 năm). Biết rằng trước đó Minh đã bị tạm giam 2 tháng để điều tra. Tòa án sẽ tổng hợp hình phạt cho Minh là bao nhiêu?",
-"model":"Phạm nhiều tội, xét xử cùng lúc → Điều 55.\n• Hình phạt chính: 2 năm CTKGG = 8 tháng tù → 3 năm + 8 tháng = 3 năm 8 tháng tù.\n• Phạt tiền (trong bài là hình phạt bổ sung đi kèm): cộng lại 20 + 50 = 70 triệu đồng.\n• Cấm hành nghề 2 năm: hình phạt bổ sung khác loại → chấp hành.\n⇒ Hình phạt chung: 3 năm 8 tháng tù, phạt tiền 70 triệu đồng, cấm hành nghề 2 năm.\nTrừ 2 tháng tạm giam → Minh còn phải chấp hành 3 năm 6 tháng tù (cùng các hình phạt bổ sung).",
-"st":"v","e":"Hình phạt bổ sung cùng loại tổng hợp không quá 5 năm, riêng phạt tiền thì cộng lại; khác loại thì chấp hành tất cả.",
-"k":"Tổng hợp hình phạt bổ sung: khoản 2 Điều 55.","law":"Điều 55 BLHS 2015.","ref":[["HS",88],["HS",89],["SL5",112],["SL5",113]]},
-
-{"id":"H52","ch":5,"tp":"Hình phạt","ty":"mcq","d":2,
-"q":"Theo pháp luật hình sự Việt Nam hiện hành, nhận định nào sau đây là ĐÚNG về hình phạt bổ sung?",
-"o":["Được áp dụng khi điều luật có quy định.","Được áp dụng độc lập với hình phạt chính.","Được thi hành ngay khi bản án hình sự có hiệu lực.","Không được áp dụng một cách độc lập."],
-"a":3,"st":"v","nt":"Câu trên slide HK253 không kèm đáp án. A chỉ đúng một phần (điều luật quy định là điều kiện cần, Tòa “có thể” tuyên); D là đặc điểm bản chất được slide nêu trực tiếp.",
-"e":"Slide: hình phạt bổ sung là hình phạt không được tuyên độc lập mà chỉ có thể tuyên kèm theo hình phạt chính.",
-"w":["Chưa đầy đủ: điều luật có quy định thì Tòa “có thể” áp dụng, không phải luôn áp dụng.","Sai.","Sai: ví dụ quản chế, cấm cư trú thi hành sau khi chấp hành xong hình phạt tù.","Đúng."],
-"k":"Hình phạt bổ sung: không độc lập, kèm hình phạt chính.","law":"Điều 32 BLHS 2015.","ref":[["HS",61],["SL5",66]]},
-
-{"id":"H53","ch":5,"tp":"Hình phạt","ty":"mcq","d":1,
-"q":"Biện pháp xử lý nào sau đây KHÔNG phải là hình phạt?",
-"o":["Cảnh cáo","Phạt tiền","Buộc thôi việc","Cấm hành nghề"],
-"a":2,"st":"v",
-"e":"Buộc thôi việc là hình thức kỷ luật (cán bộ, công chức, viên chức), không có trong hệ thống hình phạt của BLHS. Cảnh cáo, phạt tiền là hình phạt chính; cấm hành nghề là hình phạt bổ sung.",
-"w":["Là hình phạt chính.","Là hình phạt chính (hoặc bổ sung).","Đúng: chế tài kỷ luật.","Là hình phạt bổ sung."],
-"k":"Phân biệt chế tài hình sự – hành chính – kỷ luật – dân sự.","law":"Điều 32 BLHS 2015.","ref":[["HS",62],["PL",34]]},
-
-{"id":"H54","ch":5,"tp":"Tổng hợp hình phạt","ty":"mcq","d":2,
-"q":"Nguyễn Văn A phạm 2 tội: Tội đua xe trái phép (khoản 1 Điều 207), Tòa tuyên hình phạt 2 năm cải tạo không giam giữ; Tội gây rối trật tự công cộng (Khoản 1 Điều 245), Tòa tuyên hình phạt 2 năm cải tạo không giam giữ. Hãy tổng hợp hình phạt đối với A.",
-"o":["4 năm cải tạo không giam giữ","3 năm cải tạo không giam giữ","1 năm tù giam","1 năm 8 tháng tù giam"],
-"a":1,"st":"v",
-"e":"Hai hình phạt cùng loại CTKGG → cộng lại nhưng không vượt quá 03 năm (điểm a khoản 1 Điều 55) → 3 năm CTKGG. Không quy đổi sang tù vì không có hình phạt tù.",
-"w":["Sai: vượt mức tối đa 3 năm.","Đúng.","Sai: quy đổi 3 năm CTKGG sang tù là không đúng.","Sai: quy đổi 4 năm CTKGG không có căn cứ."],
-"k":"Cùng loại CTKGG: cộng lại, tối đa 3 năm.","law":"Điều 55 BLHS 2015.","ref":[["HS",87],["SL5",111]]},
-
-{"id":"H55","ch":5,"tp":"Tổng hợp hình phạt","ty":"mcq","d":2,
-"q":"Phan Văn T phạm 2 tội: Tội đánh bạc - 3 năm cải tạo không giam giữ; Tội cố ý gây thương tích - 3 năm tù giam; T đã bị tạm giam 3 tháng trước khi xét xử. Hỏi: T phải chấp hành hình phạt trong thời gian bao lâu? Biết rằng 1 ngày tạm giữ, tạm giam = 1 ngày tù.",
-"o":["4 năm tù giam","3 năm 9 tháng tù giam","Không tổng hợp","4 năm 02 tháng tù giam"],
-"a":1,"st":"v",
-"s":["3 năm CTKGG = 1 năm tù.","Hình phạt chung: 3 + 1 = 4 năm tù.","Trừ 3 tháng tạm giam → phải chấp hành 3 năm 9 tháng."],
-"e":"Câu hỏi “phải chấp hành bao lâu” → trừ tạm giam. Slide có cùng bài với câu hỏi “Tòa án sẽ tổng hợp là bao nhiêu” → 4 năm.",
-"w":["Là hình phạt chung (chưa trừ tạm giam).","Đúng.","Sai.","Sai."],
-"k":"Đọc kỹ câu hỏi: “tổng hợp” hay “còn phải chấp hành”.","law":"Điều 38, 55 BLHS 2015.","ref":[["SL5",112]]},
-
-{"id":"H56","ch":5,"tp":"Tổng hợp hình phạt","ty":"mcq","d":2,
-"q":"Phan Văn T phạm 2 tội: Tội đánh bạc - 3 năm cải tạo không giam giữ; Tội cố ý gây thương tích - 3 năm tù giam; T đã bị tạm giam 3 tháng trước khi xét xử. Hỏi: Tòa án sẽ tổng hợp hình phạt là bao nhiêu? Biết rằng: 1 ngày tạm giam, tạm giữ = 1 ngày tù.",
-"o":["4 năm tù giam","3 năm 9 tháng tù giam","Không tổng hợp","4 năm 02 tháng tù giam"],
-"a":0,"st":"v",
-"e":"Hình phạt chung do Tòa tổng hợp: 3 năm tù + (3 năm CTKGG = 1 năm tù) = 4 năm tù. Thời gian tạm giam được trừ vào thời hạn chấp hành hình phạt chung, không làm thay đổi mức hình phạt chung.",
-"w":["Đúng.","Là thời gian còn phải chấp hành.","Sai.","Sai."],
-"k":"Hình phạt chung ≠ thời gian còn phải chấp hành.","law":"Điều 55 BLHS 2015.","ref":[["SL5",112]]},
-
-{"id":"H57","ch":5,"tp":"Tổng hợp hình phạt","ty":"mcq","d":3,
-"q":"Năm 2016, Tiến bị Toà án xử phạt 20 năm tù về tội giết người, đang chấp hành bản án được 04 năm thì Tiến bị đưa ra xét xử về tội cướp tài sản thực hiện năm 2010 và bị Tòa án kết án 15 năm tù. Hãy tổng hợp hình phạt đối với Tiến?",
-"o":["26 năm","31 năm","30 năm","25 năm"],
-"a":2,"st":"v",
-"s":["Tội cướp (2010) thực hiện trước bản án 2016 → khoản 1 Điều 56.","HPC = 20 + 15 = 35 → tối đa 30 năm.","Trừ 4 năm đã chấp hành → còn phải chấp hành 26 năm (không phải điều câu hỏi hỏi)."],
-"e":"Slide giảng viên có bài tương tự: “Quyết định hình phạt chung: 20 + 15 = 35 ⇒ 30 năm tù; A phải chấp hành hình phạt của bản án mới sau khi tổng hợp: 30 − 3 = 27 năm tù”.",
-"w":["Là thời gian còn phải chấp hành.","Sai: tính theo công thức tội mới và chưa áp trần.","Đúng.","Sai."],
-"k":"Tội CŨ: HPC = HP1 + HP2 (≤ 30) − đã chấp hành = phần còn lại.","law":"Điều 56 BLHS 2015.","ref":[["HS",92],["SL5",116]]},
-
-{"id":"H58","ch":5,"tp":"Tổng hợp hình phạt","ty":"essay","d":2,
-"q":"Năm 2020, A chấp hành bản án 15 năm tù về tội cướp tài sản được 3 năm thì bị đưa ra xét xử về tội giết người (đã được thực hiện vào năm 2017 trước khi A phạm tội cướp tài sản) và bị Tòa án kết án 20 năm tù. Tổng hợp hình phạt đối với A.",
-"model":"(Lời giải trên slide giảng viên)\n• Tội giết người thực hiện trước bản án → khoản 1 Điều 56.\n• Hình phạt của bản án đang xét xử: 20 năm tù.\n• Quyết định hình phạt chung: 20 + 15 = 35 ⇒ 30 năm tù.\n• A phải chấp hành hình phạt sau khi tổng hợp: 30 − 3 = 27 năm tù.",
-"st":"v","e":"Ví dụ mẫu của dạng “tội cũ”.","k":"Tội cũ: cộng toàn bộ, áp trần, trừ phần đã chấp hành.","law":"Điều 56 BLHS 2015.","ref":[["SL5",116]]},
-
-{"id":"H59","ch":5,"tp":"Án treo","ty":"mcq","d":3,
-"q":"A phạm tội (tội X) và bị Tòa án tuyên phạt 2 năm tù nhưng cho hưởng án treo với thời gian thử thách là 4 năm. Chấp hành được 2 năm thử thách thì A bị đưa ra xét xử về một tội phạm mới (tội Y). Hãy tổng hợp hình phạt đối với A trong trường hợp nếu tội phạm Y Tòa án tuyên phạt cải tạo không giam giữ 2 năm.",
-"o":["2 năm 8 tháng tù","4 năm tù","Không tổng hợp hình phạt","Án treo và 2 năm tù"],
-"a":0,"st":"v",
-"s":["Phạm tội mới trong thời gian thử thách → buộc chấp hành 2 năm tù của bản án treo (khoản 5 Điều 65).","2 năm CTKGG = 8 tháng tù.","Hình phạt chung: 2 năm + 8 tháng = 2 năm 8 tháng tù."],
-"e":"Khác với trường hợp tội Y được thực hiện trước khi hưởng án treo (không tổng hợp).",
-"w":["Đúng.","Sai: nhầm thời gian thử thách với hình phạt.","Sai: chỉ đúng với tội cũ.","Sai."],
-"k":"Án treo + tội mới → tổng hợp bắt buộc.","law":"Điều 56, 65 BLHS 2015.","ref":[["SL5",126],["SL5",129]]},
-
-{"id":"H60","ch":5,"tp":"Tổng hợp hình phạt","ty":"essay","d":3,
-"q":"Ngày 01/05/2021, bà Ngọc bị khởi tố tội trộm cắp tài sản nhưng được tại ngoại. Ngày 01/08/2021, Tòa tuyên bà Ngọc 27 tháng cải tạo không giam giữ. Ngày 01/02/2022, bà Ngọc phạm tội gá bạc nên bị bắt tạm giam; ngày 01/08/2022, Tòa tuyên bà Ngọc 03 năm tù về tội gá bạc. Tính từ ngày 01/08/2022, thời gian bà Ngọc phải tiếp tục chấp hành hình phạt là bao nhiêu?",
-"model":"1) CTKGG từ 01/8/2021 đến 01/02/2022: đã chấp hành 6 tháng → còn 21 tháng CTKGG = 7 tháng tù.\n2) Phạm tội mới khi đang chấp hành án → khoản 2 Điều 56: 7 tháng + 36 tháng = 43 tháng tù.\n3) Trừ tạm giam 01/02/2022 – 01/08/2022 = 6 tháng → còn 37 tháng tù (3 năm 1 tháng).",
-"st":"v","e":"Cùng dạng với câu ông Quang (đề HK243).","k":"Tội mới: phần còn lại (quy đổi) + HP mới − tạm giam.","law":"Điều 38, 56 BLHS 2015.","ref":[["SL5",112],["SL5",117]]}
+ {
+  "id": "H42",
+  "ch": 5,
+  "tp": "Hình phạt",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Đối tượng nào sau đây KHÔNG bị áp dụng hình phạt tử hình?",
+  "o": [
+   "Người không có quốc tịch.",
+   "Người phạm tội về kinh tế.",
+   "Người phạm tội lần đầu.",
+   "Người từ đủ 75 tuổi trở lên."
+  ],
+  "a": 3,
+  "st": "v",
+  "e": "Khoản 2 Điều 40 BLHS 2015: không áp dụng tử hình đối với người dưới 18 tuổi khi phạm tội, phụ nữ có thai, phụ nữ đang nuôi con dưới 36 tháng tuổi, người đủ 75 tuổi trở lên khi phạm tội hoặc khi xét xử. Quốc tịch, loại tội hay việc phạm tội lần đầu không phải căn cứ loại trừ.",
+  "w": [
+   "Sai.",
+   "Sai: một số tội kinh tế vẫn có thể bị tử hình (dù Luật 86/2025 đã bỏ tử hình ở 8 tội).",
+   "Sai.",
+   "Đúng."
+  ],
+  "k": "Không áp dụng tử hình: người dưới 18 tuổi; phụ nữ có thai/nuôi con dưới 36 tháng; người từ đủ 75 tuổi.",
+  "law": "Điều 40 BLHS 2015 (sửa đổi 2025).",
+  "ref": [
+   [
+    "HS",
+    72
+   ],
+   [
+    "HS",
+    73
+   ],
+   [
+    "SL5",
+    80
+   ],
+   [
+    "SL5",
+    82
+   ]
+  ],
+  "cur": "Luật sửa đổi BLHS số 86/2025/QH15 (hiệu lực 01/7/2025) bỏ hình phạt tử hình ở 8 tội danh (trong đó có tham ô tài sản, nhận hối lộ) và bổ sung trường hợp không thi hành án tử hình đối với người mắc bệnh ung thư giai đoạn cuối. Slide bài giảng còn nhắc trường hợp nộp lại 3/4 tài sản tham ô – nội dung này đã thay đổi theo luật mới."
+ },
+ {
+  "id": "H43",
+  "ch": 5,
+  "tp": "Phân loại tội phạm",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Hãy xác định loại tội phạm tại khoản 6 Điều 309 BLHS 2015. Biết rằng “Điều 309. Tội sản xuất, tàng trữ, vận chuyển, sử dụng, phát tán, mua bán trái phép hoặc chiếm đoạt chất phóng xạ, vật liệu hạt nhân. 1. Người nào sản xuất, tàng trữ, vận chuyển, sử dụng, phát tán, mua bán trái phép hoặc chiếm đoạt chất phóng xạ, vật liệu hạt nhân, thì bị phạt tù từ 02 năm đến 07 năm. …6. Người phạm tội còn có thể bị phạt tiền từ 5.000.000 đồng đến 50.000.000 đồng, phạt quản chế hoặc cấm cư trú từ 01 năm đến 05 năm”.",
+  "o": [
+   "Chỉ có tội phạm ít nghiêm trọng.",
+   "Chỉ có tội phạm nghiêm trọng.",
+   "Tội ít nghiêm trọng và nghiêm trọng.",
+   "Không phân loại tội phạm"
+  ],
+  "a": 3,
+  "st": "v",
+  "e": "Khoản 6 chỉ quy định hình phạt bổ sung (“người phạm tội còn có thể bị…”), không phải khung hình phạt chính → không dùng để phân loại tội phạm.",
+  "w": [
+   "Sai.",
+   "Sai: khoản 1 mới là tội nghiêm trọng.",
+   "Sai.",
+   "Đúng."
+  ],
+  "k": "Chỉ khung hình phạt chính mới dùng để phân loại tội phạm.",
+  "law": "Điều 9 BLHS 2015.",
+  "ref": [
+   [
+    "HS",
+    22
+   ],
+   [
+    "HS",
+    27
+   ]
+  ]
+ },
+ {
+  "id": "H44",
+  "ch": 5,
+  "tp": "Phân loại tội phạm",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Ông X bị Viện kiểm sát truy tố về tội “tài trợ khủng bố” căn cứ vào khoản 1 Điều 300 Bộ luật Hình sự năm 2015 và bị đề nghị mức án 5 năm 1 tháng tù giam. Sau khi xét xử, Tòa án tuyên 7 năm tù giam đối với ông X. Biết rằng “Điều 300. Tội tài trợ khủng bố. 1. Người nào huy động, hỗ trợ tiền, tài sản dưới bất kỳ hình thức nào cho tổ chức, cá nhân khủng bố, thì bị phạt tù từ 05 năm đến 10 năm. 2. Người chuẩn bị phạm tội này, thì bị phạt tù từ 01 năm đến 05 năm. 3. Người phạm tội còn có thể bị phạt quản chế, cấm cư trú từ 01 đến 05 năm hoặc tịch thu một phần hoặc toàn bộ tài sản”. Hành vi phạm tội của ông X thuộc loại tội phạm nào?",
+  "o": [
+   "Rất nghiêm trọng",
+   "Nghiêm trọng",
+   "Ít nghiêm trọng",
+   "Đặc biệt nghiêm trọng"
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Ông X bị xét xử theo khoản 1 (05 – 10 năm). Mức cao nhất 10 năm → trên 7 đến 15 năm → rất nghiêm trọng. Mức VKS đề nghị (5 năm 1 tháng) hay Tòa tuyên (7 năm) không quyết định loại tội.",
+  "w": [
+   "Đúng.",
+   "Sai: bẫy theo mức Tòa tuyên 7 năm.",
+   "Sai.",
+   "Sai."
+  ],
+  "k": "Phân loại theo khung, không theo bản án.",
+  "law": "Điều 9, 300 BLHS 2015.",
+  "ref": [
+   [
+    "HS",
+    23
+   ],
+   [
+    "SL5",
+    30
+   ]
+  ]
+ },
+ {
+  "id": "H45",
+  "ch": 5,
+  "tp": "Phân loại tội phạm",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Khoản 3 Điều 181 BLHS 1999: “Phạm tội trong trường hợp rất nghiêm trọng hoặc đặc biệt nghiêm trọng thì bị phạt tù từ 10 năm đến 20 năm”. Hãy xác định loại tội phạm của khoản 3 Điều 181.",
+  "o": [
+   "Tội phạm rất nghiêm trọng và đặc biệt nghiêm trọng",
+   "Tội phạm nghiêm trọng và rất nghiêm trọng",
+   "Chỉ có một loại tội phạm đặc biệt nghiêm trọng",
+   "Chỉ có một loại tội phạm rất nghiêm trọng"
+  ],
+  "a": 2,
+  "st": "v",
+  "e": "Mỗi khung hình phạt chỉ tương ứng một loại tội phạm, xác định theo mức cao nhất của khung: 20 năm → đặc biệt nghiêm trọng. Cụm từ “trường hợp rất nghiêm trọng hoặc đặc biệt nghiêm trọng” trong điều luật mô tả tình tiết định khung, không phải phân loại tội phạm – đây là bẫy.",
+  "w": [
+   "Sai: bẫy theo câu chữ điều luật.",
+   "Sai.",
+   "Đúng.",
+   "Sai."
+  ],
+  "k": "Một khung = một loại tội; nhìn mức cao nhất của khung.",
+  "law": "Điều 8 BLHS 1999; Điều 9 BLHS 2015.",
+  "ref": [
+   [
+    "HS",
+    23
+   ],
+   [
+    "HS",
+    27
+   ]
+  ]
+ },
+ {
+  "id": "H46",
+  "ch": 5,
+  "tp": "Tổng hợp hình phạt",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Theo khoản 4 Điều 168 Bộ luật Hình sự năm 2015, ông Vinh bị kết án về tội cướp tài sản và bị xử phạt 20 năm tù. Đang chấp hành án trong trại giam được 4 năm, ông Vinh phạm tội cố ý gây thương tích cho bạn tù và bị xử phạt 15 năm tù về tội phạm này. Thời gian thực tế chấp hành hình phạt của ông Vinh là:",
+  "o": [
+   "34 năm tù giam",
+   "30 năm tù giam",
+   "31 năm tù giam",
+   "35 năm tù giam"
+  ],
+  "a": 0,
+  "st": "v",
+  "s": [
+   "Phạm tội mới khi đang chấp hành án → khoản 2 Điều 56.",
+   "Hình phạt chung = (20 − 4) + 15 = 31 → tối đa 30 năm.",
+   "Thời gian thực tế chấp hành = 4 năm đã chấp hành + 30 năm = 34 năm."
+  ],
+  "e": "Câu hỏi về “thời gian thực tế chấp hành” khác câu hỏi “tổng hợp hình phạt” (đáp án 30 năm). Giới hạn 30 năm áp dụng cho hình phạt chung, nên trên thực tế người phạm tội mới khi đang thi hành án có thể ở tù quá 30 năm.",
+  "w": [
+   "Đúng.",
+   "Bẫy: là hình phạt chung, không phải thời gian thực tế.",
+   "Sai: chưa áp dụng mức tối đa 30 năm.",
+   "Sai."
+  ],
+  "k": "Tội mới khi đang thi hành án: thời gian thực tế = đã chấp hành + HPC (≤ 30).",
+  "law": "Điều 55, 56 BLHS 2015.",
+  "ref": [
+   [
+    "HS",
+    94
+   ],
+   [
+    "SL5",
+    117
+   ]
+  ]
+ },
+ {
+  "id": "H47",
+  "ch": 5,
+  "tp": "Phân loại tội phạm",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Hãy xác định có bao nhiêu loại tội phạm tại Điều 208 và kể tên cụ thể loại tội phạm tại từng khoản. Biết rằng: “Điều 208. Tội làm, tàng trữ, vận chuyển, lưu hành công cụ chuyển nhượng giả hoặc các giấy tờ có giá giả khác. 1. … thì bị phạt tù từ 02 năm đến 07 năm. 2. … có trị giá tương ứng từ 10.000.000 đồng đến dưới 100.000.000 đồng, thì bị phạt tù từ 05 năm đến 10 năm. 3. … từ 100.000.000 đồng đến dưới 300.000.000 đồng, thì bị phạt tù từ 10 năm đến 15 năm. 4. … từ 300.000.000 đồng trở lên, thì bị phạt tù từ 15 năm đến 20 năm. 5. Người phạm tội còn có thể bị phạt tiền từ 10.000.000 đồng đến 100.000.000 đồng hoặc tịch thu một phần hoặc toàn bộ tài sản.”",
+  "st": "v",
+  "e": "Một điều luật quy định một tội danh nhưng có thể xếp vào nhiều loại tội phạm (slide “Lưu ý” Chương VI). Khoản 3 có mức cao nhất đúng 15 năm → vẫn là rất nghiêm trọng (trên 7 đến 15).",
+  "k": "Đếm loại tội: xét từng khoản có khung hình phạt chính; bỏ khoản hình phạt bổ sung.",
+  "law": "Điều 9, 208 BLHS 2015.",
+  "ref": [
+   [
+    "HS",
+    22
+   ],
+   [
+    "HS",
+    23
+   ],
+   [
+    "HS",
+    27
+   ]
+  ],
+  "cur": "Luật 86/2025/QH15 có điều chỉnh mức phạt tiền ở một số tội; cách phân loại theo khung tù không thay đổi.",
+  "o": [
+   "1 tội danh, 3 loại tội phạm: khoản 1 là tội nghiêm trọng; khoản 2 và khoản 3 là tội rất nghiêm trọng; khoản 4 là tội đặc biệt nghiêm trọng.",
+   "1 tội danh, 4 loại tội phạm tương ứng với 4 khoản: nghiêm trọng, rất nghiêm trọng, rất nghiêm trọng, đặc biệt nghiêm trọng — đếm theo đúng số khoản.",
+   "4 tội danh khác nhau, mỗi khoản là một tội danh riêng với mức độ nghiêm trọng tăng dần.",
+   "1 tội danh, 2 loại tội phạm: nghiêm trọng (khoản 1, 2) và đặc biệt nghiêm trọng (khoản 3, 4)."
+  ],
+  "a": 0,
+  "w": [
+   "Đúng. Điều luật quy định một tội danh nhưng có nhiều khung hình phạt ứng với nhiều loại tội phạm: khoản 1 (tù đến 7 năm) = nghiêm trọng; khoản 2, 3 (tù đến 10 và 15 năm) = rất nghiêm trọng; khoản 4 (tù đến 20 năm) = đặc biệt nghiêm trọng. Khoản 5 là hình phạt bổ sung, không tính vào phân loại.",
+   "Sai. Không đếm 'loại tội phạm' theo số khoản — khoản 2 và khoản 3 tuy khác khoản nhưng cùng khung hình phạt tối đa trên 7 đến 15 năm nên cùng thuộc loại rất nghiêm trọng, chỉ tính là 1 loại.",
+   "Sai. Một điều luật có thể quy định nhiều khung hình phạt (nhiều khoản) nhưng vẫn chỉ là một tội danh duy nhất; các khoản chỉ thể hiện mức độ nghiêm trọng khác nhau của cùng một hành vi phạm tội.",
+   "Sai. Khoản 1 (tù đến 7 năm) là tội nghiêm trọng, còn khoản 2 và 3 (tù đến 10 và 15 năm) là tội rất nghiêm trọng, không gộp chung với khoản 1; bỏ sót loại rất nghiêm trọng."
+  ]
+ },
+ {
+  "id": "H48",
+  "ch": 5,
+  "tp": "Tổng hợp hình phạt",
+  "ty": "mcq",
+  "d": 3,
+  "q": "A phạm tội trộm cắp tài sản bị Tòa án xử phạt 2 năm cải tạo không giam giữ theo khoản 1 Điều 173 BLHS 2015. Chấp hành hình phạt cải tạo không giam giữ được 12 tháng thì A lại phạm tội cố ý gây thương tích theo khoản 2 Điều 134 BLHS 2015 và bị tạm giam 3 tháng ngay sau khi gây án. Đối với tội cố ý gây thương tích, A bị Tòa án tuyên 3 năm tù. Hãy tổng hợp hình phạt của hai bản án nói trên.",
+  "st": "v",
+  "e": "Chỉ quy đổi phần CTKGG còn lại của bản án trước.",
+  "k": "Tội mới: (phần chưa chấp hành, quy đổi) + HP mới, rồi trừ tạm giam.",
+  "law": "Điều 36, 38, 55, 56 BLHS 2015.",
+  "ref": [
+   [
+    "SL5",
+    112
+   ],
+   [
+    "SL5",
+    117
+   ],
+   [
+    "SL5",
+    138
+   ]
+  ],
+  "o": [
+   "3 năm 1 tháng tù.",
+   "3 năm 4 tháng tù (không trừ thời gian tạm giam).",
+   "5 năm tù (cộng toàn bộ 2 năm CTKGG quy đổi thành tù và 3 năm tù, không trừ phần đã chấp hành).",
+   "3 năm tù (chỉ tính hình phạt của tội mới, không tổng hợp với phần CTKGG còn lại)."
+  ],
+  "a": 0,
+  "w": [
+   "Đúng. Phần CTKGG chưa chấp hành: 24 − 12 = 12 tháng, quy đổi 3 ngày CTKGG = 1 ngày tù → 4 tháng tù; tổng hợp với 3 năm tù của tội mới = 3 năm 4 tháng tù; trừ 3 tháng đã tạm giam → còn phải chấp hành 3 năm 1 tháng tù.",
+   "Sai. Thời gian tạm giam (3 tháng) phải được trừ vào hình phạt tù đã tổng hợp.",
+   "Sai. Chỉ được quy đổi và cộng phần hình phạt CTKGG CHƯA chấp hành (12 tháng còn lại, không phải toàn bộ 24 tháng), vì 12 tháng đầu A đã chấp hành xong rồi.",
+   "Sai. Khi đang chấp hành án mà phạm tội mới (khoản 2 Điều 56 BLHS), phải tổng hợp hình phạt của bản án mới với phần hình phạt chưa chấp hành của bản án trước (sau khi quy đổi), không được bỏ qua phần còn lại của bản án trước."
+  ]
+ },
+ {
+  "id": "H49",
+  "ch": 5,
+  "tp": "Án treo",
+  "ty": "mcq",
+  "d": 2,
+  "q": "B bị Tòa án tuyên phạt 3 năm tù về tội “Trộm cắp tài sản”, nhưng cho hưởng án treo với thời gian thử thách là 5 năm. Sau 02 năm thử thách, B cố ý vi phạm nghĩa vụ của người được hưởng án treo (theo Luật Thi hành án hình sự) 2 lần thì hậu quả pháp lý đối với B là gì?",
+  "st": "v",
+  "e": "“Có thể” – Tòa án cân nhắc, không bắt buộc. Khác với phạm tội mới trong thời gian thử thách (bắt buộc chấp hành và tổng hợp).",
+  "k": "Vi phạm nghĩa vụ ≥ 2 lần → Tòa có thể buộc chấp hành án tù.",
+  "law": "Khoản 5 Điều 65 BLHS 2015.",
+  "ref": [
+   [
+    "SL5",
+    124
+   ],
+   [
+    "SL5",
+    127
+   ],
+   [
+    "SL5",
+    134
+   ]
+  ],
+  "o": [
+   "Tòa án có thể quyết định buộc B phải chấp hành hình phạt 3 năm tù của bản án đã cho hưởng án treo; 2 năm thử thách đã qua không được trừ vào hình phạt tù này.",
+   "Tòa án bắt buộc phải tổng hợp hình phạt mới với 3 năm tù, giống như trường hợp phạm tội mới trong thời gian thử thách.",
+   "B đương nhiên được coi là đã chấp hành xong hình phạt vì đã trải qua 2/5 thời gian thử thách.",
+   "Tòa án chỉ có thể kéo dài thêm thời gian thử thách, không được buộc B chấp hành hình phạt tù."
+  ],
+  "a": 0,
+  "w": [
+   "Đúng. Theo khoản 5 Điều 65 BLHS 2015, nếu người được hưởng án treo cố ý vi phạm nghĩa vụ từ 2 lần trở lên, Tòa án CÓ THỂ (không bắt buộc) quyết định buộc chấp hành hình phạt tù của bản án đã cho hưởng án treo; thời gian thử thách đã qua không được trừ vào hình phạt tù.",
+   "Sai. 'Bắt buộc tổng hợp hình phạt' chỉ áp dụng khi người đang hưởng án treo phạm tội mới trong thời gian thử thách; vi phạm nghĩa vụ của án treo chỉ khiến Tòa án CÓ THỂ buộc chấp hành hình phạt tù cũ, không phải tổng hợp hình phạt mới.",
+   "Sai. Việc đã trải qua một phần thời gian thử thách không đương nhiên miễn trừ nghĩa vụ chấp hành án nếu người đó vi phạm nghĩa vụ của án treo.",
+   "Sai. Khoản 5 Điều 65 BLHS cho phép Tòa án buộc chấp hành hình phạt tù của bản án treo, không chỉ dừng ở việc kéo dài thời gian thử thách."
+  ]
+ },
+ {
+  "id": "H50",
+  "ch": 5,
+  "tp": "Án treo",
+  "ty": "mcq",
+  "d": 3,
+  "q": "A phạm tội (tội X) và bị Tòa án tuyên phạt 2 năm tù nhưng cho hưởng án treo với thời gian thử thách là 4 năm. Chấp hành được 2 năm thử thách thì A bị đưa ra xét xử về một tội phạm khác (tội Y). Hãy tổng hợp hình phạt đối với A trong trường hợp nếu tội phạm Y Tòa án tuyên phạt cải tạo không giam giữ 2 năm.",
+  "st": "v",
+  "nt": "Slide 252 có phiên bản trắc nghiệm của câu này ghi rõ “tội phạm mới” với đáp án 2 năm 8 tháng tù.",
+  "e": "Phân biệt thời điểm thực hiện tội phạm là chìa khóa của mọi bài án treo.",
+  "k": "Tội mới → tổng hợp; tội cũ → chấp hành song song.",
+  "law": "Điều 56, 65 BLHS 2015; Điều 7 NQ 02/2018.",
+  "ref": [
+   [
+    "SL5",
+    126
+   ],
+   [
+    "SL5",
+    129
+   ],
+   [
+    "SL5",
+    131
+   ]
+  ],
+  "o": [
+   "Cần phân biệt theo thời điểm phạm tội Y: nếu Y thực hiện trong thời gian thử thách (tội mới) → tổng hợp thành 2 năm 8 tháng tù; nếu Y thực hiện trước khi được hưởng án treo → chấp hành song song 2 năm CTKGG và bản án treo 2 năm tù, không tổng hợp.",
+   "Luôn tổng hợp hình phạt thành 2 năm 8 tháng tù, không phụ thuộc vào thời điểm thực hiện tội Y.",
+   "Luôn chấp hành song song cả hai bản án (2 năm CTKGG và án treo 2 năm tù), vì đây là hai tội khác nhau nên không được tổng hợp.",
+   "Tổng hợp thành 2 năm tù (án treo) + 2 năm CTKGG = 4 năm tù, cộng trực tiếp không quy đổi."
+  ],
+  "a": 0,
+  "w": [
+   "Đúng. Đề không nói rõ tội Y xảy ra trước hay trong thời gian thử thách nên phải xét hai trường hợp: (1) nếu là tội mới thì áp dụng khoản 5 Điều 65 và Điều 56, quy đổi 2 năm CTKGG = 8 tháng tù, tổng hợp với 2 năm tù của án treo = 2 năm 8 tháng tù; (2) nếu tội Y đã thực hiện trước khi được hưởng án treo thì không tổng hợp, A chấp hành song song hai bản án theo Điều 7 Nghị quyết 02/2018/NQ-HĐTP.",
+   "Sai. Chỉ đúng trong trường hợp tội Y là tội mới (thực hiện trong thời gian thử thách); nếu tội Y xảy ra trước khi A được hưởng án treo thì không được tổng hợp mà phải chấp hành song song cả hai bản án.",
+   "Sai. Chỉ đúng khi tội Y được thực hiện trước khi A được hưởng án treo; nếu tội Y là tội mới phát sinh trong thời gian thử thách thì phải tổng hợp hình phạt theo khoản 5 Điều 65 và Điều 56 BLHS.",
+   "Sai. Hình phạt cải tạo không giam giữ phải được quy đổi sang tù (3 ngày CTKGG = 1 ngày tù) trước khi cộng với hình phạt tù, không được cộng trực tiếp số năm của hai loại hình phạt khác nhau."
+  ]
+ },
+ {
+  "id": "H51",
+  "ch": 5,
+  "tp": "Tổng hợp hình phạt",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Ông Minh phạm hai tội. Tội đánh bạc (2 năm cải tạo không giam giữ và bị phạt tiền 20 triệu đồng) và tội buôn bán hàng cấm (3 năm tù giam và bị phạt tiền 50 triệu đồng, cấm hành nghề 2 năm). Biết rằng trước đó Minh đã bị tạm giam 2 tháng để điều tra. Tòa án sẽ tổng hợp hình phạt cho Minh là bao nhiêu?",
+  "st": "v",
+  "e": "Hình phạt bổ sung cùng loại tổng hợp không quá 5 năm, riêng phạt tiền thì cộng lại; khác loại thì chấp hành tất cả.",
+  "k": "Tổng hợp hình phạt bổ sung: khoản 2 Điều 55.",
+  "law": "Điều 55 BLHS 2015.",
+  "ref": [
+   [
+    "HS",
+    88
+   ],
+   [
+    "HS",
+    89
+   ],
+   [
+    "SL5",
+    112
+   ],
+   [
+    "SL5",
+    113
+   ]
+  ],
+  "o": [
+   "3 năm 6 tháng tù, phạt tiền 70 triệu đồng, cấm hành nghề 2 năm.",
+   "3 năm 8 tháng tù (không trừ thời gian tạm giam), phạt tiền 70 triệu đồng, cấm hành nghề 2 năm.",
+   "3 năm 6 tháng tù, phạt tiền lấy mức cao nhất trong hai mức (50 triệu đồng), cấm hành nghề 2 năm.",
+   "5 năm tù (cộng trực tiếp 2 năm và 3 năm, không quy đổi CTKGG), phạt tiền 70 triệu đồng."
+  ],
+  "a": 0,
+  "w": [
+   "Đúng. Phạm nhiều tội xét xử cùng lúc (Điều 55): hình phạt chính 2 năm CTKGG quy đổi = 8 tháng tù, cộng 3 năm tù = 3 năm 8 tháng; trừ 2 tháng tạm giam → còn 3 năm 6 tháng tù. Phạt tiền (hình phạt bổ sung cùng loại) được cộng lại: 20 + 50 = 70 triệu đồng. Cấm hành nghề (khác loại) vẫn chấp hành riêng: 2 năm.",
+   "Sai. Phải trừ đi 2 tháng đã bị tạm giam vào hình phạt tù đã tổng hợp.",
+   "Sai. Phạt tiền là hình phạt bổ sung cùng loại nên được CỘNG lại với nhau (20 + 50 = 70 triệu), không phải lấy mức cao nhất.",
+   "Sai. Hình phạt cải tạo không giam giữ (2 năm) phải quy đổi sang tù trước khi cộng, không được cộng trực tiếp số năm của hai loại hình phạt khác nhau."
+  ]
+ },
+ {
+  "id": "H52",
+  "ch": 5,
+  "tp": "Hình phạt",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo pháp luật hình sự Việt Nam hiện hành, nhận định nào sau đây là ĐÚNG về hình phạt bổ sung?",
+  "o": [
+   "Được áp dụng khi điều luật có quy định.",
+   "Được áp dụng độc lập với hình phạt chính.",
+   "Được thi hành ngay khi bản án hình sự có hiệu lực.",
+   "Không được áp dụng một cách độc lập."
+  ],
+  "a": 3,
+  "st": "v",
+  "nt": "Câu trên slide HK253 không kèm đáp án. A chỉ đúng một phần (điều luật quy định là điều kiện cần, Tòa “có thể” tuyên); D là đặc điểm bản chất được slide nêu trực tiếp.",
+  "e": "Slide: hình phạt bổ sung là hình phạt không được tuyên độc lập mà chỉ có thể tuyên kèm theo hình phạt chính.",
+  "w": [
+   "Chưa đầy đủ: điều luật có quy định thì Tòa “có thể” áp dụng, không phải luôn áp dụng.",
+   "Sai.",
+   "Sai: ví dụ quản chế, cấm cư trú thi hành sau khi chấp hành xong hình phạt tù.",
+   "Đúng."
+  ],
+  "k": "Hình phạt bổ sung: không độc lập, kèm hình phạt chính.",
+  "law": "Điều 32 BLHS 2015.",
+  "ref": [
+   [
+    "HS",
+    61
+   ],
+   [
+    "SL5",
+    66
+   ]
+  ]
+ },
+ {
+  "id": "H53",
+  "ch": 5,
+  "tp": "Hình phạt",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Biện pháp xử lý nào sau đây KHÔNG phải là hình phạt?",
+  "o": [
+   "Cảnh cáo",
+   "Phạt tiền",
+   "Buộc thôi việc",
+   "Cấm hành nghề"
+  ],
+  "a": 2,
+  "st": "v",
+  "e": "Buộc thôi việc là hình thức kỷ luật (cán bộ, công chức, viên chức), không có trong hệ thống hình phạt của BLHS. Cảnh cáo, phạt tiền là hình phạt chính; cấm hành nghề là hình phạt bổ sung.",
+  "w": [
+   "Là hình phạt chính.",
+   "Là hình phạt chính (hoặc bổ sung).",
+   "Đúng: chế tài kỷ luật.",
+   "Là hình phạt bổ sung."
+  ],
+  "k": "Phân biệt chế tài hình sự – hành chính – kỷ luật – dân sự.",
+  "law": "Điều 32 BLHS 2015.",
+  "ref": [
+   [
+    "HS",
+    62
+   ],
+   [
+    "PL",
+    34
+   ]
+  ]
+ },
+ {
+  "id": "H54",
+  "ch": 5,
+  "tp": "Tổng hợp hình phạt",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Nguyễn Văn A phạm 2 tội: Tội đua xe trái phép (khoản 1 Điều 207), Tòa tuyên hình phạt 2 năm cải tạo không giam giữ; Tội gây rối trật tự công cộng (Khoản 1 Điều 245), Tòa tuyên hình phạt 2 năm cải tạo không giam giữ. Hãy tổng hợp hình phạt đối với A.",
+  "o": [
+   "4 năm cải tạo không giam giữ",
+   "3 năm cải tạo không giam giữ",
+   "1 năm tù giam",
+   "1 năm 8 tháng tù giam"
+  ],
+  "a": 1,
+  "st": "v",
+  "e": "Hai hình phạt cùng loại CTKGG → cộng lại nhưng không vượt quá 03 năm (điểm a khoản 1 Điều 55) → 3 năm CTKGG. Không quy đổi sang tù vì không có hình phạt tù.",
+  "w": [
+   "Sai: vượt mức tối đa 3 năm.",
+   "Đúng.",
+   "Sai: quy đổi 3 năm CTKGG sang tù là không đúng.",
+   "Sai: quy đổi 4 năm CTKGG không có căn cứ."
+  ],
+  "k": "Cùng loại CTKGG: cộng lại, tối đa 3 năm.",
+  "law": "Điều 55 BLHS 2015.",
+  "ref": [
+   [
+    "HS",
+    87
+   ],
+   [
+    "SL5",
+    111
+   ]
+  ]
+ },
+ {
+  "id": "H55",
+  "ch": 5,
+  "tp": "Tổng hợp hình phạt",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Phan Văn T phạm 2 tội: Tội đánh bạc - 3 năm cải tạo không giam giữ; Tội cố ý gây thương tích - 3 năm tù giam; T đã bị tạm giam 3 tháng trước khi xét xử. Hỏi: T phải chấp hành hình phạt trong thời gian bao lâu? Biết rằng 1 ngày tạm giữ, tạm giam = 1 ngày tù.",
+  "o": [
+   "4 năm tù giam",
+   "3 năm 9 tháng tù giam",
+   "Không tổng hợp",
+   "4 năm 02 tháng tù giam"
+  ],
+  "a": 1,
+  "st": "v",
+  "s": [
+   "3 năm CTKGG = 1 năm tù.",
+   "Hình phạt chung: 3 + 1 = 4 năm tù.",
+   "Trừ 3 tháng tạm giam → phải chấp hành 3 năm 9 tháng."
+  ],
+  "e": "Câu hỏi “phải chấp hành bao lâu” → trừ tạm giam. Slide có cùng bài với câu hỏi “Tòa án sẽ tổng hợp là bao nhiêu” → 4 năm.",
+  "w": [
+   "Là hình phạt chung (chưa trừ tạm giam).",
+   "Đúng.",
+   "Sai.",
+   "Sai."
+  ],
+  "k": "Đọc kỹ câu hỏi: “tổng hợp” hay “còn phải chấp hành”.",
+  "law": "Điều 38, 55 BLHS 2015.",
+  "ref": [
+   [
+    "SL5",
+    112
+   ]
+  ]
+ },
+ {
+  "id": "H56",
+  "ch": 5,
+  "tp": "Tổng hợp hình phạt",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Phan Văn T phạm 2 tội: Tội đánh bạc - 3 năm cải tạo không giam giữ; Tội cố ý gây thương tích - 3 năm tù giam; T đã bị tạm giam 3 tháng trước khi xét xử. Hỏi: Tòa án sẽ tổng hợp hình phạt là bao nhiêu? Biết rằng: 1 ngày tạm giam, tạm giữ = 1 ngày tù.",
+  "o": [
+   "4 năm tù giam",
+   "3 năm 9 tháng tù giam",
+   "Không tổng hợp",
+   "4 năm 02 tháng tù giam"
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Hình phạt chung do Tòa tổng hợp: 3 năm tù + (3 năm CTKGG = 1 năm tù) = 4 năm tù. Thời gian tạm giam được trừ vào thời hạn chấp hành hình phạt chung, không làm thay đổi mức hình phạt chung.",
+  "w": [
+   "Đúng.",
+   "Là thời gian còn phải chấp hành.",
+   "Sai.",
+   "Sai."
+  ],
+  "k": "Hình phạt chung ≠ thời gian còn phải chấp hành.",
+  "law": "Điều 55 BLHS 2015.",
+  "ref": [
+   [
+    "SL5",
+    112
+   ]
+  ]
+ },
+ {
+  "id": "H57",
+  "ch": 5,
+  "tp": "Tổng hợp hình phạt",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Năm 2016, Tiến bị Toà án xử phạt 20 năm tù về tội giết người, đang chấp hành bản án được 04 năm thì Tiến bị đưa ra xét xử về tội cướp tài sản thực hiện năm 2010 và bị Tòa án kết án 15 năm tù. Hãy tổng hợp hình phạt đối với Tiến?",
+  "o": [
+   "26 năm",
+   "31 năm",
+   "30 năm",
+   "25 năm"
+  ],
+  "a": 2,
+  "st": "v",
+  "s": [
+   "Tội cướp (2010) thực hiện trước bản án 2016 → khoản 1 Điều 56.",
+   "HPC = 20 + 15 = 35 → tối đa 30 năm.",
+   "Trừ 4 năm đã chấp hành → còn phải chấp hành 26 năm (không phải điều câu hỏi hỏi)."
+  ],
+  "e": "Slide giảng viên có bài tương tự: “Quyết định hình phạt chung: 20 + 15 = 35 ⇒ 30 năm tù; A phải chấp hành hình phạt của bản án mới sau khi tổng hợp: 30 − 3 = 27 năm tù”.",
+  "w": [
+   "Là thời gian còn phải chấp hành.",
+   "Sai: tính theo công thức tội mới và chưa áp trần.",
+   "Đúng.",
+   "Sai."
+  ],
+  "k": "Tội CŨ: HPC = HP1 + HP2 (≤ 30) − đã chấp hành = phần còn lại.",
+  "law": "Điều 56 BLHS 2015.",
+  "ref": [
+   [
+    "HS",
+    92
+   ],
+   [
+    "SL5",
+    116
+   ]
+  ]
+ },
+ {
+  "id": "H58",
+  "ch": 5,
+  "tp": "Tổng hợp hình phạt",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Năm 2020, A chấp hành bản án 15 năm tù về tội cướp tài sản được 3 năm thì bị đưa ra xét xử về tội giết người (đã được thực hiện vào năm 2017 trước khi A phạm tội cướp tài sản) và bị Tòa án kết án 20 năm tù. Tổng hợp hình phạt đối với A.",
+  "st": "v",
+  "e": "Ví dụ mẫu của dạng “tội cũ”.",
+  "k": "Tội cũ: cộng toàn bộ, áp trần, trừ phần đã chấp hành.",
+  "law": "Điều 56 BLHS 2015.",
+  "ref": [
+   [
+    "SL5",
+    116
+   ]
+  ],
+  "o": [
+   "27 năm tù.",
+   "35 năm tù (không áp mức trần 30 năm).",
+   "30 năm tù (không trừ phần đã chấp hành).",
+   "17 năm tù (lấy 20 năm trừ 3 năm đã chấp hành của bản án cũ, không cộng dồn hai bản án)."
+  ],
+  "a": 0,
+  "w": [
+   "Đúng. Tội giết người thực hiện trước bản án cướp tài sản (tội cũ) → khoản 1 Điều 56: cộng hình phạt hai bản án 20 + 15 = 35 năm, áp mức trần của hình phạt tù có thời hạn là 30 năm; trừ 3 năm đã chấp hành của bản án cướp tài sản → A còn phải chấp hành 30 − 3 = 27 năm tù.",
+   "Sai. Hình phạt tù có thời hạn có mức trần tối đa là 30 năm theo Điều 38 BLHS 2015; phải áp trần trước khi trừ phần đã chấp hành, không được giữ nguyên 35 năm.",
+   "Sai. Phải trừ đi 3 năm A đã chấp hành của bản án cướp tài sản trước khi xác định hình phạt còn phải chấp hành.",
+   "Sai. Đây là trường hợp 'tội cũ' (tội giết người thực hiện trước bản án cướp tài sản) nên phải cộng hình phạt của cả hai bản án (20 + 15, áp trần 30) rồi mới trừ phần đã chấp hành, không phải chỉ lấy hình phạt của bản án mới trừ phần đã chấp hành của bản án cũ."
+  ]
+ },
+ {
+  "id": "H59",
+  "ch": 5,
+  "tp": "Án treo",
+  "ty": "mcq",
+  "d": 3,
+  "q": "A phạm tội (tội X) và bị Tòa án tuyên phạt 2 năm tù nhưng cho hưởng án treo với thời gian thử thách là 4 năm. Chấp hành được 2 năm thử thách thì A bị đưa ra xét xử về một tội phạm mới (tội Y). Hãy tổng hợp hình phạt đối với A trong trường hợp nếu tội phạm Y Tòa án tuyên phạt cải tạo không giam giữ 2 năm.",
+  "o": [
+   "2 năm 8 tháng tù",
+   "4 năm tù",
+   "Không tổng hợp hình phạt",
+   "Án treo và 2 năm tù"
+  ],
+  "a": 0,
+  "st": "v",
+  "s": [
+   "Phạm tội mới trong thời gian thử thách → buộc chấp hành 2 năm tù của bản án treo (khoản 5 Điều 65).",
+   "2 năm CTKGG = 8 tháng tù.",
+   "Hình phạt chung: 2 năm + 8 tháng = 2 năm 8 tháng tù."
+  ],
+  "e": "Khác với trường hợp tội Y được thực hiện trước khi hưởng án treo (không tổng hợp).",
+  "w": [
+   "Đúng.",
+   "Sai: nhầm thời gian thử thách với hình phạt.",
+   "Sai: chỉ đúng với tội cũ.",
+   "Sai."
+  ],
+  "k": "Án treo + tội mới → tổng hợp bắt buộc.",
+  "law": "Điều 56, 65 BLHS 2015.",
+  "ref": [
+   [
+    "SL5",
+    126
+   ],
+   [
+    "SL5",
+    129
+   ]
+  ]
+ },
+ {
+  "id": "H60",
+  "ch": 5,
+  "tp": "Tổng hợp hình phạt",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Ngày 01/05/2021, bà Ngọc bị khởi tố tội trộm cắp tài sản nhưng được tại ngoại. Ngày 01/08/2021, Tòa tuyên bà Ngọc 27 tháng cải tạo không giam giữ. Ngày 01/02/2022, bà Ngọc phạm tội gá bạc nên bị bắt tạm giam; ngày 01/08/2022, Tòa tuyên bà Ngọc 03 năm tù về tội gá bạc. Tính từ ngày 01/08/2022, thời gian bà Ngọc phải tiếp tục chấp hành hình phạt là bao nhiêu?",
+  "st": "v",
+  "e": "Cùng dạng với câu ông Quang (đề HK243).",
+  "k": "Tội mới: phần còn lại (quy đổi) + HP mới − tạm giam.",
+  "law": "Điều 38, 56 BLHS 2015.",
+  "ref": [
+   [
+    "SL5",
+    112
+   ],
+   [
+    "SL5",
+    117
+   ]
+  ],
+  "o": [
+   "37 tháng tù (3 năm 1 tháng).",
+   "43 tháng tù (không trừ thời gian tạm giam).",
+   "33 tháng tù (trừ thêm một lần nữa phần 6 tháng CTKGG đã chấp hành).",
+   "36 tháng tù (3 năm), cộng trực tiếp 27 tháng CTKGG còn lại với 36 tháng tù mà không quy đổi."
+  ],
+  "a": 0,
+  "w": [
+   "Đúng. CTKGG đã chấp hành từ 1/8/2021 đến 1/2/2022 là 6 tháng, còn lại 21 tháng CTKGG, quy đổi 3 ngày CTKGG = 1 ngày tù → 7 tháng tù. Phạm tội mới khi đang chấp hành án (khoản 2 Điều 56): 7 + 36 = 43 tháng tù; trừ 6 tháng tạm giam (1/2/2022–1/8/2022) → còn phải chấp hành 37 tháng tù (3 năm 1 tháng), tính từ 1/8/2022.",
+   "Sai. Phải trừ đi 6 tháng đã bị tạm giam (từ 1/2/2022 đến 1/8/2022) vào hình phạt tù đã tổng hợp.",
+   "Sai. Phần 6 tháng CTKGG đã chấp hành xong (1/8/2021–1/2/2022) không bị trừ lại lần nữa; chỉ phần CTKGG CHƯA chấp hành (21 tháng) mới được quy đổi để tổng hợp.",
+   "Sai. Phần CTKGG còn lại (21 tháng) phải được quy đổi sang tù (3 ngày CTKGG = 1 ngày tù, ra 7 tháng) trước khi cộng với hình phạt tù mới, không được cộng trực tiếp số tháng của CTKGG với tù."
+  ]
+ }
 ]

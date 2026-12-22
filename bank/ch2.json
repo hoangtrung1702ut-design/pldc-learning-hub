@@ -1,154 +1,693 @@
 [
-{"id":"P01","ch":2,"tp":"Văn bản quy phạm pháp luật","ty":"mcq","d":1,
-"q":"Văn bản nào sau đây KHÔNG là văn bản quy phạm pháp luật?",
-"o":["Công văn của Ủy ban Nhân dân","Nghị quyết của Hội đồng Nhân dân","Lệnh của Chủ tịch nước","Nghị định của Chính phủ"],
-"a":0,"st":"v","srcAns":"A (vị trí A trong đề HK211 Ca 3)",
-"e":"Hệ thống VBQPPL được liệt kê tại Điều 4 Luật Ban hành VBQPPL; trong đó có lệnh, quyết định của Chủ tịch nước, nghị định của Chính phủ, nghị quyết của HĐND… Công văn là văn bản hành chính dùng để trao đổi, hướng dẫn công việc, không chứa quy tắc xử sự chung nên không phải VBQPPL.",
-"w":["Đúng: công văn là văn bản hành chính, không có trong danh mục VBQPPL.","Sai: nghị quyết của HĐND (cấp tỉnh, cấp xã) là VBQPPL.","Sai: lệnh của Chủ tịch nước là VBQPPL.","Sai: nghị định của Chính phủ là VBQPPL."],
-"k":"Phân biệt VBQPPL – văn bản áp dụng pháp luật – văn bản hành chính (công văn, thông báo, tờ trình…).",
-"law":"Điều 4 Luật Ban hành văn bản quy phạm pháp luật 2025.","ref":[["PL",39],["PL",42],["PL",43],["PL",44]]},
-
-{"id":"P02","ch":2,"tp":"Quy phạm pháp luật","ty":"mcq","d":2,
-"q":"Theo khoản 1 Điều 12 Luật Hôn nhân và Gia đình năm 2014 quy định: “Khi việc kết hôn trái pháp luật bị hủy thì hai bên kết hôn phải chấm dứt quan hệ như vợ chồng”. Hãy xác định bộ phận quy định của quy phạm trên.",
-"o":["thì hai bên kết hôn phải chấm dứt quan hệ như vợ chồng.","khi việc kết hôn trái pháp luật bị hủy.","quy phạm trên không có bộ phận quy định.","phải chấm dứt quan hệ như vợ chồng."],
-"a":0,"st":"v","srcAns":"A (vị trí A trong đề HK211 Ca 3)",
-"e":"Giả định trả lời “trong hoàn cảnh nào?”: “Khi việc kết hôn trái pháp luật bị hủy”. Quy định trả lời “chủ thể phải xử sự thế nào?”: “(thì) hai bên kết hôn phải chấm dứt quan hệ như vợ chồng”. Phương án đầy đủ cả chủ thể lẫn cách xử sự được đề chọn là đáp án.",
-"w":["Đúng: nêu đủ chủ thể (hai bên kết hôn) và cách xử sự bắt buộc.","Sai: đây là bộ phận giả định.","Sai: quy phạm có bộ phận quy định rõ ràng.","Chưa đầy đủ: bỏ mất chủ thể phải thực hiện; đề chọn phương án đầy đủ hơn."],
-"k":"Giả định: chủ thể nào, hoàn cảnh nào. Quy định: được làm gì / phải làm gì / không được làm gì. Chế tài: hậu quả bất lợi khi vi phạm.",
-"law":"Khoản 1 Điều 12 Luật HN&GĐ 2014.","ref":[["PL",26],["PL",27],["PL",30]]},
-
-{"id":"P03","ch":2,"tp":"Quy phạm pháp luật","ty":"mcq","d":2,
-"q":"Theo quy định tại khoản 3, Điều 133 Bộ luật Dân sự năm 2015: “Chủ sở hữu không có quyền đòi lại tài sản từ người thứ 3 ngay tình, nếu giao dịch dân sự với người này không bị vô hiệu theo quy định…”. Hãy xác định cơ cấu của quy phạm pháp luật nêu trên.",
-"o":["Ẩn giả định.","Ẩn quy định.","Ẩn chế tài.","Đầy đủ bộ phận."],
-"a":2,"st":"v","nt":"Đề nhớ lại (HK243).",
-"e":"Giả định: “nếu giao dịch dân sự với người thứ ba ngay tình không bị vô hiệu…”. Quy định: “chủ sở hữu không có quyền đòi lại tài sản từ người thứ ba ngay tình”. Không có biện pháp bất lợi nào cho người vi phạm → quy phạm ẩn bộ phận chế tài.",
-"w":["Sai: có giả định (“nếu…”).","Sai: có quy định (không có quyền đòi lại).","Đúng: không nêu hậu quả bất lợi.","Sai: thiếu chế tài."],
-"k":"Một điều luật không nhất thiết có đủ 3 bộ phận; thường gặp nhất là ẩn chế tài.",
-"law":"Khoản 3 Điều 133 BLDS 2015.","ref":[["PL",26],["PL",33],["PL",38]]},
-
-{"id":"P04","ch":2,"tp":"Quy phạm pháp luật","ty":"mcq","d":2,
-"q":"Theo khoản 1 Điều 5 Luật Xử lý vi phạm hành chính năm 2012: “1. Các đối tượng bị xử lý vi phạm hành chính bao gồm: a) Người từ đủ 14 tuổi đến dưới 16 tuổi bị xử phạt vi phạm hành chính về vi phạm hành chính do cố ý; người từ đủ 16 tuổi trở lên bị xử phạt vi phạm hành chính về mọi vi phạm hành chính”. Hãy xác định cơ cấu của quy phạm pháp luật trên.",
-"o":["Quy phạm trên có giả định và quy định.","Quy phạm trên có đầy đủ cả ba bộ phận.","Quy phạm trên chỉ có bộ phận quy định.","Quy phạm trên có giả định và chế tài."],
-"a":3,"st":"r","nt":"Đề nhớ lại, không có đáp án gốc. Cách phân tích phổ biến: “người từ đủ 14… do cố ý / người từ đủ 16…” là giả định, “bị xử phạt vi phạm hành chính” là chế tài. Có quan điểm coi đây là quy định về đối tượng áp dụng – nên hỏi lại giảng viên.",
-"e":"Giả định nêu chủ thể và hoàn cảnh: người từ đủ 14 đến dưới 16 tuổi vi phạm hành chính do cố ý; người từ đủ 16 tuổi trở lên vi phạm hành chính. Phần “bị xử phạt vi phạm hành chính” là hậu quả bất lợi Nhà nước áp dụng → chế tài. Quy phạm không nêu cách xử sự (được làm/phải làm) → ẩn quy định.",
-"w":["Sai: “bị xử phạt” là hậu quả bất lợi (chế tài), không phải cách xử sự.","Sai: không có bộ phận quy định.","Sai: có giả định rõ ràng.","Đúng: giả định (độ tuổi, lỗi) + chế tài (bị xử phạt)."],
-"k":"Dấu hiệu nhận biết chế tài: “thì bị phạt…”, “bị xử phạt…”, “phải bồi thường…”.",
-"law":"Khoản 1 Điều 5 Luật XLVPHC 2012 (sửa đổi 2020).","ref":[["PL",27],["PL",33],["PL",34]]},
-
-{"id":"P05","ch":2,"tp":"Văn bản quy phạm pháp luật","ty":"mcq","d":1,
-"q":"Chánh án Tòa án nhân dân tối cao có thẩm quyền ban hành loại văn bản quy phạm pháp luật nào sau đây?",
-"o":["Quyết định.","Thông tư.","Bản án.","Nghị quyết."],
-"a":1,"st":"v","nt":"Đề nhớ lại (HK243).",
-"e":"Theo Điều 4 Luật Ban hành VBQPPL 2025, Chánh án TANDTC ban hành thông tư. Nghị quyết là của Hội đồng Thẩm phán TANDTC; bản án là văn bản áp dụng pháp luật.",
-"w":["Sai: quyết định là của Thủ tướng, Chủ tịch nước, UBND…","Đúng: thông tư của Chánh án TANDTC.","Sai: bản án là văn bản áp dụng pháp luật, không phải VBQPPL.","Sai: nghị quyết do Hội đồng Thẩm phán TANDTC ban hành, không phải Chánh án."],
-"k":"Chánh án TANDTC → Thông tư; Hội đồng Thẩm phán TANDTC → Nghị quyết.",
-"law":"Khoản 7, 8 Điều 4 Luật Ban hành VBQPPL 2025.","ref":[["PL",43],["PL",52]]},
-
-{"id":"P06","ch":2,"tp":"Văn bản quy phạm pháp luật","ty":"mcq","d":1,
-"q":"Xét về tính hiệu lực của văn bản quy phạm pháp luật, văn bản nào sau đây có hiệu lực cao hơn Nghị định?",
-"o":["Nghị quyết của Đảng Cộng sản Việt Nam.","Luật, Bộ luật do Quốc hội ban hành.","Thông tư của Bộ trưởng ban hành.","Nghị quyết của Hội đồng Nhân dân cấp tỉnh."],
-"a":1,"st":"v","nt":"Đề nhớ lại (HK243).",
-"e":"Văn bản luật (Hiến pháp, bộ luật, luật, nghị quyết của Quốc hội) có hiệu lực cao nhất; nghị định của Chính phủ là văn bản dưới luật, phải phù hợp với luật.",
-"w":["Sai: nghị quyết của Đảng không phải VBQPPL.","Đúng: luật, bộ luật cao hơn nghị định.","Sai: thông tư thấp hơn nghị định.","Sai: nghị quyết HĐND tỉnh là văn bản của địa phương, thấp hơn nghị định."],
-"k":"Thứ bậc: Hiến pháp > Luật/Bộ luật/NQ Quốc hội > Pháp lệnh, NQ UBTVQH > Lệnh, QĐ Chủ tịch nước > Nghị định > QĐ Thủ tướng > … > văn bản địa phương.",
-"law":"Điều 4 Luật Ban hành VBQPPL 2025.","ref":[["PL",42],["PL",48],["PL",49]]},
-
-{"id":"P07","ch":2,"tp":"Văn bản quy phạm pháp luật","ty":"mcq","d":1,
-"q":"Pháp lệnh là văn bản quy phạm pháp luật do chủ thể nào sau đây ban hành?",
-"o":["Hội đồng thẩm phán.","Thủ tướng Chính phủ.","Ủy ban nhân dân cấp Tỉnh.","Ủy ban thường vụ Quốc hội."],
-"a":3,"st":"v","nt":"Đề nhớ lại (HK243).",
-"e":"Pháp lệnh, nghị quyết của Ủy ban Thường vụ Quốc hội (khoản 3 Điều 4 Luật Ban hành VBQPPL 2025).",
-"w":["Sai: Hội đồng Thẩm phán TANDTC ban hành nghị quyết.","Sai: Thủ tướng ban hành quyết định.","Sai: UBND cấp tỉnh ban hành quyết định.","Đúng: pháp lệnh do UBTVQH ban hành."],
-"k":"UBTVQH → Pháp lệnh, Nghị quyết.",
-"law":"Khoản 3 Điều 4 Luật Ban hành VBQPPL 2025.","ref":[["PL",42],["PL",51]]},
-
-{"id":"P08","ch":2,"tp":"Quy phạm pháp luật","ty":"mcq","d":2,
-"q":"Theo khoản 5 Điều 349 Bộ luật Dân sự năm 2015 quy định: “Bồi thường thiệt hại nếu làm mất hoặc hư hỏng tài sản cầm giữ”. Phần gạch dưới trên thuộc bộ phận nào trong cơ cấu của quy phạm pháp luật?",
-"o":["Chế tài.","Quy định.","Nghĩa vụ.","Giả định."],
-"a":0,"st":"r","nt":"Đề nhớ lại: bản PDF không giữ được định dạng gạch dưới nên không biết chính xác phần nào bị gạch. Đáp án “Chế tài” đúng nếu phần gạch dưới là “Bồi thường thiệt hại”; nếu gạch dưới “nếu làm mất hoặc hư hỏng tài sản cầm giữ” thì đáp án là “Giả định”.",
-"e":"Khoản 5 Điều 349 nằm trong nghĩa vụ của bên cầm giữ. “Nếu làm mất hoặc hư hỏng tài sản cầm giữ” là hoàn cảnh (giả định); “bồi thường thiệt hại” là hậu quả bất lợi khi vi phạm (chế tài dân sự).",
-"w":["Đúng nếu phần gạch dưới là “bồi thường thiệt hại”.","Sai: không phải cách xử sự được phép/bắt buộc.","Sai: “nghĩa vụ” không phải một bộ phận của quy phạm.","Đúng nếu phần gạch dưới là “nếu làm mất hoặc hư hỏng…”."],
-"k":"Chế tài dân sự: bồi thường thiệt hại, phạt vi phạm, trả tiền…",
-"law":"Khoản 5 Điều 349 BLDS 2015.","ref":[["PL",33],["PL",34]]},
-
-{"id":"P09","ch":2,"tp":"Quy phạm pháp luật","ty":"mcq","d":2,
-"q":"Theo quy định tại khoản 1 Điều 33 Bộ luật Lao động năm 2019: “Trong quá trình thực hiện hợp đồng lao động, nếu bên nào có yêu cầu sửa đổi, bổ sung nội dung hợp đồng lao động thì phải báo cho bên kia biết trước ít nhất 03 ngày làm việc về nội dung cần sửa đổi, bổ sung”. Phần in nghiêng (“nếu bên nào có yêu cầu sửa đổi, bổ sung nội dung hợp đồng lao động”) thuộc bộ phận nào của quy phạm pháp luật?",
-"o":["Giả định","Quy định","Chế tài","Chế định"],
-"a":0,"st":"v",
-"e":"Phần in nghiêng nêu chủ thể (bên nào) và hoàn cảnh (có yêu cầu sửa đổi, bổ sung HĐLĐ) – trả lời câu hỏi “ai, trong tình huống nào” → giả định. Phần “thì phải báo cho bên kia biết trước ít nhất 03 ngày làm việc” mới là quy định.",
-"w":["Đúng: nêu chủ thể và hoàn cảnh.","Sai: quy định là phần “phải báo trước ít nhất 03 ngày làm việc”.","Sai: không có hậu quả bất lợi.","Sai: chế định là nhóm quy phạm, không phải bộ phận của một quy phạm."],
-"k":"Mẹo: cụm “nếu…, khi…, trong trường hợp…” thường là giả định; “thì phải/được/không được…” là quy định.",
-"law":"Khoản 1 Điều 33 BLLĐ 2019.","ref":[["PL",27],["PL",30]]},
-
-{"id":"P10","ch":2,"tp":"Quy phạm pháp luật","ty":"mcq","d":2,
-"q":"Tại Khoản 6 Điều 13 Luật Nuôi con nuôi năm 2010 quy định: “Các hành vi bị cấm: …6. Ông, bà nhận cháu làm con nuôi hoặc anh, chị, em nhận nhau làm con nuôi”. Hãy xác định cơ cấu của quy phạm pháp luật trên.",
-"o":["Quy phạm pháp luật trên có bộ phận giả định và quy định","Quy phạm pháp luật trên có bộ phận quy định và chế tài","Quy phạm pháp luật trên chỉ có bộ phận quy định","Quy phạm pháp luật trên chỉ có bộ phận giả định"],
-"a":2,"st":"r","nt":"Câu trên slide 252 không kèm đáp án. Slide Chương 1 (p2) lấy ví dụ “cấm vượt đèn đỏ” cho điều luật không đủ 3 bộ phận, nên đáp án “chỉ có quy định” phù hợp với bài giảng. Một số tài liệu tách “ông, bà / anh, chị, em” thành giả định → nên hỏi lại giảng viên.",
-"e":"Quy phạm cấm đoán (“các hành vi bị cấm”) nêu thẳng cách xử sự bị cấm: không được nhận cháu, anh chị em làm con nuôi. Không nêu hoàn cảnh áp dụng riêng và không nêu hậu quả bất lợi → chỉ có bộ phận quy định (dạng cấm đoán).",
-"w":["Chưa phù hợp với cách phân tích trong bài giảng (chủ thể nằm luôn trong mệnh đề cấm).","Sai: không có chế tài.","Đúng theo bài giảng: quy phạm cấm đoán chỉ có quy định.","Sai: nội dung cốt lõi là điều cấm (quy định)."],
-"k":"Quy phạm cấm đoán dạng liệt kê “các hành vi bị cấm” thường chỉ có bộ phận quy định.",
-"law":"Khoản 6 Điều 13 Luật Nuôi con nuôi 2010.","ref":[["PL",30],["PL",38]]},
-
-{"id":"P11","ch":2,"tp":"Quy phạm pháp luật","ty":"mcq","d":2,
-"q":"Theo khoản 1 Điều 56 Luật Xử lý vi phạm hành chính năm 2012: “Xử phạt vi phạm hành chính không lập biên bản được áp dụng trong trường hợp xử phạt cảnh cáo hoặc phạt tiền đến 250.000 đồng đối với cá nhân, 500.000 đồng đối với tổ chức và người có thẩm quyền xử phạt phải ra quyết định xử phạt vi phạm hành chính tại chỗ”. Quy phạm pháp luật trên ẩn (khuyết) bộ phận nào?",
-"o":["Chỉ ẩn bộ phận quy định","Chỉ ẩn bộ phận giả định","Chỉ ẩn bộ phận chế tài","Không có ẩn bộ phận nào"],
-"a":2,"st":"v",
-"e":"Giả định: trường hợp xử phạt cảnh cáo hoặc phạt tiền đến 250.000 đồng (cá nhân)/500.000 đồng (tổ chức). Quy định: được xử phạt không lập biên bản; người có thẩm quyền phải ra quyết định xử phạt tại chỗ. Không nêu hậu quả nếu người có thẩm quyền làm sai → ẩn chế tài. Lưu ý: “cảnh cáo, phạt tiền” ở đây là điều kiện áp dụng thủ tục, không phải chế tài của chính quy phạm này.",
-"w":["Sai: có quy định (được xử phạt không lập biên bản, phải ra quyết định tại chỗ).","Sai: có giả định (mức phạt cảnh cáo/đến 250.000 đồng…).","Đúng: không có hậu quả bất lợi cho người không tuân thủ quy phạm.","Sai: thiếu chế tài."],
-"k":"Bẫy: từ “phạt” xuất hiện trong giả định không có nghĩa quy phạm có chế tài.",
-"law":"Khoản 1 Điều 56 Luật XLVPHC 2012.","ref":[["PL",27],["PL",30],["PL",33]]},
-
-{"id":"P12","ch":2,"tp":"Quy phạm pháp luật","ty":"mcq","d":2,
-"q":"Theo Điểm c Khoản 2 Điều 17 Nghị định 123/2021 quy định “Phạt tiền từ 800.000 đồng đến 1.000.000 đồng đối với một trong các hành vi vi phạm sau đây:….c) Điều khiển xe không gắn biển số (đối với loại xe có quy định phải gắn biển số); gắn biển số không đúng với Giấy đăng ký xe hoặc gắn biển số không do cơ quan có thẩm quyền cấp.” Phần in nghiêng (nội dung điểm c – các hành vi vi phạm) thuộc bộ phận nào của quy phạm pháp luật?",
-"o":["Giả định","Quy định","Chế tài","Chế định"],
-"a":0,"st":"v",
-"e":"Trong quy phạm xử phạt, hành vi vi phạm được mô tả là hoàn cảnh để áp dụng chế tài → thuộc giả định. “Phạt tiền từ 800.000 đồng đến 1.000.000 đồng” là chế tài. Tương tự ví dụ Điều 155 BLHS trong slide: “Người nào xúc phạm nghiêm trọng nhân phẩm…” là giả định.",
-"w":["Đúng: mô tả hành vi vi phạm = hoàn cảnh áp dụng chế tài.","Sai: quy định (phải gắn biển số đúng) không được nêu trực tiếp – bị ẩn.","Sai: chế tài là mức phạt tiền.","Sai: chế định không phải bộ phận của quy phạm."],
-"k":"Quy phạm xử phạt (hành chính, hình sự) thường có cấu trúc: Giả định (hành vi vi phạm) + Chế tài (mức phạt); ẩn quy định.",
-"law":"Điểm c khoản 2 Điều 17 Nghị định 123/2021/NĐ-CP (sửa đổi NĐ 100/2019).","ref":[["PL",27],["PL",28],["PL",33]],"cur":"Từ 01/01/2025, lĩnh vực này được điều chỉnh bởi Nghị định 168/2024/NĐ-CP với mức phạt khác; cấu trúc quy phạm và đáp án không đổi."},
-
-{"id":"P13","ch":2,"tp":"Quy phạm pháp luật","ty":"mcq","d":2,
-"q":"Theo quy định tại Khoản 2 Điều 13 Quy chế quản lý chất thải y tế (ban hành kèm theo Quyết định số 43/2007/QĐ-BYT): “Từng loại chất thải phải đựng trong các túi và thùng có mã màu kèm biểu tượng theo đúng quy định”. Hãy xác định cơ cấu của quy phạm pháp luật trên.",
-"o":["Quy phạm trên có giả định và quy định.","Quy phạm trên chỉ có bộ phận giả định.","Quy phạm trên chỉ có bộ phận quy định.","Quy phạm trên có giả định và chế tài."],
-"a":2,"st":"r","nt":"Câu trên slide 252 không kèm đáp án. Theo cách phân tích quy phạm “chỉ nêu cách xử sự bắt buộc” trong bài giảng, đáp án là “chỉ có quy định”. Một số tài liệu coi “từng loại chất thải” là giả định → nên hỏi lại giảng viên.",
-"e":"Câu luật chỉ nêu yêu cầu bắt buộc: chất thải phải đựng đúng túi, thùng có mã màu. Không nêu chủ thể/hoàn cảnh riêng biệt (giả định) và không nêu hậu quả bất lợi (chế tài) → chỉ có quy định.",
-"w":["Chưa phù hợp: “từng loại chất thải” là đối tượng của cách xử sự, không phải hoàn cảnh áp dụng.","Sai: nội dung chính là mệnh lệnh “phải đựng…” (quy định).","Đúng: chỉ nêu cách xử sự bắt buộc.","Sai: không có chế tài."],
-"k":"Quy phạm dạng “X phải…” không có điều kiện đi kèm → thường chỉ có quy định.",
-"law":"Khoản 2 Điều 13 Quy chế ban hành kèm QĐ 43/2007/QĐ-BYT (đã được thay thế).","ref":[["PL",30],["PL",38]]},
-
-{"id":"P14","ch":2,"tp":"Quy phạm pháp luật","ty":"essay","d":2,
-"q":"Xác định cơ cấu (giả định, quy định, chế tài) của quy phạm: Khoản 1 Điều 63 Luật Giáo dục Đại học: “Người học chương trình giáo dục đại học nếu được hưởng học bổng và chi phí đào tạo do Nhà nước cấp hoặc do nước ngoài tài trợ theo Hiệp định ký kết với Nhà nước Việt Nam, thì sau khi tốt nghiệp phải chấp hành sự điều động làm việc của Nhà nước trong thời gian ít nhất là gấp đôi thời gian được hưởng học bổng và chi phí đào tạo, nếu không chấp hành thì phải bồi hoàn học bổng, chi phí đào tạo”.",
-"model":"Quy phạm có đủ 3 bộ phận.\n• Giả định: “Người học chương trình giáo dục đại học nếu được hưởng học bổng và chi phí đào tạo do Nhà nước cấp hoặc do nước ngoài tài trợ theo Hiệp định…”.\n• Quy định: “thì sau khi tốt nghiệp phải chấp hành sự điều động làm việc của Nhà nước trong thời gian ít nhất là gấp đôi thời gian được hưởng học bổng và chi phí đào tạo”.\n• Chế tài: “nếu không chấp hành thì phải bồi hoàn học bổng, chi phí đào tạo”.",
-"st":"v","e":"Đây là ví dụ điển hình của quy phạm có đủ ba bộ phận: điều kiện (nếu được hưởng học bổng…), mệnh lệnh (phải chấp hành điều động), hậu quả khi vi phạm (phải bồi hoàn).",
-"k":"Chế tài = hậu quả bất lợi khi không thực hiện đúng bộ phận quy định.",
-"law":"Khoản 1 Điều 63 Luật Giáo dục đại học 2012.","ref":[["PL",26],["PL",27],["PL",30],["PL",33]]},
-
-{"id":"P15","ch":2,"tp":"Quy phạm pháp luật","ty":"essay","d":2,
-"q":"Xác định cơ cấu của quy phạm: Khoản 3 Điều 22 Luật Giáo dục năm 2019: “Điều 22. Các hành vi bị nghiêm cấm trong cơ sở giáo dục: … 3. Gian lận trong học tập, kiểm tra, thi, tuyển sinh”.",
-"model":"• Quy định (dạng cấm đoán): cấm gian lận trong học tập, kiểm tra, thi, tuyển sinh.\n• Giả định (theo cách phân tích có thể chấp nhận): “trong cơ sở giáo dục” – phạm vi, hoàn cảnh áp dụng.\n• Chế tài: không có (ẩn) – việc xử lý gian lận được quy định ở văn bản khác.",
-"st":"r","nt":"Câu tự luận trên slide 252, không có đáp án gốc. Điểm chắc chắn: có quy định cấm, không có chế tài.",
-"e":"Quy phạm cấm đoán, chỉ rõ hành vi bị cấm. Không có hậu quả bất lợi đi kèm nên ẩn chế tài; việc tách “trong cơ sở giáo dục” thành giả định tùy cách phân tích của giảng viên.",
-"k":"Quy phạm cấm đoán: quy định = điều cấm; chế tài thường nằm ở văn bản khác.",
-"law":"Khoản 3 Điều 22 Luật Giáo dục 2019.","ref":[["PL",30],["PL",38]]},
-
-{"id":"P16","ch":2,"tp":"Quy phạm pháp luật","ty":"essay","d":2,
-"q":"Xác định cơ cấu của quy phạm: Điều 491 Bộ luật Dân sự 2015: “Trong thời hạn thuê khoán súc vật, bên thuê khoán được hưởng một nửa số gia súc sinh ra và phải chịu một nửa thiệt hại về gia súc thuê khoán do sự kiện bất khả kháng, trừ trường hợp có thoả thuận khác”.",
-"model":"• Giả định: “Trong thời hạn thuê khoán súc vật” (và “trừ trường hợp có thỏa thuận khác” là điều kiện loại trừ).\n• Quy định: “bên thuê khoán được hưởng một nửa số gia súc sinh ra và phải chịu một nửa thiệt hại về gia súc thuê khoán do sự kiện bất khả kháng”.\n• Chế tài: không có (ẩn). Lưu ý: “chịu một nửa thiệt hại do sự kiện bất khả kháng” là phân chia rủi ro, không phải hậu quả của hành vi vi phạm nên không phải chế tài.",
-"st":"v","e":"Bẫy: “chịu thiệt hại” nghe giống chế tài nhưng ở đây không gắn với vi phạm pháp luật mà là phân chia rủi ro do bất khả kháng → thuộc quy định.",
-"k":"Chế tài chỉ áp dụng khi có vi phạm; rủi ro bất khả kháng không phải chế tài.",
-"law":"Điều 491 BLDS 2015.","ref":[["PL",27],["PL",30],["PL",33]]},
-
-{"id":"P17","ch":2,"tp":"Quy phạm pháp luật","ty":"essay","d":2,
-"q":"Xác định cơ cấu của quy phạm: Điều 89 Luật Hôn nhân và gia đình 2014: “1. Người không được nhận là cha, mẹ của một người có thể yêu cầu Tòa án xác định người đó là con mình. 2. Người được nhận là cha, mẹ của một người có thể yêu cầu Tòa án xác định người đó không phải là con mình.”",
-"model":"Mỗi khoản là một quy phạm gồm giả định và quy định, ẩn chế tài.\n• Khoản 1 – Giả định: “Người không được nhận là cha, mẹ của một người”; Quy định: “có thể yêu cầu Tòa án xác định người đó là con mình”.\n• Khoản 2 – Giả định: “Người được nhận là cha, mẹ của một người”; Quy định: “có thể yêu cầu Tòa án xác định người đó không phải là con mình”.\n• Chế tài: không có.",
-"st":"v","e":"Đây là quy phạm trao quyền (“có thể yêu cầu”) – bộ phận quy định dạng cho phép.",
-"k":"Quy định có 3 dạng: cho phép (được, có thể), bắt buộc (phải), cấm đoán (không được, cấm).",
-"law":"Điều 89 Luật HN&GĐ 2014.","ref":[["PL",27],["PL",30],["PL",31]]},
-
-{"id":"P18","ch":2,"tp":"Quy phạm pháp luật","ty":"essay","d":2,
-"q":"Xác định cơ cấu của quy phạm: Khoản 1 Điều 13 Luật Giao thông đường bộ năm 2008: “Trên đường có nhiều làn đường cho xe đi cùng chiều được phân biệt bằng vạch kẻ phân làn đường, người điều khiển phương tiện phải cho xe đi trong một làn đường và chỉ được chuyển làn đường ở những nơi cho phép; khi chuyển làn đường phải có tín hiệu báo trước và phải bảo đảm an toàn”.",
-"model":"• Giả định: “Trên đường có nhiều làn đường cho xe đi cùng chiều được phân biệt bằng vạch kẻ phân làn đường, người điều khiển phương tiện…” (và “khi chuyển làn đường”).\n• Quy định: “phải cho xe đi trong một làn đường và chỉ được chuyển làn đường ở những nơi cho phép; … phải có tín hiệu báo trước và phải bảo đảm an toàn”.\n• Chế tài: không có (mức phạt nằm ở nghị định xử phạt vi phạm hành chính).",
-"st":"v","e":"Quy phạm có giả định và quy định (vừa bắt buộc vừa cho phép có điều kiện); chế tài nằm ở văn bản khác.",
-"k":"Một hành vi có thể có quy định ở luật này, chế tài ở văn bản khác (nghị định xử phạt).",
-"law":"Khoản 1 Điều 13 Luật GTĐB 2008 (nay là Luật Trật tự, an toàn giao thông đường bộ 2024).","ref":[["PL",27],["PL",30]],"cur":"Từ 01/01/2025 Luật GTĐB 2008 được thay bằng Luật Trật tự, an toàn giao thông đường bộ 2024; câu hỏi dùng để luyện cách xác định cơ cấu quy phạm."}
+ {
+  "id": "P01",
+  "ch": 2,
+  "tp": "Văn bản quy phạm pháp luật",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Văn bản nào sau đây KHÔNG là văn bản quy phạm pháp luật?",
+  "o": [
+   "Công văn của Ủy ban Nhân dân",
+   "Nghị quyết của Hội đồng Nhân dân",
+   "Lệnh của Chủ tịch nước",
+   "Nghị định của Chính phủ"
+  ],
+  "a": 0,
+  "st": "v",
+  "srcAns": "A (vị trí A trong đề HK211 Ca 3)",
+  "e": "Hệ thống VBQPPL được liệt kê tại Điều 4 Luật Ban hành VBQPPL; trong đó có lệnh, quyết định của Chủ tịch nước, nghị định của Chính phủ, nghị quyết của HĐND… Công văn là văn bản hành chính dùng để trao đổi, hướng dẫn công việc, không chứa quy tắc xử sự chung nên không phải VBQPPL.",
+  "w": [
+   "Đúng: công văn là văn bản hành chính, không có trong danh mục VBQPPL.",
+   "Sai: nghị quyết của HĐND (cấp tỉnh, cấp xã) là VBQPPL.",
+   "Sai: lệnh của Chủ tịch nước là VBQPPL.",
+   "Sai: nghị định của Chính phủ là VBQPPL."
+  ],
+  "k": "Phân biệt VBQPPL – văn bản áp dụng pháp luật – văn bản hành chính (công văn, thông báo, tờ trình…).",
+  "law": "Điều 4 Luật Ban hành văn bản quy phạm pháp luật 2025.",
+  "ref": [
+   [
+    "PL",
+    39
+   ],
+   [
+    "PL",
+    42
+   ],
+   [
+    "PL",
+    43
+   ],
+   [
+    "PL",
+    44
+   ]
+  ]
+ },
+ {
+  "id": "P02",
+  "ch": 2,
+  "tp": "Quy phạm pháp luật",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo khoản 1 Điều 12 Luật Hôn nhân và Gia đình năm 2014 quy định: “Khi việc kết hôn trái pháp luật bị hủy thì hai bên kết hôn phải chấm dứt quan hệ như vợ chồng”. Hãy xác định bộ phận quy định của quy phạm trên.",
+  "o": [
+   "thì hai bên kết hôn phải chấm dứt quan hệ như vợ chồng.",
+   "khi việc kết hôn trái pháp luật bị hủy.",
+   "quy phạm trên không có bộ phận quy định.",
+   "phải chấm dứt quan hệ như vợ chồng."
+  ],
+  "a": 0,
+  "st": "v",
+  "srcAns": "A (vị trí A trong đề HK211 Ca 3)",
+  "e": "Giả định trả lời “trong hoàn cảnh nào?”: “Khi việc kết hôn trái pháp luật bị hủy”. Quy định trả lời “chủ thể phải xử sự thế nào?”: “(thì) hai bên kết hôn phải chấm dứt quan hệ như vợ chồng”. Phương án đầy đủ cả chủ thể lẫn cách xử sự được đề chọn là đáp án.",
+  "w": [
+   "Đúng: nêu đủ chủ thể (hai bên kết hôn) và cách xử sự bắt buộc.",
+   "Sai: đây là bộ phận giả định.",
+   "Sai: quy phạm có bộ phận quy định rõ ràng.",
+   "Chưa đầy đủ: bỏ mất chủ thể phải thực hiện; đề chọn phương án đầy đủ hơn."
+  ],
+  "k": "Giả định: chủ thể nào, hoàn cảnh nào. Quy định: được làm gì / phải làm gì / không được làm gì. Chế tài: hậu quả bất lợi khi vi phạm.",
+  "law": "Khoản 1 Điều 12 Luật HN&GĐ 2014.",
+  "ref": [
+   [
+    "PL",
+    26
+   ],
+   [
+    "PL",
+    27
+   ],
+   [
+    "PL",
+    30
+   ]
+  ]
+ },
+ {
+  "id": "P03",
+  "ch": 2,
+  "tp": "Quy phạm pháp luật",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo quy định tại khoản 3, Điều 133 Bộ luật Dân sự năm 2015: “Chủ sở hữu không có quyền đòi lại tài sản từ người thứ 3 ngay tình, nếu giao dịch dân sự với người này không bị vô hiệu theo quy định…”. Hãy xác định cơ cấu của quy phạm pháp luật nêu trên.",
+  "o": [
+   "Ẩn giả định.",
+   "Ẩn quy định.",
+   "Ẩn chế tài.",
+   "Đầy đủ bộ phận."
+  ],
+  "a": 2,
+  "st": "v",
+  "nt": "Đề nhớ lại (HK243).",
+  "e": "Giả định: “nếu giao dịch dân sự với người thứ ba ngay tình không bị vô hiệu…”. Quy định: “chủ sở hữu không có quyền đòi lại tài sản từ người thứ ba ngay tình”. Không có biện pháp bất lợi nào cho người vi phạm → quy phạm ẩn bộ phận chế tài.",
+  "w": [
+   "Sai: có giả định (“nếu…”).",
+   "Sai: có quy định (không có quyền đòi lại).",
+   "Đúng: không nêu hậu quả bất lợi.",
+   "Sai: thiếu chế tài."
+  ],
+  "k": "Một điều luật không nhất thiết có đủ 3 bộ phận; thường gặp nhất là ẩn chế tài.",
+  "law": "Khoản 3 Điều 133 BLDS 2015.",
+  "ref": [
+   [
+    "PL",
+    26
+   ],
+   [
+    "PL",
+    33
+   ],
+   [
+    "PL",
+    38
+   ]
+  ]
+ },
+ {
+  "id": "P04",
+  "ch": 2,
+  "tp": "Quy phạm pháp luật",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo khoản 1 Điều 5 Luật Xử lý vi phạm hành chính năm 2012: “1. Các đối tượng bị xử lý vi phạm hành chính bao gồm: a) Người từ đủ 14 tuổi đến dưới 16 tuổi bị xử phạt vi phạm hành chính về vi phạm hành chính do cố ý; người từ đủ 16 tuổi trở lên bị xử phạt vi phạm hành chính về mọi vi phạm hành chính”. Hãy xác định cơ cấu của quy phạm pháp luật trên.",
+  "o": [
+   "Quy phạm trên có giả định và quy định.",
+   "Quy phạm trên có đầy đủ cả ba bộ phận.",
+   "Quy phạm trên chỉ có bộ phận quy định.",
+   "Quy phạm trên có giả định và chế tài."
+  ],
+  "a": 3,
+  "st": "r",
+  "nt": "Đề nhớ lại, không có đáp án gốc. Cách phân tích phổ biến: “người từ đủ 14… do cố ý / người từ đủ 16…” là giả định, “bị xử phạt vi phạm hành chính” là chế tài. Có quan điểm coi đây là quy định về đối tượng áp dụng – nên hỏi lại giảng viên.",
+  "e": "Giả định nêu chủ thể và hoàn cảnh: người từ đủ 14 đến dưới 16 tuổi vi phạm hành chính do cố ý; người từ đủ 16 tuổi trở lên vi phạm hành chính. Phần “bị xử phạt vi phạm hành chính” là hậu quả bất lợi Nhà nước áp dụng → chế tài. Quy phạm không nêu cách xử sự (được làm/phải làm) → ẩn quy định.",
+  "w": [
+   "Sai: “bị xử phạt” là hậu quả bất lợi (chế tài), không phải cách xử sự.",
+   "Sai: không có bộ phận quy định.",
+   "Sai: có giả định rõ ràng.",
+   "Đúng: giả định (độ tuổi, lỗi) + chế tài (bị xử phạt)."
+  ],
+  "k": "Dấu hiệu nhận biết chế tài: “thì bị phạt…”, “bị xử phạt…”, “phải bồi thường…”.",
+  "law": "Khoản 1 Điều 5 Luật XLVPHC 2012 (sửa đổi 2020).",
+  "ref": [
+   [
+    "PL",
+    27
+   ],
+   [
+    "PL",
+    33
+   ],
+   [
+    "PL",
+    34
+   ]
+  ]
+ },
+ {
+  "id": "P05",
+  "ch": 2,
+  "tp": "Văn bản quy phạm pháp luật",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Chánh án Tòa án nhân dân tối cao có thẩm quyền ban hành loại văn bản quy phạm pháp luật nào sau đây?",
+  "o": [
+   "Quyết định.",
+   "Thông tư.",
+   "Bản án.",
+   "Nghị quyết."
+  ],
+  "a": 1,
+  "st": "v",
+  "nt": "Đề nhớ lại (HK243).",
+  "e": "Theo Điều 4 Luật Ban hành VBQPPL 2025, Chánh án TANDTC ban hành thông tư. Nghị quyết là của Hội đồng Thẩm phán TANDTC; bản án là văn bản áp dụng pháp luật.",
+  "w": [
+   "Sai: quyết định là của Thủ tướng, Chủ tịch nước, UBND…",
+   "Đúng: thông tư của Chánh án TANDTC.",
+   "Sai: bản án là văn bản áp dụng pháp luật, không phải VBQPPL.",
+   "Sai: nghị quyết do Hội đồng Thẩm phán TANDTC ban hành, không phải Chánh án."
+  ],
+  "k": "Chánh án TANDTC → Thông tư; Hội đồng Thẩm phán TANDTC → Nghị quyết.",
+  "law": "Khoản 7, 8 Điều 4 Luật Ban hành VBQPPL 2025.",
+  "ref": [
+   [
+    "PL",
+    43
+   ],
+   [
+    "PL",
+    52
+   ]
+  ]
+ },
+ {
+  "id": "P06",
+  "ch": 2,
+  "tp": "Văn bản quy phạm pháp luật",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Xét về tính hiệu lực của văn bản quy phạm pháp luật, văn bản nào sau đây có hiệu lực cao hơn Nghị định?",
+  "o": [
+   "Nghị quyết của Đảng Cộng sản Việt Nam.",
+   "Luật, Bộ luật do Quốc hội ban hành.",
+   "Thông tư của Bộ trưởng ban hành.",
+   "Nghị quyết của Hội đồng Nhân dân cấp tỉnh."
+  ],
+  "a": 1,
+  "st": "v",
+  "nt": "Đề nhớ lại (HK243).",
+  "e": "Văn bản luật (Hiến pháp, bộ luật, luật, nghị quyết của Quốc hội) có hiệu lực cao nhất; nghị định của Chính phủ là văn bản dưới luật, phải phù hợp với luật.",
+  "w": [
+   "Sai: nghị quyết của Đảng không phải VBQPPL.",
+   "Đúng: luật, bộ luật cao hơn nghị định.",
+   "Sai: thông tư thấp hơn nghị định.",
+   "Sai: nghị quyết HĐND tỉnh là văn bản của địa phương, thấp hơn nghị định."
+  ],
+  "k": "Thứ bậc: Hiến pháp > Luật/Bộ luật/NQ Quốc hội > Pháp lệnh, NQ UBTVQH > Lệnh, QĐ Chủ tịch nước > Nghị định > QĐ Thủ tướng > … > văn bản địa phương.",
+  "law": "Điều 4 Luật Ban hành VBQPPL 2025.",
+  "ref": [
+   [
+    "PL",
+    42
+   ],
+   [
+    "PL",
+    48
+   ],
+   [
+    "PL",
+    49
+   ]
+  ]
+ },
+ {
+  "id": "P07",
+  "ch": 2,
+  "tp": "Văn bản quy phạm pháp luật",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Pháp lệnh là văn bản quy phạm pháp luật do chủ thể nào sau đây ban hành?",
+  "o": [
+   "Hội đồng thẩm phán.",
+   "Thủ tướng Chính phủ.",
+   "Ủy ban nhân dân cấp Tỉnh.",
+   "Ủy ban thường vụ Quốc hội."
+  ],
+  "a": 3,
+  "st": "v",
+  "nt": "Đề nhớ lại (HK243).",
+  "e": "Pháp lệnh, nghị quyết của Ủy ban Thường vụ Quốc hội (khoản 3 Điều 4 Luật Ban hành VBQPPL 2025).",
+  "w": [
+   "Sai: Hội đồng Thẩm phán TANDTC ban hành nghị quyết.",
+   "Sai: Thủ tướng ban hành quyết định.",
+   "Sai: UBND cấp tỉnh ban hành quyết định.",
+   "Đúng: pháp lệnh do UBTVQH ban hành."
+  ],
+  "k": "UBTVQH → Pháp lệnh, Nghị quyết.",
+  "law": "Khoản 3 Điều 4 Luật Ban hành VBQPPL 2025.",
+  "ref": [
+   [
+    "PL",
+    42
+   ],
+   [
+    "PL",
+    51
+   ]
+  ]
+ },
+ {
+  "id": "P08",
+  "ch": 2,
+  "tp": "Quy phạm pháp luật",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo khoản 5 Điều 349 Bộ luật Dân sự năm 2015 quy định: “Bồi thường thiệt hại nếu làm mất hoặc hư hỏng tài sản cầm giữ”. Phần gạch dưới trên thuộc bộ phận nào trong cơ cấu của quy phạm pháp luật?",
+  "o": [
+   "Chế tài.",
+   "Quy định.",
+   "Nghĩa vụ.",
+   "Giả định."
+  ],
+  "a": 0,
+  "st": "r",
+  "nt": "Đề nhớ lại: bản PDF không giữ được định dạng gạch dưới nên không biết chính xác phần nào bị gạch. Đáp án “Chế tài” đúng nếu phần gạch dưới là “Bồi thường thiệt hại”; nếu gạch dưới “nếu làm mất hoặc hư hỏng tài sản cầm giữ” thì đáp án là “Giả định”.",
+  "e": "Khoản 5 Điều 349 nằm trong nghĩa vụ của bên cầm giữ. “Nếu làm mất hoặc hư hỏng tài sản cầm giữ” là hoàn cảnh (giả định); “bồi thường thiệt hại” là hậu quả bất lợi khi vi phạm (chế tài dân sự).",
+  "w": [
+   "Đúng nếu phần gạch dưới là “bồi thường thiệt hại”.",
+   "Sai: không phải cách xử sự được phép/bắt buộc.",
+   "Sai: “nghĩa vụ” không phải một bộ phận của quy phạm.",
+   "Đúng nếu phần gạch dưới là “nếu làm mất hoặc hư hỏng…”."
+  ],
+  "k": "Chế tài dân sự: bồi thường thiệt hại, phạt vi phạm, trả tiền…",
+  "law": "Khoản 5 Điều 349 BLDS 2015.",
+  "ref": [
+   [
+    "PL",
+    33
+   ],
+   [
+    "PL",
+    34
+   ]
+  ]
+ },
+ {
+  "id": "P09",
+  "ch": 2,
+  "tp": "Quy phạm pháp luật",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo quy định tại khoản 1 Điều 33 Bộ luật Lao động năm 2019: “Trong quá trình thực hiện hợp đồng lao động, nếu bên nào có yêu cầu sửa đổi, bổ sung nội dung hợp đồng lao động thì phải báo cho bên kia biết trước ít nhất 03 ngày làm việc về nội dung cần sửa đổi, bổ sung”. Phần in nghiêng (“nếu bên nào có yêu cầu sửa đổi, bổ sung nội dung hợp đồng lao động”) thuộc bộ phận nào của quy phạm pháp luật?",
+  "o": [
+   "Giả định",
+   "Quy định",
+   "Chế tài",
+   "Chế định"
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Phần in nghiêng nêu chủ thể (bên nào) và hoàn cảnh (có yêu cầu sửa đổi, bổ sung HĐLĐ) – trả lời câu hỏi “ai, trong tình huống nào” → giả định. Phần “thì phải báo cho bên kia biết trước ít nhất 03 ngày làm việc” mới là quy định.",
+  "w": [
+   "Đúng: nêu chủ thể và hoàn cảnh.",
+   "Sai: quy định là phần “phải báo trước ít nhất 03 ngày làm việc”.",
+   "Sai: không có hậu quả bất lợi.",
+   "Sai: chế định là nhóm quy phạm, không phải bộ phận của một quy phạm."
+  ],
+  "k": "Mẹo: cụm “nếu…, khi…, trong trường hợp…” thường là giả định; “thì phải/được/không được…” là quy định.",
+  "law": "Khoản 1 Điều 33 BLLĐ 2019.",
+  "ref": [
+   [
+    "PL",
+    27
+   ],
+   [
+    "PL",
+    30
+   ]
+  ]
+ },
+ {
+  "id": "P10",
+  "ch": 2,
+  "tp": "Quy phạm pháp luật",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Tại Khoản 6 Điều 13 Luật Nuôi con nuôi năm 2010 quy định: “Các hành vi bị cấm: …6. Ông, bà nhận cháu làm con nuôi hoặc anh, chị, em nhận nhau làm con nuôi”. Hãy xác định cơ cấu của quy phạm pháp luật trên.",
+  "o": [
+   "Quy phạm pháp luật trên có bộ phận giả định và quy định",
+   "Quy phạm pháp luật trên có bộ phận quy định và chế tài",
+   "Quy phạm pháp luật trên chỉ có bộ phận quy định",
+   "Quy phạm pháp luật trên chỉ có bộ phận giả định"
+  ],
+  "a": 2,
+  "st": "r",
+  "nt": "Câu trên slide 252 không kèm đáp án. Slide Chương 1 (p2) lấy ví dụ “cấm vượt đèn đỏ” cho điều luật không đủ 3 bộ phận, nên đáp án “chỉ có quy định” phù hợp với bài giảng. Một số tài liệu tách “ông, bà / anh, chị, em” thành giả định → nên hỏi lại giảng viên.",
+  "e": "Quy phạm cấm đoán (“các hành vi bị cấm”) nêu thẳng cách xử sự bị cấm: không được nhận cháu, anh chị em làm con nuôi. Không nêu hoàn cảnh áp dụng riêng và không nêu hậu quả bất lợi → chỉ có bộ phận quy định (dạng cấm đoán).",
+  "w": [
+   "Chưa phù hợp với cách phân tích trong bài giảng (chủ thể nằm luôn trong mệnh đề cấm).",
+   "Sai: không có chế tài.",
+   "Đúng theo bài giảng: quy phạm cấm đoán chỉ có quy định.",
+   "Sai: nội dung cốt lõi là điều cấm (quy định)."
+  ],
+  "k": "Quy phạm cấm đoán dạng liệt kê “các hành vi bị cấm” thường chỉ có bộ phận quy định.",
+  "law": "Khoản 6 Điều 13 Luật Nuôi con nuôi 2010.",
+  "ref": [
+   [
+    "PL",
+    30
+   ],
+   [
+    "PL",
+    38
+   ]
+  ]
+ },
+ {
+  "id": "P11",
+  "ch": 2,
+  "tp": "Quy phạm pháp luật",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo khoản 1 Điều 56 Luật Xử lý vi phạm hành chính năm 2012: “Xử phạt vi phạm hành chính không lập biên bản được áp dụng trong trường hợp xử phạt cảnh cáo hoặc phạt tiền đến 250.000 đồng đối với cá nhân, 500.000 đồng đối với tổ chức và người có thẩm quyền xử phạt phải ra quyết định xử phạt vi phạm hành chính tại chỗ”. Quy phạm pháp luật trên ẩn (khuyết) bộ phận nào?",
+  "o": [
+   "Chỉ ẩn bộ phận quy định",
+   "Chỉ ẩn bộ phận giả định",
+   "Chỉ ẩn bộ phận chế tài",
+   "Không có ẩn bộ phận nào"
+  ],
+  "a": 2,
+  "st": "v",
+  "e": "Giả định: trường hợp xử phạt cảnh cáo hoặc phạt tiền đến 250.000 đồng (cá nhân)/500.000 đồng (tổ chức). Quy định: được xử phạt không lập biên bản; người có thẩm quyền phải ra quyết định xử phạt tại chỗ. Không nêu hậu quả nếu người có thẩm quyền làm sai → ẩn chế tài. Lưu ý: “cảnh cáo, phạt tiền” ở đây là điều kiện áp dụng thủ tục, không phải chế tài của chính quy phạm này.",
+  "w": [
+   "Sai: có quy định (được xử phạt không lập biên bản, phải ra quyết định tại chỗ).",
+   "Sai: có giả định (mức phạt cảnh cáo/đến 250.000 đồng…).",
+   "Đúng: không có hậu quả bất lợi cho người không tuân thủ quy phạm.",
+   "Sai: thiếu chế tài."
+  ],
+  "k": "Bẫy: từ “phạt” xuất hiện trong giả định không có nghĩa quy phạm có chế tài.",
+  "law": "Khoản 1 Điều 56 Luật XLVPHC 2012.",
+  "ref": [
+   [
+    "PL",
+    27
+   ],
+   [
+    "PL",
+    30
+   ],
+   [
+    "PL",
+    33
+   ]
+  ]
+ },
+ {
+  "id": "P12",
+  "ch": 2,
+  "tp": "Quy phạm pháp luật",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo Điểm c Khoản 2 Điều 17 Nghị định 123/2021 quy định “Phạt tiền từ 800.000 đồng đến 1.000.000 đồng đối với một trong các hành vi vi phạm sau đây:….c) Điều khiển xe không gắn biển số (đối với loại xe có quy định phải gắn biển số); gắn biển số không đúng với Giấy đăng ký xe hoặc gắn biển số không do cơ quan có thẩm quyền cấp.” Phần in nghiêng (nội dung điểm c – các hành vi vi phạm) thuộc bộ phận nào của quy phạm pháp luật?",
+  "o": [
+   "Giả định",
+   "Quy định",
+   "Chế tài",
+   "Chế định"
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Trong quy phạm xử phạt, hành vi vi phạm được mô tả là hoàn cảnh để áp dụng chế tài → thuộc giả định. “Phạt tiền từ 800.000 đồng đến 1.000.000 đồng” là chế tài. Tương tự ví dụ Điều 155 BLHS trong slide: “Người nào xúc phạm nghiêm trọng nhân phẩm…” là giả định.",
+  "w": [
+   "Đúng: mô tả hành vi vi phạm = hoàn cảnh áp dụng chế tài.",
+   "Sai: quy định (phải gắn biển số đúng) không được nêu trực tiếp – bị ẩn.",
+   "Sai: chế tài là mức phạt tiền.",
+   "Sai: chế định không phải bộ phận của quy phạm."
+  ],
+  "k": "Quy phạm xử phạt (hành chính, hình sự) thường có cấu trúc: Giả định (hành vi vi phạm) + Chế tài (mức phạt); ẩn quy định.",
+  "law": "Điểm c khoản 2 Điều 17 Nghị định 123/2021/NĐ-CP (sửa đổi NĐ 100/2019).",
+  "ref": [
+   [
+    "PL",
+    27
+   ],
+   [
+    "PL",
+    28
+   ],
+   [
+    "PL",
+    33
+   ]
+  ],
+  "cur": "Từ 01/01/2025, lĩnh vực này được điều chỉnh bởi Nghị định 168/2024/NĐ-CP với mức phạt khác; cấu trúc quy phạm và đáp án không đổi."
+ },
+ {
+  "id": "P13",
+  "ch": 2,
+  "tp": "Quy phạm pháp luật",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo quy định tại Khoản 2 Điều 13 Quy chế quản lý chất thải y tế (ban hành kèm theo Quyết định số 43/2007/QĐ-BYT): “Từng loại chất thải phải đựng trong các túi và thùng có mã màu kèm biểu tượng theo đúng quy định”. Hãy xác định cơ cấu của quy phạm pháp luật trên.",
+  "o": [
+   "Quy phạm trên có giả định và quy định.",
+   "Quy phạm trên chỉ có bộ phận giả định.",
+   "Quy phạm trên chỉ có bộ phận quy định.",
+   "Quy phạm trên có giả định và chế tài."
+  ],
+  "a": 2,
+  "st": "r",
+  "nt": "Câu trên slide 252 không kèm đáp án. Theo cách phân tích quy phạm “chỉ nêu cách xử sự bắt buộc” trong bài giảng, đáp án là “chỉ có quy định”. Một số tài liệu coi “từng loại chất thải” là giả định → nên hỏi lại giảng viên.",
+  "e": "Câu luật chỉ nêu yêu cầu bắt buộc: chất thải phải đựng đúng túi, thùng có mã màu. Không nêu chủ thể/hoàn cảnh riêng biệt (giả định) và không nêu hậu quả bất lợi (chế tài) → chỉ có quy định.",
+  "w": [
+   "Chưa phù hợp: “từng loại chất thải” là đối tượng của cách xử sự, không phải hoàn cảnh áp dụng.",
+   "Sai: nội dung chính là mệnh lệnh “phải đựng…” (quy định).",
+   "Đúng: chỉ nêu cách xử sự bắt buộc.",
+   "Sai: không có chế tài."
+  ],
+  "k": "Quy phạm dạng “X phải…” không có điều kiện đi kèm → thường chỉ có quy định.",
+  "law": "Khoản 2 Điều 13 Quy chế ban hành kèm QĐ 43/2007/QĐ-BYT (đã được thay thế).",
+  "ref": [
+   [
+    "PL",
+    30
+   ],
+   [
+    "PL",
+    38
+   ]
+  ]
+ },
+ {
+  "id": "P14",
+  "ch": 2,
+  "tp": "Quy phạm pháp luật",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Xác định cơ cấu (giả định, quy định, chế tài) của quy phạm: Khoản 1 Điều 63 Luật Giáo dục Đại học: “Người học chương trình giáo dục đại học nếu được hưởng học bổng và chi phí đào tạo do Nhà nước cấp hoặc do nước ngoài tài trợ theo Hiệp định ký kết với Nhà nước Việt Nam, thì sau khi tốt nghiệp phải chấp hành sự điều động làm việc của Nhà nước trong thời gian ít nhất là gấp đôi thời gian được hưởng học bổng và chi phí đào tạo, nếu không chấp hành thì phải bồi hoàn học bổng, chi phí đào tạo”.",
+  "st": "v",
+  "e": "Đây là ví dụ điển hình của quy phạm có đủ ba bộ phận: điều kiện (nếu được hưởng học bổng…), mệnh lệnh (phải chấp hành điều động), hậu quả khi vi phạm (phải bồi hoàn).",
+  "k": "Chế tài = hậu quả bất lợi khi không thực hiện đúng bộ phận quy định.",
+  "law": "Khoản 1 Điều 63 Luật Giáo dục đại học 2012.",
+  "ref": [
+   [
+    "PL",
+    26
+   ],
+   [
+    "PL",
+    27
+   ],
+   [
+    "PL",
+    30
+   ],
+   [
+    "PL",
+    33
+   ]
+  ],
+  "o": [
+   "Giả định: người được hưởng học bổng/chi phí đào tạo theo diện Nhà nước cấp hoặc nước ngoài tài trợ; Quy định: phải chấp hành điều động làm việc tối thiểu gấp đôi thời gian hưởng; Chế tài: không chấp hành thì phải bồi hoàn học bổng, chi phí đào tạo.",
+   "Quy phạm chỉ có giả định và quy định, không có chế tài vì đây là quy phạm trao quyền lợi cho người học.",
+   "Giả định: phải chấp hành sự điều động làm việc của Nhà nước; Chế tài: được hưởng học bổng và chi phí đào tạo; quy phạm không có bộ phận quy định.",
+   "Quy phạm chỉ gồm một bộ phận quy định duy nhất, không tách được giả định và chế tài."
+  ],
+  "a": 0,
+  "w": [
+   "Đúng. Quy phạm có đủ 3 bộ phận: giả định nêu điều kiện hưởng học bổng/chi phí đào tạo, quy định nêu nghĩa vụ phải chấp hành điều động, chế tài nêu hậu quả bồi hoàn khi không chấp hành.",
+   "Sai. Quy phạm có đủ chế tài — chính là phần 'nếu không chấp hành thì phải bồi hoàn học bổng, chi phí đào tạo'.",
+   "Sai. Đã gán ngược vai trò: 'phải chấp hành sự điều động' là quy định (nêu nghĩa vụ phải làm), còn 'phải bồi hoàn' mới là chế tài (hậu quả khi vi phạm nghĩa vụ đó).",
+   "Sai. Quy phạm tách được đầy đủ cả ba bộ phận, không chỉ có một bộ phận quy định."
+  ]
+ },
+ {
+  "id": "P15",
+  "ch": 2,
+  "tp": "Quy phạm pháp luật",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Xác định cơ cấu của quy phạm: Khoản 3 Điều 22 Luật Giáo dục năm 2019: “Điều 22. Các hành vi bị nghiêm cấm trong cơ sở giáo dục: … 3. Gian lận trong học tập, kiểm tra, thi, tuyển sinh”.",
+  "st": "r",
+  "nt": "Câu tự luận trên slide 252, không có đáp án gốc. Điểm chắc chắn: có quy định cấm, không có chế tài.",
+  "e": "Quy phạm cấm đoán, chỉ rõ hành vi bị cấm. Không có hậu quả bất lợi đi kèm nên ẩn chế tài; việc tách “trong cơ sở giáo dục” thành giả định tùy cách phân tích của giảng viên.",
+  "k": "Quy phạm cấm đoán: quy định = điều cấm; chế tài thường nằm ở văn bản khác.",
+  "law": "Khoản 3 Điều 22 Luật Giáo dục 2019.",
+  "ref": [
+   [
+    "PL",
+    30
+   ],
+   [
+    "PL",
+    38
+   ]
+  ],
+  "o": [
+   "Giả định (ẩn trong cụm 'trong cơ sở giáo dục'): phạm vi, hoàn cảnh áp dụng; Quy định (dạng cấm đoán): cấm gian lận trong học tập, kiểm tra, thi, tuyển sinh; Chế tài: không quy định tại điều này.",
+   "Giả định: cấm gian lận trong học tập, kiểm tra, thi, tuyển sinh; Quy định: trong cơ sở giáo dục; Chế tài: không có.",
+   "Quy phạm có đủ 3 bộ phận, trong đó chế tài là bị đình chỉ học tập.",
+   "Quy phạm không có giả định, chỉ có quy định cấm đoán và chế tài ẩn."
+  ],
+  "a": 0,
+  "w": [
+   "Phù hợp với cách phân tích phổ biến: quy định mang tính cấm đoán nêu rõ hành vi bị cấm; cụm từ xác định phạm vi áp dụng được xem là giả định; điều luật này không nêu hậu quả xử lý nên chế tài ẩn.",
+   "Sai. Đã gán ngược: cụm nêu hành vi bị cấm là quy định, không phải giả định; 'trong cơ sở giáo dục' là phạm vi áp dụng (giả định), không phải quy định.",
+   "Sai. Điều 22 chỉ liệt kê hành vi bị cấm, không nêu hình thức xử lý; chế tài cho hành vi gian lận nằm ở văn bản/quy chế khác, không có trong điều này.",
+   "Sai. Quy phạm cấm đoán vẫn có bộ phận giả định (phạm vi, hoàn cảnh áp dụng); chỉ chế tài bị ẩn, không phải giả định bị thiếu."
+  ]
+ },
+ {
+  "id": "P16",
+  "ch": 2,
+  "tp": "Quy phạm pháp luật",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Xác định cơ cấu của quy phạm: Điều 491 Bộ luật Dân sự 2015: “Trong thời hạn thuê khoán súc vật, bên thuê khoán được hưởng một nửa số gia súc sinh ra và phải chịu một nửa thiệt hại về gia súc thuê khoán do sự kiện bất khả kháng, trừ trường hợp có thoả thuận khác”.",
+  "st": "v",
+  "e": "Bẫy: “chịu thiệt hại” nghe giống chế tài nhưng ở đây không gắn với vi phạm pháp luật mà là phân chia rủi ro do bất khả kháng → thuộc quy định.",
+  "k": "Chế tài chỉ áp dụng khi có vi phạm; rủi ro bất khả kháng không phải chế tài.",
+  "law": "Điều 491 BLDS 2015.",
+  "ref": [
+   [
+    "PL",
+    27
+   ],
+   [
+    "PL",
+    30
+   ],
+   [
+    "PL",
+    33
+   ]
+  ],
+  "o": [
+   "Giả định: trong thời hạn thuê khoán súc vật (trừ khi có thỏa thuận khác); Quy định: bên thuê khoán được hưởng một nửa số gia súc sinh ra và phải chịu một nửa thiệt hại do sự kiện bất khả kháng; Chế tài: không có.",
+   "Chế tài: bên thuê khoán phải chịu một nửa thiệt hại về gia súc do sự kiện bất khả kháng, vì đây là hậu quả bất lợi.",
+   "Giả định: bên thuê khoán được hưởng một nửa số gia súc sinh ra; Quy định: trong thời hạn thuê khoán súc vật; Chế tài: không có.",
+   "Quy phạm không có giả định, chỉ gồm quy định và chế tài."
+  ],
+  "a": 0,
+  "w": [
+   "Đúng. 'Chịu một nửa thiệt hại do sự kiện bất khả kháng' là cách phân chia rủi ro giữa các bên trong quan hệ hợp đồng, không gắn với hành vi vi phạm pháp luật nên không phải chế tài — quy phạm này ẩn chế tài.",
+   "Sai — đây là bẫy thường gặp. Chế tài chỉ phát sinh khi có vi phạm pháp luật; việc chịu thiệt hại do sự kiện bất khả kháng là rủi ro được phân chia theo thỏa thuận/luật định, thuộc bộ phận quy định, không phải chế tài.",
+   "Sai. Đã gán ngược vai trò: 'trong thời hạn thuê khoán súc vật' là hoàn cảnh áp dụng (giả định); 'được hưởng một nửa số gia súc sinh ra...' là cách xử sự (quy định).",
+   "Sai. Quy phạm vẫn có giả định ('trong thời hạn thuê khoán súc vật')."
+  ]
+ },
+ {
+  "id": "P17",
+  "ch": 2,
+  "tp": "Quy phạm pháp luật",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Xác định cơ cấu của quy phạm: Điều 89 Luật Hôn nhân và gia đình 2014: “1. Người không được nhận là cha, mẹ của một người có thể yêu cầu Tòa án xác định người đó là con mình. 2. Người được nhận là cha, mẹ của một người có thể yêu cầu Tòa án xác định người đó không phải là con mình.”",
+  "st": "v",
+  "e": "Đây là quy phạm trao quyền (“có thể yêu cầu”) – bộ phận quy định dạng cho phép.",
+  "k": "Quy định có 3 dạng: cho phép (được, có thể), bắt buộc (phải), cấm đoán (không được, cấm).",
+  "law": "Điều 89 Luật HN&GĐ 2014.",
+  "ref": [
+   [
+    "PL",
+    27
+   ],
+   [
+    "PL",
+    30
+   ],
+   [
+    "PL",
+    31
+   ]
+  ],
+  "o": [
+   "Mỗi khoản có đủ giả định và quy định (dạng cho phép: 'có thể yêu cầu Tòa án...'); quy phạm không có chế tài.",
+   "Mỗi khoản có đủ 3 bộ phận: giả định, quy định và chế tài là việc Tòa án ra quyết định xác định quan hệ cha, mẹ, con.",
+   "Quy định là dạng bắt buộc ('phải yêu cầu Tòa án xác định'), không phải dạng cho phép.",
+   "Quy phạm không có giả định, chỉ có quy định về quyền yêu cầu Tòa án."
+  ],
+  "a": 0,
+  "w": [
+   "Đúng. 'Có thể yêu cầu' là quy định dạng cho phép (quyền, không phải nghĩa vụ); điều luật không nêu hậu quả bất lợi nào nên chế tài ẩn; mỗi khoản đều có giả định riêng (ai không được nhận / ai được nhận là cha, mẹ).",
+   "Sai. Việc Tòa án xác định quan hệ cha, mẹ, con là kết quả giải quyết yêu cầu, không phải hậu quả bất lợi do vi phạm pháp luật nên không phải chế tài.",
+   "Sai. 'Có thể yêu cầu' thể hiện quyền được lựa chọn thực hiện hay không, đây là quy định dạng cho phép chứ không phải bắt buộc.",
+   "Sai. Mỗi khoản đều nêu rõ chủ thể và hoàn cảnh áp dụng (người không được nhận/được nhận là cha, mẹ của một người), đó chính là giả định."
+  ]
+ },
+ {
+  "id": "P18",
+  "ch": 2,
+  "tp": "Quy phạm pháp luật",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Xác định cơ cấu của quy phạm: Khoản 1 Điều 13 Luật Giao thông đường bộ năm 2008: “Trên đường có nhiều làn đường cho xe đi cùng chiều được phân biệt bằng vạch kẻ phân làn đường, người điều khiển phương tiện phải cho xe đi trong một làn đường và chỉ được chuyển làn đường ở những nơi cho phép; khi chuyển làn đường phải có tín hiệu báo trước và phải bảo đảm an toàn”.",
+  "st": "v",
+  "e": "Quy phạm có giả định và quy định (vừa bắt buộc vừa cho phép có điều kiện); chế tài nằm ở văn bản khác.",
+  "k": "Một hành vi có thể có quy định ở luật này, chế tài ở văn bản khác (nghị định xử phạt).",
+  "law": "Khoản 1 Điều 13 Luật GTĐB 2008 (nay là Luật Trật tự, an toàn giao thông đường bộ 2024).",
+  "ref": [
+   [
+    "PL",
+    27
+   ],
+   [
+    "PL",
+    30
+   ]
+  ],
+  "cur": "Từ 01/01/2025 Luật GTĐB 2008 được thay bằng Luật Trật tự, an toàn giao thông đường bộ 2024; câu hỏi dùng để luyện cách xác định cơ cấu quy phạm.",
+  "o": [
+   "Giả định: trên đường có nhiều làn đường cùng chiều, phân biệt bằng vạch kẻ (và khi chuyển làn); Quy định: phải đi trong một làn, chỉ chuyển làn ở nơi cho phép, có tín hiệu báo trước và bảo đảm an toàn; Chế tài: không có (ở văn bản khác).",
+   "Chế tài: phải bảo đảm an toàn khi chuyển làn đường; quy phạm có đủ 3 bộ phận.",
+   "Giả định: phải cho xe đi trong một làn đường; Quy định: trên đường có nhiều làn đường cho xe đi cùng chiều.",
+   "Quy phạm chỉ có quy định, không xác định được giả định vì điều luật không nêu rõ hoàn cảnh áp dụng."
+  ],
+  "a": 0,
+  "w": [
+   "Đúng. Giả định nêu hoàn cảnh (đường có nhiều làn, và khi chuyển làn); quy định nêu nghĩa vụ/điều kiện khi tham gia giao thông; mức xử phạt (chế tài) được quy định ở nghị định xử phạt vi phạm hành chính khác, không nằm trong điều luật này.",
+   "Sai. 'Phải bảo đảm an toàn' là một phần của nghĩa vụ phải tuân thủ (quy định), không phải hậu quả xử lý khi vi phạm; chế tài cho hành vi này nằm ở văn bản khác.",
+   "Sai. Đã gán ngược: 'trên đường có nhiều làn đường...' là hoàn cảnh áp dụng (giả định); 'phải cho xe đi trong một làn đường...' là nghĩa vụ phải tuân thủ (quy định).",
+   "Sai. Điều luật nêu rõ hoàn cảnh áp dụng ('trên đường có nhiều làn đường cho xe đi cùng chiều... khi chuyển làn đường'), đó chính là giả định."
+  ]
+ }
 ]

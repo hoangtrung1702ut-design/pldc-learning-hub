@@ -1,485 +1,1951 @@
 [
-{"id":"D31","ch":3,"tp":"Thừa kế theo pháp luật","ty":"mcq","d":2,
-"q":"Vợ chồng An và Bình có con là Cường. Năm 2005, Cường kết hôn với Diệu, có nhận Vy làm con nuôi (hợp pháp). Năm 2009, Cường và Diệu ly thân. Diệu sống chung với Khánh và sinh ra Hùng. Sau đó, Cường chung sống với Minh, sinh ra Ngân. Tháng 06/2020, Cường nộp đơn ly hôn. Trong thời gian chờ Tòa án giải quyết, ngày 07/07/2020, Cường bị tai nạn giao thông qua đời. Nếu các bên có tranh chấp, hãy xác định hàng thừa kế thứ nhất của Cường. (Biết rằng Cường không để lại di chúc, di sản là 5 tỷ đồng)",
-"o":["An, Bình, Diệu, Vy, Ngân.","An, Bình, Minh, Vy, Ngân.","An, Bình, Vy và Ngân.","An, Bình, Diệu và Ngân."],
-"a":0,"st":"v","nt":"Đề nhớ lại (HK243), một vài chữ trong đề gốc sinh viên không nhớ rõ.",
-"e":"Cường và Diệu mới ly thân, đơn ly hôn chưa được giải quyết → Diệu vẫn là vợ hợp pháp. Hàng 1 của Cường: cha mẹ An, Bình; vợ Diệu; con nuôi Vy; con đẻ Ngân. Minh chỉ chung sống; Hùng là con của Diệu với Khánh, không phải con của Cường.",
-"w":["Đúng.","Sai: Minh không phải vợ; bỏ sót Diệu.","Sai: bỏ sót Diệu.","Sai: bỏ sót con nuôi Vy."],
-"k":"Ly thân, đang chờ ly hôn → vẫn là vợ chồng. Con nuôi hợp pháp = con đẻ về quyền thừa kế.",
-"law":"Điều 651 BLDS 2015.","ref":[["TK",29],["TK",32],["TK",35],["TK",36]]},
-
-{"id":"D32","ch":3,"tp":"Điều kiện hiệu lực của di chúc","ty":"mcq","d":1,
-"q":"Theo Bộ luật Dân sự năm 2015, di chúc sẽ bị tuyên bố vô hiệu nếu",
-"o":["không định đoạt toàn bộ tài sản","không có tên vợ, chồng, cha, mẹ, con.","đặt ra các điều kiện để hưởng di sản","Chủ thể không tự nguyện khi lập di chúc."],
-"a":3,"st":"v","nt":"Đề nhớ lại (HK243).",
-"e":"Di chúc hợp pháp đòi hỏi người lập minh mẫn, sáng suốt, không bị lừa dối, đe dọa, cưỡng ép (điểm a khoản 1 Điều 630). Không tự nguyện → di chúc không hợp pháp.",
-"w":["Sai: phần không định đoạt chỉ chia theo pháp luật, di chúc vẫn hiệu lực.","Sai: người lập di chúc có quyền truất quyền thừa kế; những người thuộc Điều 644 vẫn được bảo vệ.","Sai: người lập di chúc có quyền giao nghĩa vụ, đặt điều kiện (Điều 626).","Đúng."],
-"k":"Điều kiện di chúc hợp pháp: chủ thể có năng lực, tự nguyện; nội dung hợp pháp, không trái đạo đức; hình thức đúng luật.",
-"law":"Điều 626, 630 BLDS 2015.","ref":[["TK",44],["TK",46],["TK",55]]},
-
-{"id":"D33","ch":3,"tp":"Thừa kế theo di chúc","ty":"mcq","d":3,
-"q":"Vợ chồng Nam và Hiền có 2 người con là Khánh và Huy (đều thành niên). Khánh có vợ là Mi, có 2 người con là Xuân và Yến; biết Huy có vợ là Uyên và con là Oanh. Nam lập di chúc cho Hiền 90 triệu đồng, cho Khánh 60 triệu đồng và cho Huy 60 triệu đồng. Tháng 1/2020, Huy và Nam bị tai nạn tử vong. Tháng 3/2022, Khánh qua đời. Nếu có tranh chấp, hãy xác định phần di sản thừa kế mà cháu Yến được hưởng từ Khánh (Biết rằng: tài sản chung của Nam và Hiền là 600 triệu đồng, tài sản chung của Khánh và Mi là 200 triệu đồng)",
-"o":["52,5 triệu đồng.","93,3 triệu đồng.","70 triệu đồng.","60 triệu đồng."],
-"a":0,"st":"v","nt":"Đề nhớ lại (HK243).",
-"s":["Di sản ông Nam = 300 triệu. Di chúc: Hiền 90, Khánh 60, Huy 60.","Huy chết cùng lúc với Nam → 60 triệu của Huy + 90 triệu không định đoạt = 150 triệu chia theo pháp luật cho Hiền, Khánh, Huy (Oanh thế vị) → 50 triệu/suất.","Khánh nhận 60 + 50 = 110 triệu (tài sản riêng).","Di sản Khánh = 110 + 200 : 2 = 210 triệu.","Hàng 1 của Khánh: mẹ Hiền, vợ Mi, con Xuân, Yến → 4 người → 210 : 4 = 52,5 triệu."],
-"e":"Cùng dạng với câu X–Y–K–H của đề HK211, thêm một bước chia di sản của Khánh. Lưu ý mẹ của Khánh (bà Hiền) còn sống nên thuộc hàng 1.",
-"w":["Đúng: 210 : 4.","Sai: 280 : 3 – sai di sản và bỏ sót bà Hiền.","Sai: 210 : 3 – bỏ sót bà Hiền.","Sai: không có căn cứ."],
-"k":"Khi tính di sản của người chết sau: nhớ cha/mẹ còn sống của người đó.",
-"law":"Điều 643, 650, 651, 652 BLDS 2015.","ref":[["TK",39],["TK",40],["TK",65]]},
-
-{"id":"D34","ch":3,"tp":"Tài sản","ty":"mcq","d":1,
-"q":"Theo Bộ luật Dân sự năm 2015, tài sản nào dưới đây là bất động sản?",
-"o":["Xe ô tô.","Gia cầm.","Cầu cống.","Mái che di động."],
-"a":2,"st":"v","nt":"Đề nhớ lại (HK243).",
-"e":"Bất động sản gồm đất đai; nhà, công trình xây dựng gắn liền với đất đai; tài sản khác gắn liền với đất đai, nhà, công trình (Điều 107). Cầu cống là công trình xây dựng gắn liền với đất.",
-"w":["Sai: ô tô là động sản (phải đăng ký).","Sai: gia cầm là động sản.","Đúng: công trình gắn liền với đất.","Sai: di động → không gắn liền với đất."],
-"k":"Bất động sản = đất + công trình/tài sản gắn liền với đất; còn lại là động sản.",
-"law":"Điều 107 BLDS 2015.","ref":[["DS1",45],["DS1",46]]},
-
-{"id":"D35","ch":3,"tp":"Pháp nhân","ty":"mcq","d":1,
-"q":"Tổ chức nào sau đây có tư cách pháp nhân theo Bộ luật Dân sự năm 2015?",
-"o":["Hộ kinh doanh cá thể.","Doanh nghiệp tư nhân.","Văn phòng đại diện.","Các Bộ, cơ quan ngang Bộ."],
-"a":3,"st":"v","nt":"Đề nhớ lại (HK243).",
-"e":"Bộ, cơ quan ngang bộ là cơ quan nhà nước – pháp nhân phi thương mại. Văn phòng đại diện chỉ là đơn vị phụ thuộc của pháp nhân, không có tư cách pháp nhân; hộ kinh doanh và DNTN không có tài sản độc lập.",
-"w":["Sai: không có tư cách pháp nhân.","Sai: không có tài sản độc lập với chủ.","Sai: đơn vị phụ thuộc của pháp nhân (Điều 84).","Đúng."],
-"k":"Chi nhánh, văn phòng đại diện của pháp nhân không có tư cách pháp nhân.",
-"law":"Điều 74, 76, 84 BLDS 2015.","ref":[["DS1",27],["DS1",37],["DS1",38],["DS1",39]]},
-
-{"id":"D36","ch":3,"tp":"Thừa kế không phụ thuộc nội dung di chúc","ty":"mcq","d":3,
-"q":"Vợ chồng Z và B có 3 người con chung là C, D, E (đều thành niên). Anh C có vợ là H, có con là X và Y (đều thành niên). Năm 2019, C chết không để lại di chúc. Năm 2020, Z lập di chúc hợp pháp để lại 1/2 tài sản của mình cho D và E được hưởng. Năm 2023, Z và D cùng bị tai nạn giao thông, Z chết còn D bị thương. Biết rằng: tài sản chung Z và B là 1 tỷ 460 triệu đồng; tài sản chung C và H là 800 triệu đồng. Nếu có tranh chấp, E sẽ được hưởng phần di sản từ Z là bao nhiêu?",
-"o":["185,625 triệu đồng.","Đáp án khác.","286,875 triệu đồng.","165,325 triệu đồng."],
-"a":2,"st":"v","nt":"Đề nhớ lại (HK243). Đáp án được kiểm chứng bằng tính toán: chỉ cách giải dưới đây cho ra đúng một phương án.",
-"s":["Bước 1 – C chết (2019) không di chúc: di sản C = 800 : 2 = 400 triệu. Hàng 1 của C: cha Z, mẹ B, vợ H, con X, Y → 80 triệu/người. Z nhận 80 triệu (tài sản riêng của Z).","Bước 2 – Di sản của Z = 1.460 : 2 + 80 = 730 + 80 = 810 triệu.","Bước 3 – Di chúc: 1/2 di sản = 405 triệu cho D và E → mỗi người 202,5 triệu.","Bước 4 – 405 triệu còn lại chia theo pháp luật: hàng 1 của Z gồm B, C (X, Y thế vị), D, E → 101,25 triệu/suất.","Bước 5 – B là vợ, chỉ nhận 101,25 triệu. Phần bắt buộc của B = 2/3 × (810 : 4) = 135 triệu → thiếu 33,75 triệu, trích từ D và E (hưởng theo di chúc ngang nhau) → mỗi người trả 16,875 triệu.","Bước 6 – E = 202,5 + 101,25 − 16,875 = 286,875 triệu."],
-"e":"Hai điểm dễ sót: (1) Z còn có 80 triệu thừa kế từ con trai C; (2) bà B thuộc diện thừa kế không phụ thuộc nội dung di chúc và chưa đủ 2/3 suất.",
-"w":["Sai.","Sai: có phương án đúng.","Đúng: 286,875 triệu.","Sai."],
-"k":"Quy trình: di sản (gồm cả phần thừa kế đã nhận) → chia theo di chúc → phần còn lại chia theo pháp luật → kiểm tra người thừa kế bắt buộc.",
-"law":"Điều 612, 644, 650, 651, 652 BLDS 2015.","ref":[["TK",59],["TK",65],["TK",68],["TK",69]]},
-
-{"id":"D37","ch":3,"tp":"Năng lực chủ thể của cá nhân","ty":"mcq","d":1,
-"q":"Theo pháp luật dân sự Việt Nam hiện hành, người chưa thành niên là",
-"o":["người có năng lực hành vi dân sự chưa đầy đủ.","người không có năng lực hành vi dân sự.","người không có năng lực pháp luật dân sự.","được tự mình xác lập tất cả giao dịch dân sự."],
-"a":0,"st":"v","nt":"Đề nhớ lại (HK243).",
-"e":"Người chưa thành niên (chưa đủ 18 tuổi) có năng lực hành vi dân sự chưa đầy đủ (một phần), tùy độ tuổi (Điều 21).",
-"w":["Đúng.","Sai: từ đủ 6 tuổi đã có NLHVDS một phần.","Sai: NLPLDS có từ khi sinh ra.","Sai: từ 15 đến dưới 18 tuổi vẫn cần đồng ý đối với giao dịch bất động sản, động sản phải đăng ký."],
-"k":"<6 tuổi: người đại diện giao dịch; 6–<15: cần đồng ý trừ giao dịch sinh hoạt; 15–<18: tự mình giao dịch trừ BĐS, động sản phải đăng ký.",
-"law":"Điều 21 BLDS 2015.","ref":[["DS1",21],["DS1",22]]},
-
-{"id":"D38","ch":3,"tp":"Năng lực chủ thể của cá nhân","ty":"mcq","d":1,
-"q":"Theo Bộ luật Dân sự năm 2015, người hạn chế năng lực hành vi dân sự là",
-"o":["người bị bệnh tâm thần hoặc bệnh khác tương tự.","người nghiện ma túy, nghiện các chất kích thích khác.","người thành niên bị khiếm khuyết về mặt thể chất.","người không thể nhận thức, làm chủ được hành vi."],
-"a":1,"st":"v","nt":"Đề nhớ lại (HK243).",
-"e":"Điều 24: người nghiện ma túy, nghiện các chất kích thích khác dẫn đến phá tán tài sản của gia đình thì Tòa án có thể tuyên bố là người hạn chế NLHVDS.",
-"w":["Sai: liên quan đến mất NLHVDS (Điều 22).","Đúng (kèm điều kiện phá tán tài sản và có quyết định của Tòa án).","Sai: liên quan đến khó khăn trong nhận thức (Điều 23).","Sai: đó là mất NLHVDS."],
-"k":"Hạn chế NLHVDS = nghiện + phá tán tài sản gia đình + Tòa án tuyên bố.",
-"law":"Điều 24 BLDS 2015.","ref":[["DS1",26]]},
-
-{"id":"D39","ch":3,"tp":"Quyền đòi lại tài sản","ty":"mcq","d":3,
-"q":"Anh A là chủ sở hữu của 01 xe gắn máy, 01 xe ôtô, 1 laptop, 1 két sắt có nữ trang, A có giao lại những tài sản trên cho B quản lý. Sau khi A đi, B tìm đến C, thông báo mình có xe máy cũ, mua từ trước năm 2000, không còn giấy tờ và mong muốn bán xe lại với giá thấp. Vì là chỗ quen biết nên C tin tưởng và mua với giá 5 triệu. Ngoài ra, B còn bán laptop cho M; mở két sắt lấy nữ trang bán cho N và đem xe ôtô cầm cố để vay 500 triệu từ X. Sau chuyến công tác trở về, A phát hiện vấn đề trên. Khi phát sinh tranh chấp, hãy xác định những tài sản mà A có thể yêu cầu đòi lại theo pháp luật dân sự Việt Nam hiện hành.",
-"o":["Xe gắn máy, ôtô.","Xe máy, nữ trang, laptop.","Xe máy, xe ôtô, nữ trang, laptop.","Laptop, nữ trang."],
-"a":0,"st":"r","nt":"Đề nhớ lại (HK243), không có đáp án gốc. Đáp án dựa trên sơ đồ “đòi lại tài sản” trong slide; điểm còn tranh luận: nữ trang trong két sắt có được coi là rời “theo ý chí” của A hay không.",
-"s":["Xe máy, ô tô là động sản phải đăng ký → chủ sở hữu được đòi lại kể cả từ người ngay tình (Điều 168), trừ ngoại lệ khoản 2 Điều 133 (không áp dụng ở đây). C mua xe không giấy tờ nên khó coi là ngay tình; X nhận cầm cố từ người không đứng tên đăng ký.","Laptop, nữ trang là động sản không phải đăng ký. A tự giao cho B quản lý → tài sản rời khỏi A theo ý chí của A.","M, N mua (hợp đồng có đền bù), không biết B không có quyền → ngay tình → theo Điều 167, A không đòi lại được; A chỉ có thể yêu cầu B bồi thường.","→ A đòi lại được xe máy và ô tô."],
-"e":"Mấu chốt: phân loại tài sản (phải đăng ký hay không) → ngay tình hay không → hợp đồng có đền bù hay không → tài sản rời đi theo hay ngoài ý chí chủ sở hữu.",
-"w":["Đúng theo phân tích Điều 167, 168.","Sai: laptop, nữ trang rời theo ý chí của A và người mua ngay tình, có đền bù.","Sai: như trên.","Sai: ngược lại với phân tích."],
-"k":"Sơ đồ đòi lại tài sản (slide): không ngay tình → trả lại; ngay tình + động sản không đăng ký + có đền bù + rời theo ý chí → không trả.",
-"law":"Điều 133, 167, 168 BLDS 2015.","ref":[["DS1",65],["DS1",67],["DS1",68],["DL",15]]},
-
-{"id":"D40","ch":3,"tp":"Quyền đòi lại tài sản","ty":"mcq","d":1,
-"q":"Theo Bộ luật Dân sự năm 2015, tài sản bị chiếm hữu nhưng không có căn cứ pháp luật và không ngay tình thì chủ sở hữu:",
-"o":["Phải trả lại tài sản đó.","Có quyền đòi lại tài sản.","Không được đòi lại tài sản.","Chỉ được bồi thường thiệt hại."],
-"a":1,"st":"v","nt":"Đề nhớ lại (HK243).",
-"e":"Người chiếm hữu không có căn cứ pháp luật và không ngay tình luôn phải hoàn trả tài sản → chủ sở hữu có quyền đòi lại (Điều 166, 579), kèm hoa lợi, lợi tức (Điều 581).",
-"w":["Sai: chủ sở hữu không phải trả lại; người chiếm hữu mới phải trả.","Đúng.","Sai.","Sai: chủ sở hữu được đòi lại chính tài sản, có thể kèm bồi thường."],
-"k":"Không ngay tình → luôn phải trả lại tài sản và hoa lợi, lợi tức.",
-"law":"Điều 166, 579, 581 BLDS 2015.","ref":[["DS1",64],["DS1",67],["DL",15],["DL",16]]},
-
-{"id":"D41","ch":3,"tp":"Quy định chung về thừa kế","ty":"tf","d":1,
-"q":"Nhận định: Việc chia thừa kế không bắt buộc phải được tiến hành tại địa điểm mở thừa kế.",
-"o":["Đúng","Sai"],"a":0,"st":"v",
-"e":"Địa điểm mở thừa kế (nơi cư trú cuối cùng hoặc nơi có phần lớn di sản – Điều 611) dùng để xác định nơi giải quyết thủ tục, thẩm quyền… Luật không bắt buộc việc phân chia di sản phải diễn ra tại đó; người thừa kế có thể thỏa thuận.",
-"w":["Đúng.","Sai: luật không có quy định bắt buộc như vậy."],
-"k":"Thời điểm mở thừa kế = lúc người có tài sản chết; địa điểm = nơi cư trú cuối cùng.",
-"law":"Điều 611 BLDS 2015.","ref":[["TK",5]]},
-
-{"id":"D42","ch":3,"tp":"Thừa kế không phụ thuộc nội dung di chúc","ty":"tf","d":2,
-"q":"Nhận định: Con đã đủ 18 tuổi không thuộc đối tượng được hưởng thừa kế không phụ thuộc nội dung của di chúc.",
-"o":["Đúng","Sai"],"a":1,"st":"v",
-"e":"Điều 644 bảo vệ cả con thành niên mà không có khả năng lao động. Vậy con đã đủ 18 tuổi vẫn có thể thuộc diện này.",
-"w":["Sai: bỏ sót con thành niên không có khả năng lao động.","Đúng."],
-"k":"Điều 644: cha, mẹ, vợ, chồng; con chưa thành niên; con thành niên không có khả năng lao động.",
-"law":"Điều 644 BLDS 2015.","ref":[["TK",57]]},
-
-{"id":"D43","ch":3,"tp":"Điều kiện hiệu lực của di chúc","ty":"tf","d":1,
-"q":"Nhận định: Người từ đủ 15 tuổi đến chưa đủ 18 tuổi vẫn có thể lập di chúc nếu được cha, mẹ hoặc người giám hộ đồng ý.",
-"o":["Đúng","Sai"],"a":0,"st":"v",
-"e":"Khoản 2 Điều 625: người từ đủ 15 tuổi đến chưa đủ 18 tuổi được lập di chúc nếu được cha, mẹ hoặc người giám hộ đồng ý về việc lập di chúc; di chúc phải lập thành văn bản (khoản 2 Điều 630).",
-"w":["Đúng.","Sai."],
-"k":"Từ đủ 15 – dưới 18 tuổi: lập di chúc bằng văn bản + có sự đồng ý của cha, mẹ/người giám hộ.",
-"law":"Điều 625, 630 BLDS 2015.","ref":[["TK",45]]},
-
-{"id":"D44","ch":3,"tp":"Hình thức di chúc","ty":"tf","d":1,
-"q":"Nhận định: Người làm chứng cho việc lập di chúc không thể đồng thời là người được chia thừa kế theo pháp luật.",
-"o":["Đúng","Sai"],"a":0,"st":"v",
-"e":"Điều 632: người thừa kế theo di chúc hoặc theo pháp luật của người lập di chúc không được làm chứng cho việc lập di chúc.",
-"w":["Đúng.","Sai."],
-"k":"Không được làm chứng: người thừa kế; người có quyền, nghĩa vụ liên quan; người chưa thành niên, mất NLHVDS, khó khăn nhận thức.",
-"law":"Điều 632 BLDS 2015.","ref":[["TK",54]]},
-
-{"id":"D45","ch":3,"tp":"Thừa kế theo pháp luật","ty":"tf","d":1,
-"q":"Nhận định: Nếu người để lại thừa kế không lập di chúc thì di sản có thể chia theo pháp luật.",
-"o":["Đúng","Sai"],"a":0,"st":"v",
-"e":"Không có di chúc là trường hợp đầu tiên chia thừa kế theo pháp luật (điểm a khoản 1 Điều 650). Dùng chữ “có thể” vì những người thừa kế vẫn có thể thỏa thuận phân chia.",
-"w":["Đúng.","Sai."],
-"k":"Chia theo pháp luật: không có di chúc; di chúc không hợp pháp; người thừa kế theo di chúc chết trước/cùng lúc, không có quyền hưởng, từ chối.",
-"law":"Điều 650 BLDS 2015.","ref":[["TK",27],["TK",28]]},
-
-{"id":"D46","ch":3,"tp":"Thừa kế theo di chúc","ty":"tf","d":2,
-"q":"Nhận định: Những người thừa kế có quyền thỏa thuận chia di sản khác với nội dung di chúc (hợp pháp).",
-"o":["Đúng","Sai"],"a":0,"st":"r",
-"nt":"Đề tham khảo không có đáp án. “Đúng” dựa trên quyền định đoạt của người thừa kế sau thời điểm mở thừa kế; một số giảng viên chấm “Sai” vì đề cao ý chí người lập di chúc – nên hỏi lại.",
-"e":"Kể từ thời điểm mở thừa kế, người thừa kế có quyền, nghĩa vụ tài sản do người chết để lại (Điều 614). Nếu tất cả người thừa kế cùng đồng ý và không xâm phạm quyền của người khác (người thừa kế bắt buộc, chủ nợ…), họ có thể thỏa thuận cách phân chia (Điều 656).",
-"w":["Đúng nếu mọi người thừa kế thống nhất.","Sai nếu hiểu rằng di chúc hợp pháp buộc phải thực hiện đúng nguyên văn."],
-"k":"Di sản thuộc về người thừa kế từ thời điểm mở thừa kế.",
-"law":"Điều 614, 656 BLDS 2015.","ref":[["TK",25]]},
-
-{"id":"D47","ch":3,"tp":"Hình thức di chúc","ty":"tf","d":2,
-"q":"Nhận định: Di chúc bằng văn bản thì không xác định thời hạn chấm dứt hiệu lực.",
-"o":["Đúng","Sai"],"a":0,"st":"r","nt":"Đề tham khảo không có đáp án; đáp án theo so sánh với di chúc miệng.",
-"e":"BLDS chỉ quy định thời điểm phát sinh hiệu lực của di chúc (thời điểm mở thừa kế – Điều 643) và quy định riêng di chúc miệng mặc nhiên bị hủy sau 3 tháng (Điều 629). Di chúc bằng văn bản không có thời hạn chấm dứt hiệu lực; nó chỉ bị thay thế, hủy bỏ khi người lập di chúc sửa đổi, hủy bỏ.",
-"w":["Đúng.","Sai: chỉ di chúc miệng có “thời hạn 3 tháng”."],
-"k":"Di chúc miệng: hết hiệu lực sau 3 tháng nếu người lập còn sống, minh mẫn; di chúc văn bản không có thời hạn.",
-"law":"Điều 629, 640, 643 BLDS 2015.","ref":[["TK",53],["TK",56]]},
-
-{"id":"D48","ch":3,"tp":"Thừa kế theo pháp luật","ty":"mcq","d":2,
-"q":"Nội dung nào sau đây không phù hợp với việc chia thừa kế theo pháp luật?",
-"o":["Chia đều cho những người cùng hàng","Người thừa kế không được từ chối nhận di sản","Không phân biệt độ tuổi người thừa kế","A và C đúng","A, B và C đều đúng"],
-"a":1,"st":"v",
-"e":"Người thừa kế có quyền từ chối nhận di sản (Điều 620), trừ trường hợp nhằm trốn tránh nghĩa vụ tài sản. Những người cùng hàng được hưởng phần bằng nhau, không phân biệt tuổi.",
-"w":["Phù hợp (khoản 2 Điều 651).","Không phù hợp → đáp án.","Phù hợp.","Sai: A, C đều phù hợp.","Sai."],
-"k":"Từ chối nhận di sản: bằng văn bản, trước thời điểm phân chia di sản.",
-"law":"Điều 620, 651 BLDS 2015.","ref":[["TK",20],["TK",29]]},
-
-{"id":"D49","ch":3,"tp":"Thừa kế không phụ thuộc nội dung di chúc","ty":"mcq","d":2,
-"q":"Đối tượng nào sau đây của người chết được hưởng thừa kế không phụ thuộc nội dung di chúc?",
-"o":["Con nuôi chưa đủ 18 tuổi","Con riêng chưa đủ 18 tuổi","Cha, mẹ nuôi","A, B, C đúng"],
-"a":3,"st":"v",
-"e":"Điều 644 bảo vệ cha, mẹ (đẻ và nuôi), vợ, chồng, con chưa thành niên (đẻ, nuôi, con riêng của người chết). Cả ba đối tượng đều thuộc diện này.",
-"w":["Đúng nhưng chưa đủ.","Đúng nhưng chưa đủ (con riêng của người chết là con đẻ của người đó).","Đúng nhưng chưa đủ.","Đúng: cả ba."],
-"k":"“Cha, mẹ, con” trong thừa kế bao gồm cả quan hệ nuôi dưỡng hợp pháp.",
-"law":"Điều 644 BLDS 2015.","ref":[["TK",57]]},
-
-{"id":"D50","ch":3,"tp":"Thừa kế thế vị","ty":"mcq","d":2,
-"q":"Giữa người để lại thừa kế với người thừa kế thế vị có mối quan hệ nào sau đây?",
-"o":["Người để lại thừa kế có thể là ông (bà) nội, ngoại của người thừa kế thế vị","Người để lại thừa kế có thể là ông (bà) cụ nội, ngoại của người thừa kế thế vị","Người để lại thừa kế có thể là vợ, chồng của người thừa kế thế vị","A, B và C đúng","A và B đúng"],
-"a":4,"st":"v",
-"e":"Điều 652: cháu thế vị khi cha/mẹ cháu chết trước/cùng lúc với ông bà; chắt thế vị khi cha/mẹ của chắt chết trước/cùng lúc với cụ. Vợ, chồng không bao giờ là quan hệ thế vị.",
-"w":["Đúng nhưng chưa đủ.","Đúng nhưng chưa đủ.","Sai.","Sai: C sai.","Đúng."],
-"k":"Thế vị chỉ theo trực hệ: cháu thay cha/mẹ, chắt thay cha/mẹ của chắt.",
-"law":"Điều 652 BLDS 2015.","ref":[["TK",40]]},
-
-{"id":"D51","ch":3,"tp":"Thừa kế theo pháp luật","ty":"mcq","d":2,
-"q":"Khi nào di sản được chia theo pháp luật?",
-"o":["Không có di chúc","Có tranh chấp giữa những người thừa kế theo di chúc","Những người thừa kế thỏa thuận chia theo pháp luật","A, C đúng","A, B và C đúng"],
-"a":3,"st":"r","nt":"Đề tham khảo không có đáp án. Điều 650 không liệt kê “thỏa thuận chia theo pháp luật”, nhưng đây là thực tế được chấp nhận khi tất cả người thừa kế đồng ý (cùng logic câu nhận định 14). Nếu giảng viên chỉ chấp nhận đúng Điều 650 thì đáp án là A.",
-"e":"Chắc chắn: không có di chúc → chia theo pháp luật. Tranh chấp giữa người thừa kế theo di chúc không làm di chúc mất hiệu lực. Việc các người thừa kế đồng thuận chia theo pháp luật thuộc quyền định đoạt của họ.",
-"w":["Đúng nhưng có thể chưa đủ.","Sai: tranh chấp được giải quyết theo di chúc.","Được chấp nhận trong thực tế.","Đáp án đề xuất.","Sai: B sai."],
-"k":"Các trường hợp chia theo pháp luật: Điều 650 BLDS 2015.",
-"law":"Điều 650, 656 BLDS 2015.","ref":[["TK",27],["TK",28]]},
-
-{"id":"D52","ch":3,"tp":"Thừa kế theo di chúc","ty":"mcq","d":3,
-"q":"Ông Long có hai người con là Hùng và Dũng. Hùng có con là Hưng và Hóa. Ông Long có 60 triệu và lập di chúc chia cho Hùng và Dũng mỗi người 30 triệu. Tuy nhiên, Hùng chết trước, ông Long chết sau. Vậy phương án chia thừa kế là:",
-"o":["Dũng: 30 triệu; Hưng: 15 triệu và Hóa: 15 triệu","Dũng 60 triệu","Dũng: 40 triệu; Hưng: 10 triệu và Hóa: 10 triệu","A, B, C sai"],
-"a":3,"st":"v",
-"s":["Phần di chúc cho Hùng (30 triệu) không có hiệu lực vì Hùng chết trước.","30 triệu chia theo pháp luật: hàng 1 của ông Long gồm Hùng (Hưng, Hóa thế vị) và Dũng → 15 triệu/suất (giả định ông Long không còn vợ, cha mẹ).","Dũng: 30 + 15 = 45 triệu; Hưng 7,5; Hóa 7,5 → không trùng phương án nào."],
-"e":"Phương án A sai vì cho cháu “thế vị” phần di chúc. Đúng ra cháu chỉ thế vị suất pháp luật.",
-"w":["Sai: thế vị không áp dụng cho di chúc.","Sai: bỏ quyền thế vị của Hưng, Hóa.","Sai.","Đúng: Dũng 45, Hưng 7,5, Hóa 7,5."],
-"k":"Di chúc cho người chết trước → phần đó chia theo pháp luật, có thế vị.",
-"law":"Điều 643, 650, 652 BLDS 2015.","ref":[["TK",39],["TK",41]]},
-
-{"id":"D53","ch":3,"tp":"Thừa kế không phụ thuộc nội dung di chúc","ty":"mcq","d":3,
-"q":"Ông Tài có tài sản riêng là 60 triệu. Ông Tài có vợ là bà Hoa và có hai con chung đều dưới 18 tuổi. Vợ chồng ông Tài có tài sản chung 240 triệu. Ông Tài lập di chúc tặng toàn bộ di sản của mình cho một tổ chức từ thiện. Nếu có tranh chấp thì tổ chức từ thiện được nhận bao nhiêu?",
-"o":["40 triệu","60 triệu","180 triệu","A, B, C sai"],
-"a":1,"st":"v",
-"s":["Di sản = 60 (riêng) + 240 : 2 = 180 triệu.","Bà Hoa và hai con chưa thành niên đều thuộc Điều 644.","Suất pháp luật giả định: 180 : 3 = 60 triệu (hàng 1: vợ + 2 con; đề không nhắc cha mẹ ông Tài). Mỗi người bắt buộc: 2/3 × 60 = 40 triệu → tổng 120 triệu.","Tổ chức từ thiện còn 180 − 120 = 60 triệu."],
-"e":"Người lập di chúc được tự do định đoạt, nhưng không được làm mất phần tối thiểu của những người thừa kế bắt buộc.",
-"w":["Sai: là phần của mỗi người thừa kế bắt buộc.","Đúng.","Sai: không tôn trọng Điều 644.","Sai."],
-"k":"Phần bắt buộc = 2/3 suất thừa kế theo pháp luật.",
-"law":"Điều 612, 644 BLDS 2015.","ref":[["TK",59],["TK",68]]},
-
-{"id":"D54","ch":3,"tp":"Thừa kế theo pháp luật","ty":"mcq","d":3,
-"q":"Ông Nam có hai người con là Ngân và Hà. Hà có chồng là Mạnh và hai con là Mỹ và Nhân. Hà chết trước, ông Nam chết sau. Hà để lại di sản là 400 triệu nhưng không lập di chúc. Vậy phương án chia thừa kế là:",
-"o":["Ngân: 50 triệu; Mạnh: 100 triệu; Mỹ: 125 triệu và Nhân: 125 triệu","400 triệu chia đều cho Ngân, Mạnh, Mỹ và Nhân","400 triệu chia đều cho Mạnh, Mỹ và Nhân","Ngân, Mạnh, Mỹ và Nhân mỗi người 50 triệu","A, B, C và D sai"],
-"a":0,"st":"v",
-"s":["Hà chết: hàng 1 của Hà gồm cha Nam, chồng Mạnh, con Mỹ, Nhân → 400 : 4 = 100 triệu/người.","Ông Nam chết sau: 100 triệu ông nhận từ Hà là di sản của ông (đề chỉ hỏi phần này). Hàng 1 của ông Nam: Ngân, Hà (chết trước → Mỹ, Nhân thế vị) → Ngân 50; Mỹ 25; Nhân 25.","Tổng: Ngân 50; Mạnh 100; Mỹ 100 + 25 = 125; Nhân 125."],
-"e":"Kết hợp thừa kế thông thường (cha nhận từ con) và thế vị (cháu thay mẹ nhận từ ông).",
-"w":["Đúng.","Sai: bỏ ông Nam.","Sai.","Sai.","Sai."],
-"k":"Cha mẹ còn sống của người chết thuộc hàng 1 của người đó.",
-"law":"Điều 651, 652 BLDS 2015.","ref":[["TK",29],["TK",40]]},
-
-{"id":"D55","ch":3,"tp":"Thừa kế thế vị","ty":"mcq","d":2,
-"q":"Bà Hân có con là Na và Tý (Tý có con là Sỹ). Tình huống nào sau đây Sỹ được chia di sản của bà Hân?",
-"o":["Bà Hân không lập di chúc, Tý chết trước bà Hân; hoặc bà Hân lập di chúc cho Sỹ","Bà Hân lập di chúc cho Tý nhưng Tý chết trước bà Hân; hoặc Na, Tý và bà Hân chết cùng thời điểm","Bà Hân lập di chúc cho Na toàn bộ di sản nhưng Na chết trước bà Hân","A và B đúng","A, B, C đúng"],
-"a":3,"st":"v",
-"e":"A: thế vị khi chia theo pháp luật, hoặc hưởng trực tiếp theo di chúc → đúng. B: di chúc cho Tý không hiệu lực → chia theo pháp luật → Sỹ thế vị; chết cùng thời điểm → Sỹ thế vị → đúng. C: di chúc cho Na không hiệu lực → chia theo pháp luật cho Na (đã chết, nếu có con thì con Na thế vị) và Tý (còn sống) → Sỹ không được hưởng.",
-"w":["Đúng nhưng chưa đủ.","Đúng nhưng chưa đủ.","Sai: Tý còn sống nên Tý hưởng, Sỹ không thế vị.","Đúng.","Sai: C sai."],
-"k":"Thế vị chỉ xảy ra khi cha/mẹ của cháu chết trước hoặc cùng thời điểm.",
-"law":"Điều 643, 652 BLDS 2015.","ref":[["TK",39],["TK",40]]},
-
-{"id":"D56","ch":3,"tp":"Thừa kế không phụ thuộc nội dung di chúc","ty":"mcq","d":2,
-"q":"Vợ chồng ông Hòa và bà Năm có con là Sửu (17 tuổi) và Dần (24 tuổi); biết rằng Sửu và Dần đều có khả năng lao động. Nếu ông Hòa lập di chúc chỉ cho dì ruột của mình (là bà Anh) toàn bộ di sản và còn nói rõ không cho Sửu và Dần. Vậy những ai được chia di sản, nếu có tranh chấp?",
-"o":["Năm, Sửu và Anh","Năm, Sửu, Dần và Anh","Năm và Anh","Năm, Sửu, Dần"],
-"a":0,"st":"v",
-"e":"Bà Năm (vợ) và Sửu (con chưa thành niên) thuộc Điều 644 → vẫn được 2/3 suất. Dần đã thành niên, có khả năng lao động → bị truất quyền hợp pháp. Bà Anh hưởng phần còn lại theo di chúc.",
-"w":["Đúng.","Sai: Dần không thuộc Điều 644.","Sai: bỏ sót Sửu.","Sai: bà Anh vẫn hưởng theo di chúc; Dần không được."],
-"k":"Truất quyền thừa kế không áp dụng được với người thuộc Điều 644.",
-"law":"Điều 626, 644 BLDS 2015.","ref":[["TK",55],["TK",57]]},
-
-{"id":"D57","ch":3,"tp":"Thừa kế không phụ thuộc nội dung di chúc","ty":"mcq","d":3,
-"q":"Bà Hậu có con là Hà (15 tuổi), Tú (17 tuổi) và Mơ (22 tuổi). Biết rằng, cả ba người con đều có khả năng lao động bình thường. Bà Hậu lập di chúc cho Hà 20 triệu, Tú 30 triệu và Mơ 85 triệu. Nếu có tranh chấp thì Mơ được chia lại là:",
-"o":["85 triệu","80 triệu","75 triệu","70 triệu","A, B, C và D sai"],
-"a":2,"st":"v",
-"s":["Di sản = 20 + 30 + 85 = 135 triệu.","Suất pháp luật giả định: 135 : 3 = 45 triệu (đề không nhắc chồng, cha mẹ bà Hậu). Phần bắt buộc của con chưa thành niên: 2/3 × 45 = 30 triệu.","Tú đã được 30 → đủ. Hà mới được 20 → thiếu 10 triệu.","Tú phải giữ đủ 30 triệu tối thiểu, nên 10 triệu bù cho Hà trích từ Mơ → Mơ còn 75 triệu."],
-"e":"Hà, Tú dưới 18 tuổi → được bảo vệ phần tối thiểu. Mơ thành niên, có khả năng lao động → không thuộc Điều 644 nên là người phải trích bù.",
-"w":["Sai: chưa trích bù cho Hà.","Sai.","Đúng.","Sai: trích cả từ phần tối thiểu của Tú là không đúng.","Sai."],
-"k":"Khi trích bù, không được làm giảm phần tối thiểu của người thừa kế bắt buộc khác.",
-"law":"Điều 644 BLDS 2015.","ref":[["TK",59],["TK",69]]},
-
-{"id":"D58","ch":3,"tp":"Hình thức di chúc","ty":"mcq","d":2,
-"q":"Ông Thành có ba người con Tân, Tấn và Tần nhưng lập di chúc chia đều 180 triệu cho Tân, Tấn. Tần có vợ là Ngân và hai người con là Hảo và Nhựt. Người nào sau đây không có quyền làm chứng cho việc ông Thành lập di chúc?",
-"o":["Tân, Tấn, Tần, Hảo, Nhựt và Ngân","Tân, Tấn, Tần, Hảo, Nhựt","Hảo, Nhựt và Ngân","A, B, C đều sai","A, B, C đều đúng"],
-"a":1,"st":"r","nt":"Đề tham khảo không có đáp án. Tân, Tấn, Tần chắc chắn không được làm chứng. Hảo, Nhựt là cháu nội – người thừa kế theo pháp luật ở hàng thứ hai (và có thể thế vị) nên thường được xếp vào nhóm không được làm chứng. Ngân (con dâu) không phải người thừa kế.",
-"e":"Điều 632: người thừa kế theo di chúc hoặc theo pháp luật của người lập di chúc không được làm chứng. Tân, Tấn (theo di chúc), Tần (hàng 1), Hảo, Nhựt (hàng 2) đều là người thừa kế theo pháp luật. Ngân là con dâu, không thuộc hàng thừa kế nào.",
-"w":["Sai: Ngân không phải người thừa kế.","Đúng.","Sai: thiếu Tân, Tấn, Tần; thừa Ngân.","Sai.","Sai."],
-"k":"Con dâu, con rể không thuộc hàng thừa kế nào.",
-"law":"Điều 632, 651 BLDS 2015.","ref":[["TK",29],["TK",54]]},
-
-{"id":"D59","ch":3,"tp":"Quy định chung về thừa kế","ty":"mcq","d":3,
-"q":"Ông Trần Lâm lập di chúc ngày 1.1.2000. Trong di chúc ông Lâm nêu rõ việc chia thừa kế chỉ được thực hiện sớm nhất sau ba năm ông chết. Ngày 1.9.2001 ông Lâm chết. Ngày 1.3.2010 những người thừa kế tiến hành chia di sản. Trong trường hợp do có nhiều bất đồng trong việc chia thừa kế nên ngày 7.1.2014 những người thừa kế nộp đơn yêu cầu thì Tòa có được giải quyết không?",
-"o":["Có, vì đây là tranh chấp liên quan đến pháp luật nên Tòa phải giải quyết","Có, vì thời hiệu chia thừa kế trong tình huống này vẫn còn","Không, vì đã hết thời hiệu để yêu cầu thì Tòa giải quyết chia thừa kế","A, B đúng","A, B, và C đều sai"],
-"a":2,"st":"old",
-"nt":"ĐÁP ÁN THEO LUẬT CŨ. Đề tham khảo soạn theo BLDS 2005 (thời hiệu khởi kiện về thừa kế 10 năm kể từ thời điểm mở thừa kế). Theo BLDS 2015 (Điều 623), thời hiệu chia di sản là 30 năm với bất động sản và 10 năm với động sản; nếu di sản là bất động sản thì Tòa vẫn giải quyết.",
-"s":["Thời điểm mở thừa kế: 1/9/2001.","Theo BLDS 2005: thời hiệu 10 năm → hết ngày 1/9/2011.","Nộp đơn 7/1/2014 → đã hết thời hiệu → Tòa không giải quyết.","Điều kiện “chia sớm nhất sau 3 năm” trong di chúc không làm thay đổi thời điểm bắt đầu tính thời hiệu."],
-"e":"Thời hiệu tính từ thời điểm mở thừa kế, không tính từ ngày di chúc cho phép chia.",
-"w":["Sai: Tòa chỉ thụ lý yêu cầu chia di sản khi còn thời hiệu.","Sai theo BLDS 2005.","Đúng theo BLDS 2005.","Sai.","Sai."],
-"k":"BLDS 2015: 30 năm (BĐS), 10 năm (động sản) kể từ thời điểm mở thừa kế.",
-"law":"Điều 645 BLDS 2005; Điều 623 BLDS 2015.","ref":[["TK",24]],
-"cur":"Theo Điều 623 BLDS 2015: 30 năm đối với bất động sản, 10 năm đối với động sản."},
-
-{"id":"D60","ch":3,"tp":"Thừa kế theo di chúc","ty":"mcq","d":3,
-"q":"Ông A có con là B và C; C có con là D và F. Ông A có hai người em ruột là X và Y. X có 270 triệu nhưng lập di chúc cho Y 150 triệu. Nếu X chết trước, A chết sau thì phương án chia di sản sẽ là:",
-"o":["270 triệu chia đều cho B, C và Y","Y: 210 triệu; B và C mỗi người được 30 triệu","Y: 150 triệu; B và C mỗi người 60 triệu","A, B và C sai"],
-"a":1,"st":"v",
-"s":["Y nhận 150 triệu theo di chúc.","120 triệu còn lại chia theo pháp luật. X không có hàng 1 (đề không nhắc) → hàng 2: anh chị em ruột A và Y → 60 triệu/người.","Y: 150 + 60 = 210 triệu.","A chết sau X nên đã hưởng 60 triệu → chuyển cho hàng 1 của A là B và C → mỗi người 30 triệu."],
-"e":"A chết sau X nên không phải thế vị mà là thừa kế chuyển tiếp: phần của A chia cho con của A.",
-"w":["Sai.","Đúng.","Sai: cháu không thế vị trong hàng 2 theo kiểu này; phần của A chỉ 60 triệu.","Sai."],
-"k":"Hàng 2: ông bà, anh chị em ruột, cháu ruột (gọi người chết là ông bà).",
-"law":"Điều 651 BLDS 2015.","ref":[["TK",29],["TK",38]]},
-
-{"id":"D61","ch":3,"tp":"Khái niệm, đối tượng điều chỉnh của luật dân sự","ty":"mcq","d":1,
-"q":"Theo pháp luật dân sự Việt Nam, đâu không phải là quan hệ tài sản thuộc đối tượng điều chỉnh của ngành luật dân sự:",
-"o":["Bà Bình cho anh Minh thuê xưởng để thực hiện sản xuất kinh doanh","Bà Bình có lập di chúc để lại thừa kế cho anh An một căn nhà 200m2","Bà Bình có lập hợp đồng tặng cho con trai là anh Kiệt một chiếc xe gắn máy","Bà Bình đến Uỷ ban Nhân dân để yêu cầu cấp giấy chứng nhận quyền sử dụng đất"],
-"a":3,"st":"v",
-"e":"Yêu cầu UBND cấp giấy chứng nhận là quan hệ hành chính (quyền lực – phục tùng), không phải quan hệ dân sự bình đẳng.",
-"w":["Quan hệ dân sự (thuê tài sản).","Quan hệ dân sự (thừa kế).","Quan hệ dân sự (tặng cho).","Đúng: quan hệ hành chính."],
-"k":"Quan hệ dân sự: chủ thể bình đẳng, tự nguyện.",
-"law":"Điều 1, 3 BLDS 2015.","ref":[["DS1",8],["DS1",12]]},
-
-{"id":"D62","ch":3,"tp":"Năng lực chủ thể của cá nhân","ty":"mcq","d":2,
-"q":"Nhận định nào sau đây đúng khi nói về người chưa thành niên?",
-"o":["Người chưa thành niên là người không có năng lực hành vi dân sự một cách đầy đủ","Người chưa thành niên là người không có năng lực pháp luật dân sự một cách đầy đủ","Người chưa thành niên không được thực hiện giao dịch phục vụ nhu cầu thiết yếu.","Người chưa thành niên dưới 6 tuổi có thể được tự mình xác lập giao dịch dân sự."],
-"a":0,"st":"v",
-"e":"Người chưa thành niên có NLHVDS chưa đầy đủ; NLPLDS thì đầy đủ như mọi người.",
-"w":["Đúng.","Sai: NLPLDS như nhau với mọi cá nhân.","Sai: từ đủ 6 tuổi được tự giao dịch phục vụ nhu cầu sinh hoạt hằng ngày.","Sai: dưới 6 tuổi giao dịch do người đại diện thực hiện."],
-"k":"Chưa thành niên: thiếu NLHVDS, không thiếu NLPLDS.",
-"law":"Điều 16, 21 BLDS 2015.","ref":[["DS1",21],["DS1",22]]},
-
-{"id":"D63","ch":3,"tp":"Năng lực chủ thể của cá nhân","ty":"mcq","d":2,
-"q":"Theo pháp luật dân sự, nhận định nào là ĐÚNG khi nói về năng lực chủ thể của cá nhân?",
-"o":["Người bị bệnh tâm thần là người mất năng lực hành vi dân sự","Người bị bệnh tâm thần là người hạn chế năng lực hành vi dân sự","Người mất năng lực hành vi dân sự là người bị bệnh tâm thần","Người hạn chế năng lực hành vi dân sự là người bị bệnh tâm thần"],
-"a":2,"st":"r","nt":"Câu trên slide 252, không có đáp án. Phương án C là gần đúng nhất theo Điều 22 (mất NLHVDS là người do bệnh tâm thần hoặc bệnh khác mà không thể nhận thức, làm chủ hành vi); câu này đề cao chiều “mất NLHVDS → có bệnh”, còn chiều ngược lại (có bệnh → mất NLHVDS) là sai.",
-"e":"Không phải ai bị bệnh tâm thần cũng mất NLHVDS: phải không thể nhận thức, làm chủ hành vi VÀ có quyết định của Tòa án. Ngược lại, người mất NLHVDS là người do bệnh tâm thần (hoặc bệnh khác) dẫn đến không thể nhận thức.",
-"w":["Sai: thiếu điều kiện “không thể nhận thức” và quyết định của Tòa.","Sai: hạn chế NLHVDS liên quan nghiện ma túy, phá tán tài sản.","Đúng nhất: mất NLHVDS phát sinh từ bệnh tâm thần/bệnh khác.","Sai: nhầm với Điều 22."],
-"k":"Mất NLHVDS (Điều 22) ↔ bệnh tâm thần/bệnh khác; Hạn chế (Điều 24) ↔ nghiện, phá tán tài sản.",
-"law":"Điều 22, 24 BLDS 2015.","ref":[["DS1",24],["DS1",26]]},
-
-{"id":"D64","ch":3,"tp":"Năng lực chủ thể của cá nhân","ty":"mcq","d":2,
-"q":"Theo pháp luật dân sự, năng lực pháp luật dân sự của cá nhân",
-"o":["chỉ có thể bị hạn chế bởi văn bản pháp luật.","không bị hạn chế trong mọi trường hợp.","là số lượng các quyền và nghĩa vụ dân sự.","chỉ được quy định trong văn bản pháp luật."],
-"a":3,"st":"v","nt":"Câu trên slide 252 không kèm đáp án; đáp án nhất quán với câu 18 đề HK211 Ca 3.",
-"e":"NLPLDS do Nhà nước ghi nhận trong pháp luật. Nó chỉ bị hạn chế bởi BLDS hoặc luật khác (không phải mọi văn bản pháp luật) – Điều 18.",
-"w":["Sai: chỉ “luật” mới được hạn chế, không phải mọi văn bản pháp luật.","Sai: có thể bị hạn chế theo luật.","Sai: NLPLDS là “khả năng” có quyền, nghĩa vụ, không phải số lượng.","Đúng."],
-"k":"NLPLDS là KHẢ NĂNG có quyền và nghĩa vụ dân sự.",
-"law":"Điều 16, 18 BLDS 2015.","ref":[["DS1",17],["DS1",18]]},
-
-{"id":"D65","ch":3,"tp":"Năng lực chủ thể của cá nhân","ty":"mcq","d":1,
-"q":"Theo quy định của Bộ luật Dân sự 2015, người từ đủ 16 tuổi là",
-"o":["người có năng lực hành vi dân sự chưa đầy đủ","người không có năng lực hành vi dân sự","người hạn chế năng lực hành vi dân sự","người có năng lực pháp luật dân sự chưa đầy đủ"],
-"a":0,"st":"v",
-"e":"Người 16 tuổi là người chưa thành niên (từ đủ 15 đến chưa đủ 18) → NLHVDS chưa đầy đủ.",
-"w":["Đúng.","Sai.","Sai: “hạn chế NLHVDS” là khái niệm riêng của Điều 24.","Sai: NLPLDS luôn đầy đủ."],
-"k":"Phân biệt “chưa đầy đủ” (do tuổi) với “hạn chế” (do Tòa án tuyên bố).",
-"law":"Điều 21 BLDS 2015.","ref":[["DS1",21],["DS1",22]]},
-
-{"id":"D66","ch":3,"tp":"Năng lực chủ thể của cá nhân","ty":"mcq","d":2,
-"q":"Nhận định nào sau đây đúng khi đề cập đến người thành niên?",
-"o":["Người thành niên là người từ 18 tuổi trở lên","Người thành niên là chủ thể quan hệ pháp luật dân sự","Người thành niên luôn là người có năng lực hành vi dân sự đầy đủ","Người thành niên luôn hoàn thiện về ý chí và tâm lý"],
-"a":1,"st":"v","nt":"Nhất quán với câu 20 đề HK211 Ca 3: luật dùng “từ ĐỦ 18 tuổi”, nên phương án thiếu chữ “đủ” không được chọn.",
-"e":"Mọi cá nhân đều là chủ thể quan hệ pháp luật dân sự. Các phương án khác thiếu chữ “đủ” hoặc dùng từ tuyệt đối “luôn”.",
-"w":["Sai theo cách ra đề: thiếu “đủ”.","Đúng.","Sai: có ngoại lệ Điều 22, 23, 24.","Sai: không phải tiêu chí pháp lý."],
-"k":"Cẩn thận với từ “luôn”, “mọi”, “chỉ” trong nhận định.",
-"law":"Điều 20 BLDS 2015.","ref":[["DS1",21]]},
-
-{"id":"D67","ch":3,"tp":"Năng lực chủ thể của cá nhân","ty":"mcq","d":1,
-"q":"Theo Bộ luật Dân sự năm 2015, người hạn chế năng lực hành vi dân sự là",
-"o":["người nghiện ma tuý, nghiện các chất kích thích khác","người không thể nhận thức, làm chủ được hành vi","người bị bệnh tâm thần hoặc bệnh khác tương tự","người chưa thành niên nghiện cờ bạc, nghiện ma tuý"],
-"a":0,"st":"v",
-"e":"Điều 24: người nghiện ma túy, chất kích thích khác dẫn đến phá tán tài sản gia đình, được Tòa án tuyên bố.",
-"w":["Đúng.","Sai: đó là mất NLHVDS.","Sai: liên quan mất NLHVDS.","Sai: người chưa thành niên vốn đã có NLHVDS chưa đầy đủ; cờ bạc không phải căn cứ."],
-"k":"Hạn chế NLHVDS chỉ đặt ra với người thành niên.",
-"law":"Điều 24 BLDS 2015.","ref":[["DS1",26]]},
-
-{"id":"D68","ch":3,"tp":"Pháp nhân","ty":"mcq","d":1,
-"q":"Theo Bộ luật Dân sự năm 2015, một trong những điều kiện của pháp nhân là",
-"o":["tổ chức phi chính phủ","có tài sản độc lập","tổ chức kinh tế","có nhận thức"],
-"a":1,"st":"v",
-"e":"Điều 74: pháp nhân phải có tài sản độc lập với cá nhân, pháp nhân khác và tự chịu trách nhiệm bằng tài sản của mình.",
-"w":["Sai.","Đúng.","Sai: pháp nhân có thể là cơ quan nhà nước, tổ chức xã hội…","Sai: tiêu chí của cá nhân."],
-"k":"4 điều kiện pháp nhân (Điều 74).",
-"law":"Điều 74 BLDS 2015.","ref":[["DS1",27]]},
-
-{"id":"D69","ch":3,"tp":"Pháp nhân","ty":"mcq","d":2,
-"q":"Tổ chức nào sau đây là pháp nhân phi thương mại?",
-"o":["Doanh nghiệp tư nhân.","Doanh nghiệp xã hội.","Công ty hợp danh.","Công ty cổ phần."],
-"a":1,"st":"v",
-"e":"Khoản 2 Điều 76 BLDS 2015 liệt kê doanh nghiệp xã hội trong nhóm pháp nhân phi thương mại (slide Chương 3 trang 37).",
-"w":["Sai: không phải pháp nhân.","Đúng: theo Điều 76.","Sai: pháp nhân thương mại.","Sai: pháp nhân thương mại."],
-"k":"Pháp nhân phi thương mại: không lấy lợi nhuận làm mục tiêu chính, lợi nhuận (nếu có) không chia cho thành viên.",
-"law":"Điều 75, 76 BLDS 2015.","ref":[["DS1",36],["DS1",37]]},
-
-{"id":"D70","ch":3,"tp":"Năng lực chủ thể của cá nhân","ty":"mcq","d":1,
-"q":"Theo Bộ luật Dân sự 2015, năng lực hành vi dân sự của cá nhân là",
-"o":["không thể bị hạn chế","không giống nhau","có từ khi cá nhân sinh ra","chấm dứt khi cá nhân chết"],
-"a":1,"st":"v",
-"e":"NLHVDS phụ thuộc độ tuổi, khả năng nhận thức → khác nhau giữa các cá nhân.",
-"w":["Sai: có thể bị hạn chế (Điều 24).","Đúng.","Sai: đặc điểm của NLPLDS.","Bẫy: “chấm dứt khi chết” là quy định về NLPLDS (Điều 16)."],
-"k":"NLPLDS: có từ khi sinh, hết khi chết, như nhau. NLHVDS: theo tuổi, nhận thức, khác nhau.",
-"law":"Điều 16, 19 BLDS 2015.","ref":[["DS1",19],["DS1",20]]},
-
-{"id":"D71","ch":3,"tp":"Năng lực chủ thể của cá nhân","ty":"mcq","d":1,
-"q":"Theo Bộ luật Dân sự năm 2015, năng lực pháp luật dân sự của cá nhân là",
-"o":["khả năng của cá nhân bằng hành vi xác lập nghĩa vụ dân sự.","số lượng các quyền và nghĩa vụ dân sự mà cá nhân có.","khả năng cá nhân có các quyền và nghĩa vụ dân sự.","bao gồm mọi quyền lợi mà cá nhân được hưởng."],
-"a":2,"st":"v",
-"e":"Khoản 1 Điều 16: NLPLDS của cá nhân là khả năng của cá nhân có quyền dân sự và nghĩa vụ dân sự.",
-"w":["Sai: đó là NLHVDS.","Sai: không phải số lượng.","Đúng.","Sai."],
-"k":"NLPLDS = khả năng CÓ quyền, nghĩa vụ; NLHVDS = khả năng BẰNG HÀNH VI xác lập, thực hiện.",
-"law":"Điều 16, 19 BLDS 2015.","ref":[["DS1",17],["DS1",19]]},
-
-{"id":"D72","ch":3,"tp":"Năng lực chủ thể của cá nhân","ty":"mcq","d":2,
-"q":"Theo pháp luật dân sự Việt Nam, trong năng lực chủ thể của cá nhân:",
-"o":["Người mất năng lực hành vi dân sự không được quyền xác lập, thực hiện mọi giao dịch dân sự.","Người mất năng lực hành vi dân sự là người không thể nhận thức, không làm chủ hành vi.","Người bị tuyên bố hạn chế năng lực hành vi dân sự thì không có năng lực pháp luật dân sự.","Người chưa thành niên được quyền tự do giao kết, thực hiện tất cả các giao dịch dân sự."],
-"a":1,"st":"v",
-"e":"Điều 22: người do bệnh tâm thần hoặc bệnh khác mà không thể nhận thức, làm chủ hành vi thì Tòa án ra quyết định tuyên bố mất NLHVDS.",
-"w":["Sai: giao dịch được thực hiện thông qua người đại diện.","Đúng.","Sai: NLPLDS không bị ảnh hưởng.","Sai."],
-"k":"Mất NLHVDS: giao dịch do người đại diện theo pháp luật xác lập, thực hiện.",
-"law":"Điều 22 BLDS 2015.","ref":[["DS1",24]]},
-
-{"id":"D73","ch":3,"tp":"Năng lực chủ thể của cá nhân","ty":"mcq","d":2,
-"q":"Theo pháp luật dân sự Việt Nam, người từ đủ 15 tuổi đến chưa đủ 18 tuổi:",
-"o":["không thể tự mình chuyển nhượng nhà ở do mình đứng tên hợp pháp","có quyền tự mình chuyển nhượng xe máy do mình đứng tên hợp pháp","có quyền tự mình xác lập, thực hiện mọi giao dịch dân sự","khi xác lập, thực hiện giao dịch dân sự phải được cha, mẹ đồng ý"],
-"a":0,"st":"v",
-"e":"Khoản 4 Điều 21: người từ đủ 15 đến chưa đủ 18 tuổi tự mình xác lập, thực hiện giao dịch, trừ giao dịch liên quan đến bất động sản, động sản phải đăng ký… phải được người đại diện theo pháp luật đồng ý. Nhà ở là bất động sản.",
-"w":["Đúng.","Sai: xe máy là động sản phải đăng ký.","Sai: có ngoại lệ.","Sai: chỉ một số giao dịch mới cần đồng ý."],
-"k":"15–<18 tuổi: cần đồng ý với giao dịch BĐS, động sản phải đăng ký.",
-"law":"Khoản 4 Điều 21 BLDS 2015.","ref":[["DS1",22]]},
-
-{"id":"D74","ch":3,"tp":"Năng lực chủ thể của cá nhân","ty":"tf","d":1,
-"q":"Nhận định: Trẻ em dưới 6 tuổi và người từ đủ 18 tuổi có năng lực hành vi dân sự như nhau.",
-"o":["Đúng","Sai"],"a":1,"st":"v",
-"e":"Dưới 6 tuổi: không có NLHVDS (giao dịch do người đại diện thực hiện). Từ đủ 18 tuổi: NLHVDS đầy đủ (trừ ngoại lệ). Họ chỉ như nhau về NLPLDS.",
-"w":["Sai.","Đúng."],"k":"NLHVDS khác nhau theo độ tuổi.","law":"Điều 20, 21 BLDS 2015.","ref":[["DS1",21],["DS1",22]]},
-
-{"id":"D75","ch":3,"tp":"Năng lực chủ thể của cá nhân","ty":"tf","d":1,
-"q":"Nhận định: Người thành niên là người có năng lực hành vi dân sự đầy đủ.",
-"o":["Đúng","Sai"],"a":1,"st":"v",
-"e":"Người thành niên có NLHVDS đầy đủ, TRỪ người mất NLHVDS, người khó khăn trong nhận thức, làm chủ hành vi và người hạn chế NLHVDS (khoản 2 Điều 20).",
-"w":["Sai: bỏ qua ngoại lệ.","Đúng."],"k":"Thành niên chưa chắc có NLHVDS đầy đủ.","law":"Điều 20 BLDS 2015.","ref":[["DS1",21]]},
-
-{"id":"D76","ch":3,"tp":"Năng lực chủ thể của cá nhân","ty":"tf","d":1,
-"q":"Nhận định: Người thành niên là người từ 18 tuổi trở lên.",
-"o":["Đúng","Sai"],"a":1,"st":"v","nt":"Theo cách đặt vấn đề của slide: luật dùng “từ đủ 18 tuổi trở lên”.",
-"e":"Khoản 1 Điều 20: người thành niên là người từ ĐỦ 18 tuổi trở lên. Người “18 tuổi” chưa đủ ngày sinh vẫn là người chưa thành niên.",
-"w":["Sai: thiếu “đủ”.","Đúng."],"k":"Tuổi trong BLDS luôn tính “đủ”.","law":"Điều 20 BLDS 2015.","ref":[["DS1",21]]},
-
-{"id":"D77","ch":3,"tp":"Năng lực chủ thể của cá nhân","ty":"tf","d":1,
-"q":"Nhận định: Người mù, câm hoặc điếc thì bị khó khăn trong nhận thức, làm chủ hành vi dân sự.",
-"o":["Đúng","Sai"],"a":1,"st":"v",
-"e":"Khiếm khuyết thể chất không đồng nghĩa với khó khăn trong nhận thức. Chỉ khi người thành niên không đủ khả năng nhận thức, làm chủ hành vi (chưa đến mức mất NLHVDS) và có quyết định của Tòa án thì mới là người có khó khăn trong nhận thức, làm chủ hành vi (Điều 23).",
-"w":["Sai.","Đúng."],"k":"Mọi tình trạng NLHVDS đặc biệt đều cần quyết định của Tòa án.","law":"Điều 23 BLDS 2015.","ref":[["DS1",25]]},
-
-{"id":"D78","ch":3,"tp":"Pháp nhân","ty":"mcq","d":1,
-"q":"Theo Bộ luật Dân sự năm 2015, năng lực hành vi dân sự của các pháp nhân được thực hiện bởi chủ thể nào?",
-"o":["Thông qua người đại diện hợp pháp của pháp nhân","Do chính pháp nhân tự thực hiện","Do chính người quản lý thực hiện","Pháp nhân không tồn tại năng lực hành vi dân sự"],
-"a":0,"st":"v",
-"e":"Slide: NLHVDS của pháp nhân là khả năng pháp nhân thông qua người đại diện theo pháp luật xác lập, thực hiện quyền, nghĩa vụ dân sự.",
-"w":["Đúng.","Sai: pháp nhân là tổ chức, phải hành động qua người đại diện.","Sai: chỉ người đại diện (theo pháp luật hoặc ủy quyền).","Sai."],
-"k":"Pháp nhân hành động qua người đại diện.","law":"Điều 85, 86 BLDS 2015.","ref":[["DS1",32],["DS1",34]]},
-
-{"id":"D79","ch":3,"tp":"Xác định di sản","ty":"essay","d":2,
-"q":"Ông A có ba người con là B, C, D đều là thành niên. Ông A chết, những người thân thích, bạn bè của người chết và các con ông A đến chia buồn, phúng số tiền 200 triệu đồng. Sau đám tang D yêu cầu chia số tiền trên vì cho rằng đó là di sản thừa kế, B không đồng ý, tranh chấp xảy ra. Vậy tiền phúng đám ma có phải là di sản thừa kế hay không?",
-"model":"Không. Di sản là tài sản của người chết tại thời điểm mở thừa kế (Điều 612 BLDS 2015). Tiền phúng điếu phát sinh SAU khi ông A chết, do người khác tặng cho gia đình để lo tang lễ, nên không thuộc tài sản của ông A → không phải di sản. Số tiền này dùng trước hết cho chi phí mai táng; phần còn lại thuộc về những người tổ chức tang lễ/gia đình theo thỏa thuận (không chia theo quy tắc thừa kế).",
-"st":"v","nt":"Slide Chương 3 P2 tr. 65 lưu ý riêng về “phúng điếu” khi xác định di sản.",
-"e":"Mấu chốt: di sản chỉ gồm tài sản thuộc người chết vào thời điểm mở thừa kế.",
-"k":"Di sản = tài sản riêng + phần tài sản trong tài sản chung của người chết.",
-"law":"Điều 612 BLDS 2015.","ref":[["TK",7],["TK",65]]},
-
-{"id":"D80","ch":3,"tp":"Quy định chung về thừa kế","ty":"mcq","d":1,
-"q":"Theo quy định của Bộ luật Dân sự năm 2015, việc từ chối nhận di sản thừa kế phải được thực hiện",
-"o":["Ngay tại thời điểm mở thừa kế","Sau 01 năm kể từ ngày mở thừa kế","Sau 06 tháng kể từ thời điểm mở thừa kế","Trước thời điểm phân chia di sản thừa kế"],
-"a":3,"st":"v",
-"e":"Khoản 2, 3 Điều 620: việc từ chối nhận di sản phải lập thành văn bản và phải được thể hiện trước thời điểm phân chia di sản.",
-"w":["Sai.","Sai.","Sai: là thời hạn của BLDS cũ.","Đúng."],
-"k":"Từ chối: bằng văn bản, trước khi phân chia, không nhằm trốn tránh nghĩa vụ.",
-"law":"Điều 620 BLDS 2015.","ref":[["TK",20]]},
-
-{"id":"D81","ch":3,"tp":"Xác định di sản","ty":"mcq","d":2,
-"q":"Theo quy định Bộ luật Dân sự năm 2015, di sản thừa kế KHÔNG bao gồm:",
-"o":["Nghĩa vụ mà người quá cố để lại","Tiền trúng thưởng xổ số","Tiền riêng của người quá cố","Tiền lãi do người quá cố cho vay"],
-"a":0,"st":"v",
-"e":"Điều 612: di sản gồm tài sản riêng và phần tài sản của người chết trong tài sản chung. Nghĩa vụ của người chết được thanh toán từ di sản (Điều 615) nhưng bản thân nghĩa vụ không phải là di sản (quan điểm 3 trên slide).",
-"w":["Đúng: nghĩa vụ không phải di sản.","Sai: tiền trúng thưởng thuộc tài sản của người chết.","Sai: tài sản riêng là di sản.","Sai: khoản tiền lãi được hưởng là quyền tài sản – thuộc di sản."],
-"k":"Người thừa kế thực hiện nghĩa vụ tài sản trong phạm vi di sản.",
-"law":"Điều 612, 615 BLDS 2015.","ref":[["TK",17],["TK",65]]},
-
-{"id":"D82","ch":3,"tp":"Quy định chung về thừa kế","ty":"mcq","d":1,
-"q":"Theo quy định của Bộ luật Dân sự năm 2015, thời điểm mở thừa kế là",
-"o":["thời điểm phân chia di sản thừa kế","thời điểm người thừa kế nhận di sản","thời điểm người có tài sản chết","thời điểm khai nhận di sản thừa kế"],
-"a":2,"st":"v",
-"e":"Khoản 1 Điều 611: thời điểm mở thừa kế là thời điểm người có tài sản chết (hoặc ngày được xác định là chết theo quyết định tuyên bố chết của Tòa án).",
-"w":["Sai.","Sai.","Đúng.","Sai."],
-"k":"Mọi tư cách thừa kế được xét tại thời điểm mở thừa kế.",
-"law":"Điều 611 BLDS 2015.","ref":[["TK",5]]},
-
-{"id":"D83","ch":3,"tp":"Thừa kế theo pháp luật","ty":"mcq","d":1,
-"q":"Vợ chồng ông X và bà Y có tài sản chung là 600 triệu; có hai người con chung là A và B. Giả sử ông X chết không để lại di chúc thì phần di sản mà bà Y được hưởng là:",
-"o":["100 triệu","150 triệu","300 triệu","400 triệu"],
-"a":0,"st":"v","nt":"Slide 252 có kèm lời giải của giảng viên: mỗi người 100 triệu.",
-"s":["Di sản ông X = 1/2 × 600 = 300 triệu.","Hàng 1: Y, A, B → chia đều 100 triệu.","Kết quả chia thừa kế không bao gồm 300 triệu là phần tài sản của bà Y."],
-"e":"Phần 300 triệu của bà Y trong khối tài sản chung là tài sản của bà, không phải phần “được hưởng” từ di sản.",
-"w":["Đúng.","Sai.","Sai: là di sản của ông X.","Sai: cộng nhầm phần tài sản chung của bà Y."],
-"k":"Tách bạch phần tài sản chung của vợ/chồng còn sống với phần thừa kế.",
-"law":"Điều 651 BLDS 2015.","ref":[["TK",7],["TK",29]]},
-
-{"id":"D84","ch":3,"tp":"Thừa kế theo pháp luật","ty":"essay","d":3,
-"q":"Năm 1956 tại Sài Gòn, ông A sống cùng bà B và có 2 người con E, F (đều thành niên), đến năm 1959 ông A tiếp tục ở cùng bà M. Đến năm 1990, ông A sống cùng bà C và có con chung là H (16 tuổi). Tháng 11/2018, bệnh trở nặng nên lúc nguy kịch ông A có lập di chúc miệng (hợp pháp) với nội dung: cho bà C 216 triệu, cho bà B 200 triệu, cho E hưởng 50 triệu, cho F hưởng 50 triệu. Tháng 2/2019 sức khoẻ ông hồi phục nhưng đến tháng 4/2019 thì ông A qua đời. Nếu có tranh chấp, hãy xác định phần di sản mà anh H được hưởng. Biết di sản của ông A để lại là 516 triệu.",
-"model":"1) Di chúc miệng lập 11/2018; sau 3 tháng (2/2019) ông A còn sống, minh mẫn → di chúc miệng mặc nhiên bị hủy bỏ (khoản 2 Điều 629). → Chia theo pháp luật.\n2) Vợ: theo Nghị quyết 02/HĐTP ngày 19/10/1990, ở miền Nam, quan hệ nhiều vợ xác lập trước ngày 25/3/1977 vẫn được công nhận → bà B (1956) và bà M (1959) đều là vợ hợp pháp. Bà C (1990) chỉ chung sống sau khi luật đã cấm đa thê → không phải vợ.\n3) Hàng thừa kế thứ nhất: B, M, E, F, H (con đẻ) → 5 người.\n4) H được 516 : 5 = 103,2 triệu.",
-"st":"v","nt":"Ví dụ trên slide giảng viên; lời giải dựa trên slide “Hàng thừa kế thứ 1” (Nghị quyết 02/HĐTP) chụp cùng bộ ảnh.",
-"e":"Câu kết hợp ba kiến thức: thời hạn hiệu lực di chúc miệng, quan hệ hôn nhân nhiều vợ trước 1977 ở miền Nam, và hàng thừa kế thứ nhất.",
-"k":"Nhiều vợ: miền Bắc trước 13/01/1960, miền Nam trước 25/3/1977 → các bà vợ đều là hàng thừa kế thứ nhất.",
-"law":"Điều 629, 651 BLDS 2015; Nghị quyết 02/HĐTP ngày 19/10/1990.","ref":[["TK",33],["TK",53]]},
-
-{"id":"D85","ch":3,"tp":"Thừa kế thế vị","ty":"essay","d":2,
-"q":"Ông A có các con C, D, E. Anh C có vợ là H và hai con là cháu X, cháu Y. Năm 2017, anh C chết do tai nạn giao thông. Năm 2018, ông A chết để lại di sản 1,2 tỷ đồng và không có di chúc. Hãy chia thừa kế di sản của A.",
-"model":"• Di sản của A chia theo pháp luật (không có di chúc).\n• Hàng thừa kế thứ nhất: C, D, E (đề không nhắc vợ, cha mẹ của A). C chết trước A → X, Y thế vị phần của C (Điều 652). H (con dâu) không được thế vị.\n• D = E = (X + Y) = 1,2 tỷ : 3 = 400 triệu.\n• X = Y = 400 : 2 = 200 triệu.",
-"st":"v","nt":"Ví dụ kèm lời giải trên slide giảng viên (bộ ảnh 252).",
-"e":"Phần của người chết trước được chia đều cho các con của người đó.",
-"k":"Con dâu/con rể không thế vị.","law":"Điều 651, 652 BLDS 2015.","ref":[["TK",40]]}
+ {
+  "id": "D31",
+  "ch": 3,
+  "tp": "Thừa kế theo pháp luật",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Vợ chồng An và Bình có con là Cường. Năm 2005, Cường kết hôn với Diệu, có nhận Vy làm con nuôi (hợp pháp). Năm 2009, Cường và Diệu ly thân. Diệu sống chung với Khánh và sinh ra Hùng. Sau đó, Cường chung sống với Minh, sinh ra Ngân. Tháng 06/2020, Cường nộp đơn ly hôn. Trong thời gian chờ Tòa án giải quyết, ngày 07/07/2020, Cường bị tai nạn giao thông qua đời. Nếu các bên có tranh chấp, hãy xác định hàng thừa kế thứ nhất của Cường. (Biết rằng Cường không để lại di chúc, di sản là 5 tỷ đồng)",
+  "o": [
+   "An, Bình, Diệu, Vy, Ngân.",
+   "An, Bình, Minh, Vy, Ngân.",
+   "An, Bình, Vy và Ngân.",
+   "An, Bình, Diệu và Ngân."
+  ],
+  "a": 0,
+  "st": "v",
+  "nt": "Đề nhớ lại (HK243), một vài chữ trong đề gốc sinh viên không nhớ rõ.",
+  "e": "Cường và Diệu mới ly thân, đơn ly hôn chưa được giải quyết → Diệu vẫn là vợ hợp pháp. Hàng 1 của Cường: cha mẹ An, Bình; vợ Diệu; con nuôi Vy; con đẻ Ngân. Minh chỉ chung sống; Hùng là con của Diệu với Khánh, không phải con của Cường.",
+  "w": [
+   "Đúng.",
+   "Sai: Minh không phải vợ; bỏ sót Diệu.",
+   "Sai: bỏ sót Diệu.",
+   "Sai: bỏ sót con nuôi Vy."
+  ],
+  "k": "Ly thân, đang chờ ly hôn → vẫn là vợ chồng. Con nuôi hợp pháp = con đẻ về quyền thừa kế.",
+  "law": "Điều 651 BLDS 2015.",
+  "ref": [
+   [
+    "TK",
+    29
+   ],
+   [
+    "TK",
+    32
+   ],
+   [
+    "TK",
+    35
+   ],
+   [
+    "TK",
+    36
+   ]
+  ]
+ },
+ {
+  "id": "D32",
+  "ch": 3,
+  "tp": "Điều kiện hiệu lực của di chúc",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo Bộ luật Dân sự năm 2015, di chúc sẽ bị tuyên bố vô hiệu nếu",
+  "o": [
+   "không định đoạt toàn bộ tài sản",
+   "không có tên vợ, chồng, cha, mẹ, con.",
+   "đặt ra các điều kiện để hưởng di sản",
+   "Chủ thể không tự nguyện khi lập di chúc."
+  ],
+  "a": 3,
+  "st": "v",
+  "nt": "Đề nhớ lại (HK243).",
+  "e": "Di chúc hợp pháp đòi hỏi người lập minh mẫn, sáng suốt, không bị lừa dối, đe dọa, cưỡng ép (điểm a khoản 1 Điều 630). Không tự nguyện → di chúc không hợp pháp.",
+  "w": [
+   "Sai: phần không định đoạt chỉ chia theo pháp luật, di chúc vẫn hiệu lực.",
+   "Sai: người lập di chúc có quyền truất quyền thừa kế; những người thuộc Điều 644 vẫn được bảo vệ.",
+   "Sai: người lập di chúc có quyền giao nghĩa vụ, đặt điều kiện (Điều 626).",
+   "Đúng."
+  ],
+  "k": "Điều kiện di chúc hợp pháp: chủ thể có năng lực, tự nguyện; nội dung hợp pháp, không trái đạo đức; hình thức đúng luật.",
+  "law": "Điều 626, 630 BLDS 2015.",
+  "ref": [
+   [
+    "TK",
+    44
+   ],
+   [
+    "TK",
+    46
+   ],
+   [
+    "TK",
+    55
+   ]
+  ]
+ },
+ {
+  "id": "D33",
+  "ch": 3,
+  "tp": "Thừa kế theo di chúc",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Vợ chồng Nam và Hiền có 2 người con là Khánh và Huy (đều thành niên). Khánh có vợ là Mi, có 2 người con là Xuân và Yến; biết Huy có vợ là Uyên và con là Oanh. Nam lập di chúc cho Hiền 90 triệu đồng, cho Khánh 60 triệu đồng và cho Huy 60 triệu đồng. Tháng 1/2020, Huy và Nam bị tai nạn tử vong. Tháng 3/2022, Khánh qua đời. Nếu có tranh chấp, hãy xác định phần di sản thừa kế mà cháu Yến được hưởng từ Khánh (Biết rằng: tài sản chung của Nam và Hiền là 600 triệu đồng, tài sản chung của Khánh và Mi là 200 triệu đồng)",
+  "o": [
+   "52,5 triệu đồng.",
+   "93,3 triệu đồng.",
+   "70 triệu đồng.",
+   "60 triệu đồng."
+  ],
+  "a": 0,
+  "st": "v",
+  "nt": "Đề nhớ lại (HK243).",
+  "s": [
+   "Di sản ông Nam = 300 triệu. Di chúc: Hiền 90, Khánh 60, Huy 60.",
+   "Huy chết cùng lúc với Nam → 60 triệu của Huy + 90 triệu không định đoạt = 150 triệu chia theo pháp luật cho Hiền, Khánh, Huy (Oanh thế vị) → 50 triệu/suất.",
+   "Khánh nhận 60 + 50 = 110 triệu (tài sản riêng).",
+   "Di sản Khánh = 110 + 200 : 2 = 210 triệu.",
+   "Hàng 1 của Khánh: mẹ Hiền, vợ Mi, con Xuân, Yến → 4 người → 210 : 4 = 52,5 triệu."
+  ],
+  "e": "Cùng dạng với câu X–Y–K–H của đề HK211, thêm một bước chia di sản của Khánh. Lưu ý mẹ của Khánh (bà Hiền) còn sống nên thuộc hàng 1.",
+  "w": [
+   "Đúng: 210 : 4.",
+   "Sai: 280 : 3 – sai di sản và bỏ sót bà Hiền.",
+   "Sai: 210 : 3 – bỏ sót bà Hiền.",
+   "Sai: không có căn cứ."
+  ],
+  "k": "Khi tính di sản của người chết sau: nhớ cha/mẹ còn sống của người đó.",
+  "law": "Điều 643, 650, 651, 652 BLDS 2015.",
+  "ref": [
+   [
+    "TK",
+    39
+   ],
+   [
+    "TK",
+    40
+   ],
+   [
+    "TK",
+    65
+   ]
+  ]
+ },
+ {
+  "id": "D34",
+  "ch": 3,
+  "tp": "Tài sản",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo Bộ luật Dân sự năm 2015, tài sản nào dưới đây là bất động sản?",
+  "o": [
+   "Xe ô tô.",
+   "Gia cầm.",
+   "Cầu cống.",
+   "Mái che di động."
+  ],
+  "a": 2,
+  "st": "v",
+  "nt": "Đề nhớ lại (HK243).",
+  "e": "Bất động sản gồm đất đai; nhà, công trình xây dựng gắn liền với đất đai; tài sản khác gắn liền với đất đai, nhà, công trình (Điều 107). Cầu cống là công trình xây dựng gắn liền với đất.",
+  "w": [
+   "Sai: ô tô là động sản (phải đăng ký).",
+   "Sai: gia cầm là động sản.",
+   "Đúng: công trình gắn liền với đất.",
+   "Sai: di động → không gắn liền với đất."
+  ],
+  "k": "Bất động sản = đất + công trình/tài sản gắn liền với đất; còn lại là động sản.",
+  "law": "Điều 107 BLDS 2015.",
+  "ref": [
+   [
+    "DS1",
+    45
+   ],
+   [
+    "DS1",
+    46
+   ]
+  ]
+ },
+ {
+  "id": "D35",
+  "ch": 3,
+  "tp": "Pháp nhân",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Tổ chức nào sau đây có tư cách pháp nhân theo Bộ luật Dân sự năm 2015?",
+  "o": [
+   "Hộ kinh doanh cá thể.",
+   "Doanh nghiệp tư nhân.",
+   "Văn phòng đại diện.",
+   "Các Bộ, cơ quan ngang Bộ."
+  ],
+  "a": 3,
+  "st": "v",
+  "nt": "Đề nhớ lại (HK243).",
+  "e": "Bộ, cơ quan ngang bộ là cơ quan nhà nước – pháp nhân phi thương mại. Văn phòng đại diện chỉ là đơn vị phụ thuộc của pháp nhân, không có tư cách pháp nhân; hộ kinh doanh và DNTN không có tài sản độc lập.",
+  "w": [
+   "Sai: không có tư cách pháp nhân.",
+   "Sai: không có tài sản độc lập với chủ.",
+   "Sai: đơn vị phụ thuộc của pháp nhân (Điều 84).",
+   "Đúng."
+  ],
+  "k": "Chi nhánh, văn phòng đại diện của pháp nhân không có tư cách pháp nhân.",
+  "law": "Điều 74, 76, 84 BLDS 2015.",
+  "ref": [
+   [
+    "DS1",
+    27
+   ],
+   [
+    "DS1",
+    37
+   ],
+   [
+    "DS1",
+    38
+   ],
+   [
+    "DS1",
+    39
+   ]
+  ]
+ },
+ {
+  "id": "D36",
+  "ch": 3,
+  "tp": "Thừa kế không phụ thuộc nội dung di chúc",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Vợ chồng Z và B có 3 người con chung là C, D, E (đều thành niên). Anh C có vợ là H, có con là X và Y (đều thành niên). Năm 2019, C chết không để lại di chúc. Năm 2020, Z lập di chúc hợp pháp để lại 1/2 tài sản của mình cho D và E được hưởng. Năm 2023, Z và D cùng bị tai nạn giao thông, Z chết còn D bị thương. Biết rằng: tài sản chung Z và B là 1 tỷ 460 triệu đồng; tài sản chung C và H là 800 triệu đồng. Nếu có tranh chấp, E sẽ được hưởng phần di sản từ Z là bao nhiêu?",
+  "o": [
+   "185,625 triệu đồng.",
+   "Đáp án khác.",
+   "286,875 triệu đồng.",
+   "165,325 triệu đồng."
+  ],
+  "a": 2,
+  "st": "v",
+  "nt": "Đề nhớ lại (HK243). Đáp án được kiểm chứng bằng tính toán: chỉ cách giải dưới đây cho ra đúng một phương án.",
+  "s": [
+   "Bước 1 – C chết (2019) không di chúc: di sản C = 800 : 2 = 400 triệu. Hàng 1 của C: cha Z, mẹ B, vợ H, con X, Y → 80 triệu/người. Z nhận 80 triệu (tài sản riêng của Z).",
+   "Bước 2 – Di sản của Z = 1.460 : 2 + 80 = 730 + 80 = 810 triệu.",
+   "Bước 3 – Di chúc: 1/2 di sản = 405 triệu cho D và E → mỗi người 202,5 triệu.",
+   "Bước 4 – 405 triệu còn lại chia theo pháp luật: hàng 1 của Z gồm B, C (X, Y thế vị), D, E → 101,25 triệu/suất.",
+   "Bước 5 – B là vợ, chỉ nhận 101,25 triệu. Phần bắt buộc của B = 2/3 × (810 : 4) = 135 triệu → thiếu 33,75 triệu, trích từ D và E (hưởng theo di chúc ngang nhau) → mỗi người trả 16,875 triệu.",
+   "Bước 6 – E = 202,5 + 101,25 − 16,875 = 286,875 triệu."
+  ],
+  "e": "Hai điểm dễ sót: (1) Z còn có 80 triệu thừa kế từ con trai C; (2) bà B thuộc diện thừa kế không phụ thuộc nội dung di chúc và chưa đủ 2/3 suất.",
+  "w": [
+   "Sai.",
+   "Sai: có phương án đúng.",
+   "Đúng: 286,875 triệu.",
+   "Sai."
+  ],
+  "k": "Quy trình: di sản (gồm cả phần thừa kế đã nhận) → chia theo di chúc → phần còn lại chia theo pháp luật → kiểm tra người thừa kế bắt buộc.",
+  "law": "Điều 612, 644, 650, 651, 652 BLDS 2015.",
+  "ref": [
+   [
+    "TK",
+    59
+   ],
+   [
+    "TK",
+    65
+   ],
+   [
+    "TK",
+    68
+   ],
+   [
+    "TK",
+    69
+   ]
+  ]
+ },
+ {
+  "id": "D37",
+  "ch": 3,
+  "tp": "Năng lực chủ thể của cá nhân",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo pháp luật dân sự Việt Nam hiện hành, người chưa thành niên là",
+  "o": [
+   "người có năng lực hành vi dân sự chưa đầy đủ.",
+   "người không có năng lực hành vi dân sự.",
+   "người không có năng lực pháp luật dân sự.",
+   "được tự mình xác lập tất cả giao dịch dân sự."
+  ],
+  "a": 0,
+  "st": "v",
+  "nt": "Đề nhớ lại (HK243).",
+  "e": "Người chưa thành niên (chưa đủ 18 tuổi) có năng lực hành vi dân sự chưa đầy đủ (một phần), tùy độ tuổi (Điều 21).",
+  "w": [
+   "Đúng.",
+   "Sai: từ đủ 6 tuổi đã có NLHVDS một phần.",
+   "Sai: NLPLDS có từ khi sinh ra.",
+   "Sai: từ 15 đến dưới 18 tuổi vẫn cần đồng ý đối với giao dịch bất động sản, động sản phải đăng ký."
+  ],
+  "k": "<6 tuổi: người đại diện giao dịch; 6–<15: cần đồng ý trừ giao dịch sinh hoạt; 15–<18: tự mình giao dịch trừ BĐS, động sản phải đăng ký.",
+  "law": "Điều 21 BLDS 2015.",
+  "ref": [
+   [
+    "DS1",
+    21
+   ],
+   [
+    "DS1",
+    22
+   ]
+  ]
+ },
+ {
+  "id": "D38",
+  "ch": 3,
+  "tp": "Năng lực chủ thể của cá nhân",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo Bộ luật Dân sự năm 2015, người hạn chế năng lực hành vi dân sự là",
+  "o": [
+   "người bị bệnh tâm thần hoặc bệnh khác tương tự.",
+   "người nghiện ma túy, nghiện các chất kích thích khác.",
+   "người thành niên bị khiếm khuyết về mặt thể chất.",
+   "người không thể nhận thức, làm chủ được hành vi."
+  ],
+  "a": 1,
+  "st": "v",
+  "nt": "Đề nhớ lại (HK243).",
+  "e": "Điều 24: người nghiện ma túy, nghiện các chất kích thích khác dẫn đến phá tán tài sản của gia đình thì Tòa án có thể tuyên bố là người hạn chế NLHVDS.",
+  "w": [
+   "Sai: liên quan đến mất NLHVDS (Điều 22).",
+   "Đúng (kèm điều kiện phá tán tài sản và có quyết định của Tòa án).",
+   "Sai: liên quan đến khó khăn trong nhận thức (Điều 23).",
+   "Sai: đó là mất NLHVDS."
+  ],
+  "k": "Hạn chế NLHVDS = nghiện + phá tán tài sản gia đình + Tòa án tuyên bố.",
+  "law": "Điều 24 BLDS 2015.",
+  "ref": [
+   [
+    "DS1",
+    26
+   ]
+  ]
+ },
+ {
+  "id": "D39",
+  "ch": 3,
+  "tp": "Quyền đòi lại tài sản",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Anh A là chủ sở hữu của 01 xe gắn máy, 01 xe ôtô, 1 laptop, 1 két sắt có nữ trang, A có giao lại những tài sản trên cho B quản lý. Sau khi A đi, B tìm đến C, thông báo mình có xe máy cũ, mua từ trước năm 2000, không còn giấy tờ và mong muốn bán xe lại với giá thấp. Vì là chỗ quen biết nên C tin tưởng và mua với giá 5 triệu. Ngoài ra, B còn bán laptop cho M; mở két sắt lấy nữ trang bán cho N và đem xe ôtô cầm cố để vay 500 triệu từ X. Sau chuyến công tác trở về, A phát hiện vấn đề trên. Khi phát sinh tranh chấp, hãy xác định những tài sản mà A có thể yêu cầu đòi lại theo pháp luật dân sự Việt Nam hiện hành.",
+  "o": [
+   "Xe gắn máy, ôtô.",
+   "Xe máy, nữ trang, laptop.",
+   "Xe máy, xe ôtô, nữ trang, laptop.",
+   "Laptop, nữ trang."
+  ],
+  "a": 0,
+  "st": "r",
+  "nt": "Đề nhớ lại (HK243), không có đáp án gốc. Đáp án dựa trên sơ đồ “đòi lại tài sản” trong slide; điểm còn tranh luận: nữ trang trong két sắt có được coi là rời “theo ý chí” của A hay không.",
+  "s": [
+   "Xe máy, ô tô là động sản phải đăng ký → chủ sở hữu được đòi lại kể cả từ người ngay tình (Điều 168), trừ ngoại lệ khoản 2 Điều 133 (không áp dụng ở đây). C mua xe không giấy tờ nên khó coi là ngay tình; X nhận cầm cố từ người không đứng tên đăng ký.",
+   "Laptop, nữ trang là động sản không phải đăng ký. A tự giao cho B quản lý → tài sản rời khỏi A theo ý chí của A.",
+   "M, N mua (hợp đồng có đền bù), không biết B không có quyền → ngay tình → theo Điều 167, A không đòi lại được; A chỉ có thể yêu cầu B bồi thường.",
+   "→ A đòi lại được xe máy và ô tô."
+  ],
+  "e": "Mấu chốt: phân loại tài sản (phải đăng ký hay không) → ngay tình hay không → hợp đồng có đền bù hay không → tài sản rời đi theo hay ngoài ý chí chủ sở hữu.",
+  "w": [
+   "Đúng theo phân tích Điều 167, 168.",
+   "Sai: laptop, nữ trang rời theo ý chí của A và người mua ngay tình, có đền bù.",
+   "Sai: như trên.",
+   "Sai: ngược lại với phân tích."
+  ],
+  "k": "Sơ đồ đòi lại tài sản (slide): không ngay tình → trả lại; ngay tình + động sản không đăng ký + có đền bù + rời theo ý chí → không trả.",
+  "law": "Điều 133, 167, 168 BLDS 2015.",
+  "ref": [
+   [
+    "DS1",
+    65
+   ],
+   [
+    "DS1",
+    67
+   ],
+   [
+    "DS1",
+    68
+   ],
+   [
+    "DL",
+    15
+   ]
+  ]
+ },
+ {
+  "id": "D40",
+  "ch": 3,
+  "tp": "Quyền đòi lại tài sản",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo Bộ luật Dân sự năm 2015, tài sản bị chiếm hữu nhưng không có căn cứ pháp luật và không ngay tình thì chủ sở hữu:",
+  "o": [
+   "Phải trả lại tài sản đó.",
+   "Có quyền đòi lại tài sản.",
+   "Không được đòi lại tài sản.",
+   "Chỉ được bồi thường thiệt hại."
+  ],
+  "a": 1,
+  "st": "v",
+  "nt": "Đề nhớ lại (HK243).",
+  "e": "Người chiếm hữu không có căn cứ pháp luật và không ngay tình luôn phải hoàn trả tài sản → chủ sở hữu có quyền đòi lại (Điều 166, 579), kèm hoa lợi, lợi tức (Điều 581).",
+  "w": [
+   "Sai: chủ sở hữu không phải trả lại; người chiếm hữu mới phải trả.",
+   "Đúng.",
+   "Sai.",
+   "Sai: chủ sở hữu được đòi lại chính tài sản, có thể kèm bồi thường."
+  ],
+  "k": "Không ngay tình → luôn phải trả lại tài sản và hoa lợi, lợi tức.",
+  "law": "Điều 166, 579, 581 BLDS 2015.",
+  "ref": [
+   [
+    "DS1",
+    64
+   ],
+   [
+    "DS1",
+    67
+   ],
+   [
+    "DL",
+    15
+   ],
+   [
+    "DL",
+    16
+   ]
+  ]
+ },
+ {
+  "id": "D41",
+  "ch": 3,
+  "tp": "Quy định chung về thừa kế",
+  "ty": "tf",
+  "d": 1,
+  "q": "Nhận định: Việc chia thừa kế không bắt buộc phải được tiến hành tại địa điểm mở thừa kế.",
+  "o": [
+   "Đúng",
+   "Sai"
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Địa điểm mở thừa kế (nơi cư trú cuối cùng hoặc nơi có phần lớn di sản – Điều 611) dùng để xác định nơi giải quyết thủ tục, thẩm quyền… Luật không bắt buộc việc phân chia di sản phải diễn ra tại đó; người thừa kế có thể thỏa thuận.",
+  "w": [
+   "Đúng.",
+   "Sai: luật không có quy định bắt buộc như vậy."
+  ],
+  "k": "Thời điểm mở thừa kế = lúc người có tài sản chết; địa điểm = nơi cư trú cuối cùng.",
+  "law": "Điều 611 BLDS 2015.",
+  "ref": [
+   [
+    "TK",
+    5
+   ]
+  ]
+ },
+ {
+  "id": "D42",
+  "ch": 3,
+  "tp": "Thừa kế không phụ thuộc nội dung di chúc",
+  "ty": "tf",
+  "d": 2,
+  "q": "Nhận định: Con đã đủ 18 tuổi không thuộc đối tượng được hưởng thừa kế không phụ thuộc nội dung của di chúc.",
+  "o": [
+   "Đúng",
+   "Sai"
+  ],
+  "a": 1,
+  "st": "v",
+  "e": "Điều 644 bảo vệ cả con thành niên mà không có khả năng lao động. Vậy con đã đủ 18 tuổi vẫn có thể thuộc diện này.",
+  "w": [
+   "Sai: bỏ sót con thành niên không có khả năng lao động.",
+   "Đúng."
+  ],
+  "k": "Điều 644: cha, mẹ, vợ, chồng; con chưa thành niên; con thành niên không có khả năng lao động.",
+  "law": "Điều 644 BLDS 2015.",
+  "ref": [
+   [
+    "TK",
+    57
+   ]
+  ]
+ },
+ {
+  "id": "D43",
+  "ch": 3,
+  "tp": "Điều kiện hiệu lực của di chúc",
+  "ty": "tf",
+  "d": 1,
+  "q": "Nhận định: Người từ đủ 15 tuổi đến chưa đủ 18 tuổi vẫn có thể lập di chúc nếu được cha, mẹ hoặc người giám hộ đồng ý.",
+  "o": [
+   "Đúng",
+   "Sai"
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Khoản 2 Điều 625: người từ đủ 15 tuổi đến chưa đủ 18 tuổi được lập di chúc nếu được cha, mẹ hoặc người giám hộ đồng ý về việc lập di chúc; di chúc phải lập thành văn bản (khoản 2 Điều 630).",
+  "w": [
+   "Đúng.",
+   "Sai."
+  ],
+  "k": "Từ đủ 15 – dưới 18 tuổi: lập di chúc bằng văn bản + có sự đồng ý của cha, mẹ/người giám hộ.",
+  "law": "Điều 625, 630 BLDS 2015.",
+  "ref": [
+   [
+    "TK",
+    45
+   ]
+  ]
+ },
+ {
+  "id": "D44",
+  "ch": 3,
+  "tp": "Hình thức di chúc",
+  "ty": "tf",
+  "d": 1,
+  "q": "Nhận định: Người làm chứng cho việc lập di chúc không thể đồng thời là người được chia thừa kế theo pháp luật.",
+  "o": [
+   "Đúng",
+   "Sai"
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Điều 632: người thừa kế theo di chúc hoặc theo pháp luật của người lập di chúc không được làm chứng cho việc lập di chúc.",
+  "w": [
+   "Đúng.",
+   "Sai."
+  ],
+  "k": "Không được làm chứng: người thừa kế; người có quyền, nghĩa vụ liên quan; người chưa thành niên, mất NLHVDS, khó khăn nhận thức.",
+  "law": "Điều 632 BLDS 2015.",
+  "ref": [
+   [
+    "TK",
+    54
+   ]
+  ]
+ },
+ {
+  "id": "D45",
+  "ch": 3,
+  "tp": "Thừa kế theo pháp luật",
+  "ty": "tf",
+  "d": 1,
+  "q": "Nhận định: Nếu người để lại thừa kế không lập di chúc thì di sản có thể chia theo pháp luật.",
+  "o": [
+   "Đúng",
+   "Sai"
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Không có di chúc là trường hợp đầu tiên chia thừa kế theo pháp luật (điểm a khoản 1 Điều 650). Dùng chữ “có thể” vì những người thừa kế vẫn có thể thỏa thuận phân chia.",
+  "w": [
+   "Đúng.",
+   "Sai."
+  ],
+  "k": "Chia theo pháp luật: không có di chúc; di chúc không hợp pháp; người thừa kế theo di chúc chết trước/cùng lúc, không có quyền hưởng, từ chối.",
+  "law": "Điều 650 BLDS 2015.",
+  "ref": [
+   [
+    "TK",
+    27
+   ],
+   [
+    "TK",
+    28
+   ]
+  ]
+ },
+ {
+  "id": "D46",
+  "ch": 3,
+  "tp": "Thừa kế theo di chúc",
+  "ty": "tf",
+  "d": 2,
+  "q": "Nhận định: Những người thừa kế có quyền thỏa thuận chia di sản khác với nội dung di chúc (hợp pháp).",
+  "o": [
+   "Đúng",
+   "Sai"
+  ],
+  "a": 0,
+  "st": "r",
+  "nt": "Đề tham khảo không có đáp án. “Đúng” dựa trên quyền định đoạt của người thừa kế sau thời điểm mở thừa kế; một số giảng viên chấm “Sai” vì đề cao ý chí người lập di chúc – nên hỏi lại.",
+  "e": "Kể từ thời điểm mở thừa kế, người thừa kế có quyền, nghĩa vụ tài sản do người chết để lại (Điều 614). Nếu tất cả người thừa kế cùng đồng ý và không xâm phạm quyền của người khác (người thừa kế bắt buộc, chủ nợ…), họ có thể thỏa thuận cách phân chia (Điều 656).",
+  "w": [
+   "Đúng nếu mọi người thừa kế thống nhất.",
+   "Sai nếu hiểu rằng di chúc hợp pháp buộc phải thực hiện đúng nguyên văn."
+  ],
+  "k": "Di sản thuộc về người thừa kế từ thời điểm mở thừa kế.",
+  "law": "Điều 614, 656 BLDS 2015.",
+  "ref": [
+   [
+    "TK",
+    25
+   ]
+  ]
+ },
+ {
+  "id": "D47",
+  "ch": 3,
+  "tp": "Hình thức di chúc",
+  "ty": "tf",
+  "d": 2,
+  "q": "Nhận định: Di chúc bằng văn bản thì không xác định thời hạn chấm dứt hiệu lực.",
+  "o": [
+   "Đúng",
+   "Sai"
+  ],
+  "a": 0,
+  "st": "r",
+  "nt": "Đề tham khảo không có đáp án; đáp án theo so sánh với di chúc miệng.",
+  "e": "BLDS chỉ quy định thời điểm phát sinh hiệu lực của di chúc (thời điểm mở thừa kế – Điều 643) và quy định riêng di chúc miệng mặc nhiên bị hủy sau 3 tháng (Điều 629). Di chúc bằng văn bản không có thời hạn chấm dứt hiệu lực; nó chỉ bị thay thế, hủy bỏ khi người lập di chúc sửa đổi, hủy bỏ.",
+  "w": [
+   "Đúng.",
+   "Sai: chỉ di chúc miệng có “thời hạn 3 tháng”."
+  ],
+  "k": "Di chúc miệng: hết hiệu lực sau 3 tháng nếu người lập còn sống, minh mẫn; di chúc văn bản không có thời hạn.",
+  "law": "Điều 629, 640, 643 BLDS 2015.",
+  "ref": [
+   [
+    "TK",
+    53
+   ],
+   [
+    "TK",
+    56
+   ]
+  ]
+ },
+ {
+  "id": "D48",
+  "ch": 3,
+  "tp": "Thừa kế theo pháp luật",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Nội dung nào sau đây không phù hợp với việc chia thừa kế theo pháp luật?",
+  "o": [
+   "Chia đều cho những người cùng hàng",
+   "Người thừa kế không được từ chối nhận di sản",
+   "Không phân biệt độ tuổi người thừa kế",
+   "A và C đúng",
+   "A, B và C đều đúng"
+  ],
+  "a": 1,
+  "st": "v",
+  "e": "Người thừa kế có quyền từ chối nhận di sản (Điều 620), trừ trường hợp nhằm trốn tránh nghĩa vụ tài sản. Những người cùng hàng được hưởng phần bằng nhau, không phân biệt tuổi.",
+  "w": [
+   "Phù hợp (khoản 2 Điều 651).",
+   "Không phù hợp → đáp án.",
+   "Phù hợp.",
+   "Sai: A, C đều phù hợp.",
+   "Sai."
+  ],
+  "k": "Từ chối nhận di sản: bằng văn bản, trước thời điểm phân chia di sản.",
+  "law": "Điều 620, 651 BLDS 2015.",
+  "ref": [
+   [
+    "TK",
+    20
+   ],
+   [
+    "TK",
+    29
+   ]
+  ]
+ },
+ {
+  "id": "D49",
+  "ch": 3,
+  "tp": "Thừa kế không phụ thuộc nội dung di chúc",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Đối tượng nào sau đây của người chết được hưởng thừa kế không phụ thuộc nội dung di chúc?",
+  "o": [
+   "Con nuôi chưa đủ 18 tuổi",
+   "Con riêng chưa đủ 18 tuổi",
+   "Cha, mẹ nuôi",
+   "A, B, C đúng"
+  ],
+  "a": 3,
+  "st": "v",
+  "e": "Điều 644 bảo vệ cha, mẹ (đẻ và nuôi), vợ, chồng, con chưa thành niên (đẻ, nuôi, con riêng của người chết). Cả ba đối tượng đều thuộc diện này.",
+  "w": [
+   "Đúng nhưng chưa đủ.",
+   "Đúng nhưng chưa đủ (con riêng của người chết là con đẻ của người đó).",
+   "Đúng nhưng chưa đủ.",
+   "Đúng: cả ba."
+  ],
+  "k": "“Cha, mẹ, con” trong thừa kế bao gồm cả quan hệ nuôi dưỡng hợp pháp.",
+  "law": "Điều 644 BLDS 2015.",
+  "ref": [
+   [
+    "TK",
+    57
+   ]
+  ]
+ },
+ {
+  "id": "D50",
+  "ch": 3,
+  "tp": "Thừa kế thế vị",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Giữa người để lại thừa kế với người thừa kế thế vị có mối quan hệ nào sau đây?",
+  "o": [
+   "Người để lại thừa kế có thể là ông (bà) nội, ngoại của người thừa kế thế vị",
+   "Người để lại thừa kế có thể là ông (bà) cụ nội, ngoại của người thừa kế thế vị",
+   "Người để lại thừa kế có thể là vợ, chồng của người thừa kế thế vị",
+   "A, B và C đúng",
+   "A và B đúng"
+  ],
+  "a": 4,
+  "st": "v",
+  "e": "Điều 652: cháu thế vị khi cha/mẹ cháu chết trước/cùng lúc với ông bà; chắt thế vị khi cha/mẹ của chắt chết trước/cùng lúc với cụ. Vợ, chồng không bao giờ là quan hệ thế vị.",
+  "w": [
+   "Đúng nhưng chưa đủ.",
+   "Đúng nhưng chưa đủ.",
+   "Sai.",
+   "Sai: C sai.",
+   "Đúng."
+  ],
+  "k": "Thế vị chỉ theo trực hệ: cháu thay cha/mẹ, chắt thay cha/mẹ của chắt.",
+  "law": "Điều 652 BLDS 2015.",
+  "ref": [
+   [
+    "TK",
+    40
+   ]
+  ]
+ },
+ {
+  "id": "D51",
+  "ch": 3,
+  "tp": "Thừa kế theo pháp luật",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Khi nào di sản được chia theo pháp luật?",
+  "o": [
+   "Không có di chúc",
+   "Có tranh chấp giữa những người thừa kế theo di chúc",
+   "Những người thừa kế thỏa thuận chia theo pháp luật",
+   "A, C đúng",
+   "A, B và C đúng"
+  ],
+  "a": 3,
+  "st": "r",
+  "nt": "Đề tham khảo không có đáp án. Điều 650 không liệt kê “thỏa thuận chia theo pháp luật”, nhưng đây là thực tế được chấp nhận khi tất cả người thừa kế đồng ý (cùng logic câu nhận định 14). Nếu giảng viên chỉ chấp nhận đúng Điều 650 thì đáp án là A.",
+  "e": "Chắc chắn: không có di chúc → chia theo pháp luật. Tranh chấp giữa người thừa kế theo di chúc không làm di chúc mất hiệu lực. Việc các người thừa kế đồng thuận chia theo pháp luật thuộc quyền định đoạt của họ.",
+  "w": [
+   "Đúng nhưng có thể chưa đủ.",
+   "Sai: tranh chấp được giải quyết theo di chúc.",
+   "Được chấp nhận trong thực tế.",
+   "Đáp án đề xuất.",
+   "Sai: B sai."
+  ],
+  "k": "Các trường hợp chia theo pháp luật: Điều 650 BLDS 2015.",
+  "law": "Điều 650, 656 BLDS 2015.",
+  "ref": [
+   [
+    "TK",
+    27
+   ],
+   [
+    "TK",
+    28
+   ]
+  ]
+ },
+ {
+  "id": "D52",
+  "ch": 3,
+  "tp": "Thừa kế theo di chúc",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Ông Long có hai người con là Hùng và Dũng. Hùng có con là Hưng và Hóa. Ông Long có 60 triệu và lập di chúc chia cho Hùng và Dũng mỗi người 30 triệu. Tuy nhiên, Hùng chết trước, ông Long chết sau. Vậy phương án chia thừa kế là:",
+  "o": [
+   "Dũng: 30 triệu; Hưng: 15 triệu và Hóa: 15 triệu",
+   "Dũng 60 triệu",
+   "Dũng: 40 triệu; Hưng: 10 triệu và Hóa: 10 triệu",
+   "A, B, C sai"
+  ],
+  "a": 3,
+  "st": "v",
+  "s": [
+   "Phần di chúc cho Hùng (30 triệu) không có hiệu lực vì Hùng chết trước.",
+   "30 triệu chia theo pháp luật: hàng 1 của ông Long gồm Hùng (Hưng, Hóa thế vị) và Dũng → 15 triệu/suất (giả định ông Long không còn vợ, cha mẹ).",
+   "Dũng: 30 + 15 = 45 triệu; Hưng 7,5; Hóa 7,5 → không trùng phương án nào."
+  ],
+  "e": "Phương án A sai vì cho cháu “thế vị” phần di chúc. Đúng ra cháu chỉ thế vị suất pháp luật.",
+  "w": [
+   "Sai: thế vị không áp dụng cho di chúc.",
+   "Sai: bỏ quyền thế vị của Hưng, Hóa.",
+   "Sai.",
+   "Đúng: Dũng 45, Hưng 7,5, Hóa 7,5."
+  ],
+  "k": "Di chúc cho người chết trước → phần đó chia theo pháp luật, có thế vị.",
+  "law": "Điều 643, 650, 652 BLDS 2015.",
+  "ref": [
+   [
+    "TK",
+    39
+   ],
+   [
+    "TK",
+    41
+   ]
+  ]
+ },
+ {
+  "id": "D53",
+  "ch": 3,
+  "tp": "Thừa kế không phụ thuộc nội dung di chúc",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Ông Tài có tài sản riêng là 60 triệu. Ông Tài có vợ là bà Hoa và có hai con chung đều dưới 18 tuổi. Vợ chồng ông Tài có tài sản chung 240 triệu. Ông Tài lập di chúc tặng toàn bộ di sản của mình cho một tổ chức từ thiện. Nếu có tranh chấp thì tổ chức từ thiện được nhận bao nhiêu?",
+  "o": [
+   "40 triệu",
+   "60 triệu",
+   "180 triệu",
+   "A, B, C sai"
+  ],
+  "a": 1,
+  "st": "v",
+  "s": [
+   "Di sản = 60 (riêng) + 240 : 2 = 180 triệu.",
+   "Bà Hoa và hai con chưa thành niên đều thuộc Điều 644.",
+   "Suất pháp luật giả định: 180 : 3 = 60 triệu (hàng 1: vợ + 2 con; đề không nhắc cha mẹ ông Tài). Mỗi người bắt buộc: 2/3 × 60 = 40 triệu → tổng 120 triệu.",
+   "Tổ chức từ thiện còn 180 − 120 = 60 triệu."
+  ],
+  "e": "Người lập di chúc được tự do định đoạt, nhưng không được làm mất phần tối thiểu của những người thừa kế bắt buộc.",
+  "w": [
+   "Sai: là phần của mỗi người thừa kế bắt buộc.",
+   "Đúng.",
+   "Sai: không tôn trọng Điều 644.",
+   "Sai."
+  ],
+  "k": "Phần bắt buộc = 2/3 suất thừa kế theo pháp luật.",
+  "law": "Điều 612, 644 BLDS 2015.",
+  "ref": [
+   [
+    "TK",
+    59
+   ],
+   [
+    "TK",
+    68
+   ]
+  ]
+ },
+ {
+  "id": "D54",
+  "ch": 3,
+  "tp": "Thừa kế theo pháp luật",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Ông Nam có hai người con là Ngân và Hà. Hà có chồng là Mạnh và hai con là Mỹ và Nhân. Hà chết trước, ông Nam chết sau. Hà để lại di sản là 400 triệu nhưng không lập di chúc. Vậy phương án chia thừa kế là:",
+  "o": [
+   "Ngân: 50 triệu; Mạnh: 100 triệu; Mỹ: 125 triệu và Nhân: 125 triệu",
+   "400 triệu chia đều cho Ngân, Mạnh, Mỹ và Nhân",
+   "400 triệu chia đều cho Mạnh, Mỹ và Nhân",
+   "Ngân, Mạnh, Mỹ và Nhân mỗi người 50 triệu",
+   "A, B, C và D sai"
+  ],
+  "a": 0,
+  "st": "v",
+  "s": [
+   "Hà chết: hàng 1 của Hà gồm cha Nam, chồng Mạnh, con Mỹ, Nhân → 400 : 4 = 100 triệu/người.",
+   "Ông Nam chết sau: 100 triệu ông nhận từ Hà là di sản của ông (đề chỉ hỏi phần này). Hàng 1 của ông Nam: Ngân, Hà (chết trước → Mỹ, Nhân thế vị) → Ngân 50; Mỹ 25; Nhân 25.",
+   "Tổng: Ngân 50; Mạnh 100; Mỹ 100 + 25 = 125; Nhân 125."
+  ],
+  "e": "Kết hợp thừa kế thông thường (cha nhận từ con) và thế vị (cháu thay mẹ nhận từ ông).",
+  "w": [
+   "Đúng.",
+   "Sai: bỏ ông Nam.",
+   "Sai.",
+   "Sai.",
+   "Sai."
+  ],
+  "k": "Cha mẹ còn sống của người chết thuộc hàng 1 của người đó.",
+  "law": "Điều 651, 652 BLDS 2015.",
+  "ref": [
+   [
+    "TK",
+    29
+   ],
+   [
+    "TK",
+    40
+   ]
+  ]
+ },
+ {
+  "id": "D55",
+  "ch": 3,
+  "tp": "Thừa kế thế vị",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Bà Hân có con là Na và Tý (Tý có con là Sỹ). Tình huống nào sau đây Sỹ được chia di sản của bà Hân?",
+  "o": [
+   "Bà Hân không lập di chúc, Tý chết trước bà Hân; hoặc bà Hân lập di chúc cho Sỹ",
+   "Bà Hân lập di chúc cho Tý nhưng Tý chết trước bà Hân; hoặc Na, Tý và bà Hân chết cùng thời điểm",
+   "Bà Hân lập di chúc cho Na toàn bộ di sản nhưng Na chết trước bà Hân",
+   "A và B đúng",
+   "A, B, C đúng"
+  ],
+  "a": 3,
+  "st": "v",
+  "e": "A: thế vị khi chia theo pháp luật, hoặc hưởng trực tiếp theo di chúc → đúng. B: di chúc cho Tý không hiệu lực → chia theo pháp luật → Sỹ thế vị; chết cùng thời điểm → Sỹ thế vị → đúng. C: di chúc cho Na không hiệu lực → chia theo pháp luật cho Na (đã chết, nếu có con thì con Na thế vị) và Tý (còn sống) → Sỹ không được hưởng.",
+  "w": [
+   "Đúng nhưng chưa đủ.",
+   "Đúng nhưng chưa đủ.",
+   "Sai: Tý còn sống nên Tý hưởng, Sỹ không thế vị.",
+   "Đúng.",
+   "Sai: C sai."
+  ],
+  "k": "Thế vị chỉ xảy ra khi cha/mẹ của cháu chết trước hoặc cùng thời điểm.",
+  "law": "Điều 643, 652 BLDS 2015.",
+  "ref": [
+   [
+    "TK",
+    39
+   ],
+   [
+    "TK",
+    40
+   ]
+  ]
+ },
+ {
+  "id": "D56",
+  "ch": 3,
+  "tp": "Thừa kế không phụ thuộc nội dung di chúc",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Vợ chồng ông Hòa và bà Năm có con là Sửu (17 tuổi) và Dần (24 tuổi); biết rằng Sửu và Dần đều có khả năng lao động. Nếu ông Hòa lập di chúc chỉ cho dì ruột của mình (là bà Anh) toàn bộ di sản và còn nói rõ không cho Sửu và Dần. Vậy những ai được chia di sản, nếu có tranh chấp?",
+  "o": [
+   "Năm, Sửu và Anh",
+   "Năm, Sửu, Dần và Anh",
+   "Năm và Anh",
+   "Năm, Sửu, Dần"
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Bà Năm (vợ) và Sửu (con chưa thành niên) thuộc Điều 644 → vẫn được 2/3 suất. Dần đã thành niên, có khả năng lao động → bị truất quyền hợp pháp. Bà Anh hưởng phần còn lại theo di chúc.",
+  "w": [
+   "Đúng.",
+   "Sai: Dần không thuộc Điều 644.",
+   "Sai: bỏ sót Sửu.",
+   "Sai: bà Anh vẫn hưởng theo di chúc; Dần không được."
+  ],
+  "k": "Truất quyền thừa kế không áp dụng được với người thuộc Điều 644.",
+  "law": "Điều 626, 644 BLDS 2015.",
+  "ref": [
+   [
+    "TK",
+    55
+   ],
+   [
+    "TK",
+    57
+   ]
+  ]
+ },
+ {
+  "id": "D57",
+  "ch": 3,
+  "tp": "Thừa kế không phụ thuộc nội dung di chúc",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Bà Hậu có con là Hà (15 tuổi), Tú (17 tuổi) và Mơ (22 tuổi). Biết rằng, cả ba người con đều có khả năng lao động bình thường. Bà Hậu lập di chúc cho Hà 20 triệu, Tú 30 triệu và Mơ 85 triệu. Nếu có tranh chấp thì Mơ được chia lại là:",
+  "o": [
+   "85 triệu",
+   "80 triệu",
+   "75 triệu",
+   "70 triệu",
+   "A, B, C và D sai"
+  ],
+  "a": 2,
+  "st": "v",
+  "s": [
+   "Di sản = 20 + 30 + 85 = 135 triệu.",
+   "Suất pháp luật giả định: 135 : 3 = 45 triệu (đề không nhắc chồng, cha mẹ bà Hậu). Phần bắt buộc của con chưa thành niên: 2/3 × 45 = 30 triệu.",
+   "Tú đã được 30 → đủ. Hà mới được 20 → thiếu 10 triệu.",
+   "Tú phải giữ đủ 30 triệu tối thiểu, nên 10 triệu bù cho Hà trích từ Mơ → Mơ còn 75 triệu."
+  ],
+  "e": "Hà, Tú dưới 18 tuổi → được bảo vệ phần tối thiểu. Mơ thành niên, có khả năng lao động → không thuộc Điều 644 nên là người phải trích bù.",
+  "w": [
+   "Sai: chưa trích bù cho Hà.",
+   "Sai.",
+   "Đúng.",
+   "Sai: trích cả từ phần tối thiểu của Tú là không đúng.",
+   "Sai."
+  ],
+  "k": "Khi trích bù, không được làm giảm phần tối thiểu của người thừa kế bắt buộc khác.",
+  "law": "Điều 644 BLDS 2015.",
+  "ref": [
+   [
+    "TK",
+    59
+   ],
+   [
+    "TK",
+    69
+   ]
+  ]
+ },
+ {
+  "id": "D58",
+  "ch": 3,
+  "tp": "Hình thức di chúc",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Ông Thành có ba người con Tân, Tấn và Tần nhưng lập di chúc chia đều 180 triệu cho Tân, Tấn. Tần có vợ là Ngân và hai người con là Hảo và Nhựt. Người nào sau đây không có quyền làm chứng cho việc ông Thành lập di chúc?",
+  "o": [
+   "Tân, Tấn, Tần, Hảo, Nhựt và Ngân",
+   "Tân, Tấn, Tần, Hảo, Nhựt",
+   "Hảo, Nhựt và Ngân",
+   "A, B, C đều sai",
+   "A, B, C đều đúng"
+  ],
+  "a": 1,
+  "st": "r",
+  "nt": "Đề tham khảo không có đáp án. Tân, Tấn, Tần chắc chắn không được làm chứng. Hảo, Nhựt là cháu nội – người thừa kế theo pháp luật ở hàng thứ hai (và có thể thế vị) nên thường được xếp vào nhóm không được làm chứng. Ngân (con dâu) không phải người thừa kế.",
+  "e": "Điều 632: người thừa kế theo di chúc hoặc theo pháp luật của người lập di chúc không được làm chứng. Tân, Tấn (theo di chúc), Tần (hàng 1), Hảo, Nhựt (hàng 2) đều là người thừa kế theo pháp luật. Ngân là con dâu, không thuộc hàng thừa kế nào.",
+  "w": [
+   "Sai: Ngân không phải người thừa kế.",
+   "Đúng.",
+   "Sai: thiếu Tân, Tấn, Tần; thừa Ngân.",
+   "Sai.",
+   "Sai."
+  ],
+  "k": "Con dâu, con rể không thuộc hàng thừa kế nào.",
+  "law": "Điều 632, 651 BLDS 2015.",
+  "ref": [
+   [
+    "TK",
+    29
+   ],
+   [
+    "TK",
+    54
+   ]
+  ]
+ },
+ {
+  "id": "D59",
+  "ch": 3,
+  "tp": "Quy định chung về thừa kế",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Ông Trần Lâm lập di chúc ngày 1.1.2000. Trong di chúc ông Lâm nêu rõ việc chia thừa kế chỉ được thực hiện sớm nhất sau ba năm ông chết. Ngày 1.9.2001 ông Lâm chết. Ngày 1.3.2010 những người thừa kế tiến hành chia di sản. Trong trường hợp do có nhiều bất đồng trong việc chia thừa kế nên ngày 7.1.2014 những người thừa kế nộp đơn yêu cầu thì Tòa có được giải quyết không?",
+  "o": [
+   "Có, vì đây là tranh chấp liên quan đến pháp luật nên Tòa phải giải quyết",
+   "Có, vì thời hiệu chia thừa kế trong tình huống này vẫn còn",
+   "Không, vì đã hết thời hiệu để yêu cầu thì Tòa giải quyết chia thừa kế",
+   "A, B đúng",
+   "A, B, và C đều sai"
+  ],
+  "a": 2,
+  "st": "old",
+  "nt": "ĐÁP ÁN THEO LUẬT CŨ. Đề tham khảo soạn theo BLDS 2005 (thời hiệu khởi kiện về thừa kế 10 năm kể từ thời điểm mở thừa kế). Theo BLDS 2015 (Điều 623), thời hiệu chia di sản là 30 năm với bất động sản và 10 năm với động sản; nếu di sản là bất động sản thì Tòa vẫn giải quyết.",
+  "s": [
+   "Thời điểm mở thừa kế: 1/9/2001.",
+   "Theo BLDS 2005: thời hiệu 10 năm → hết ngày 1/9/2011.",
+   "Nộp đơn 7/1/2014 → đã hết thời hiệu → Tòa không giải quyết.",
+   "Điều kiện “chia sớm nhất sau 3 năm” trong di chúc không làm thay đổi thời điểm bắt đầu tính thời hiệu."
+  ],
+  "e": "Thời hiệu tính từ thời điểm mở thừa kế, không tính từ ngày di chúc cho phép chia.",
+  "w": [
+   "Sai: Tòa chỉ thụ lý yêu cầu chia di sản khi còn thời hiệu.",
+   "Sai theo BLDS 2005.",
+   "Đúng theo BLDS 2005.",
+   "Sai.",
+   "Sai."
+  ],
+  "k": "BLDS 2015: 30 năm (BĐS), 10 năm (động sản) kể từ thời điểm mở thừa kế.",
+  "law": "Điều 645 BLDS 2005; Điều 623 BLDS 2015.",
+  "ref": [
+   [
+    "TK",
+    24
+   ]
+  ],
+  "cur": "Theo Điều 623 BLDS 2015: 30 năm đối với bất động sản, 10 năm đối với động sản."
+ },
+ {
+  "id": "D60",
+  "ch": 3,
+  "tp": "Thừa kế theo di chúc",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Ông A có con là B và C; C có con là D và F. Ông A có hai người em ruột là X và Y. X có 270 triệu nhưng lập di chúc cho Y 150 triệu. Nếu X chết trước, A chết sau thì phương án chia di sản sẽ là:",
+  "o": [
+   "270 triệu chia đều cho B, C và Y",
+   "Y: 210 triệu; B và C mỗi người được 30 triệu",
+   "Y: 150 triệu; B và C mỗi người 60 triệu",
+   "A, B và C sai"
+  ],
+  "a": 1,
+  "st": "v",
+  "s": [
+   "Y nhận 150 triệu theo di chúc.",
+   "120 triệu còn lại chia theo pháp luật. X không có hàng 1 (đề không nhắc) → hàng 2: anh chị em ruột A và Y → 60 triệu/người.",
+   "Y: 150 + 60 = 210 triệu.",
+   "A chết sau X nên đã hưởng 60 triệu → chuyển cho hàng 1 của A là B và C → mỗi người 30 triệu."
+  ],
+  "e": "A chết sau X nên không phải thế vị mà là thừa kế chuyển tiếp: phần của A chia cho con của A.",
+  "w": [
+   "Sai.",
+   "Đúng.",
+   "Sai: cháu không thế vị trong hàng 2 theo kiểu này; phần của A chỉ 60 triệu.",
+   "Sai."
+  ],
+  "k": "Hàng 2: ông bà, anh chị em ruột, cháu ruột (gọi người chết là ông bà).",
+  "law": "Điều 651 BLDS 2015.",
+  "ref": [
+   [
+    "TK",
+    29
+   ],
+   [
+    "TK",
+    38
+   ]
+  ]
+ },
+ {
+  "id": "D61",
+  "ch": 3,
+  "tp": "Khái niệm, đối tượng điều chỉnh của luật dân sự",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo pháp luật dân sự Việt Nam, đâu không phải là quan hệ tài sản thuộc đối tượng điều chỉnh của ngành luật dân sự:",
+  "o": [
+   "Bà Bình cho anh Minh thuê xưởng để thực hiện sản xuất kinh doanh",
+   "Bà Bình có lập di chúc để lại thừa kế cho anh An một căn nhà 200m2",
+   "Bà Bình có lập hợp đồng tặng cho con trai là anh Kiệt một chiếc xe gắn máy",
+   "Bà Bình đến Uỷ ban Nhân dân để yêu cầu cấp giấy chứng nhận quyền sử dụng đất"
+  ],
+  "a": 3,
+  "st": "v",
+  "e": "Yêu cầu UBND cấp giấy chứng nhận là quan hệ hành chính (quyền lực – phục tùng), không phải quan hệ dân sự bình đẳng.",
+  "w": [
+   "Quan hệ dân sự (thuê tài sản).",
+   "Quan hệ dân sự (thừa kế).",
+   "Quan hệ dân sự (tặng cho).",
+   "Đúng: quan hệ hành chính."
+  ],
+  "k": "Quan hệ dân sự: chủ thể bình đẳng, tự nguyện.",
+  "law": "Điều 1, 3 BLDS 2015.",
+  "ref": [
+   [
+    "DS1",
+    8
+   ],
+   [
+    "DS1",
+    12
+   ]
+  ]
+ },
+ {
+  "id": "D62",
+  "ch": 3,
+  "tp": "Năng lực chủ thể của cá nhân",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Nhận định nào sau đây đúng khi nói về người chưa thành niên?",
+  "o": [
+   "Người chưa thành niên là người không có năng lực hành vi dân sự một cách đầy đủ",
+   "Người chưa thành niên là người không có năng lực pháp luật dân sự một cách đầy đủ",
+   "Người chưa thành niên không được thực hiện giao dịch phục vụ nhu cầu thiết yếu.",
+   "Người chưa thành niên dưới 6 tuổi có thể được tự mình xác lập giao dịch dân sự."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Người chưa thành niên có NLHVDS chưa đầy đủ; NLPLDS thì đầy đủ như mọi người.",
+  "w": [
+   "Đúng.",
+   "Sai: NLPLDS như nhau với mọi cá nhân.",
+   "Sai: từ đủ 6 tuổi được tự giao dịch phục vụ nhu cầu sinh hoạt hằng ngày.",
+   "Sai: dưới 6 tuổi giao dịch do người đại diện thực hiện."
+  ],
+  "k": "Chưa thành niên: thiếu NLHVDS, không thiếu NLPLDS.",
+  "law": "Điều 16, 21 BLDS 2015.",
+  "ref": [
+   [
+    "DS1",
+    21
+   ],
+   [
+    "DS1",
+    22
+   ]
+  ]
+ },
+ {
+  "id": "D63",
+  "ch": 3,
+  "tp": "Năng lực chủ thể của cá nhân",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo pháp luật dân sự, nhận định nào là ĐÚNG khi nói về năng lực chủ thể của cá nhân?",
+  "o": [
+   "Người bị bệnh tâm thần là người mất năng lực hành vi dân sự",
+   "Người bị bệnh tâm thần là người hạn chế năng lực hành vi dân sự",
+   "Người mất năng lực hành vi dân sự là người bị bệnh tâm thần",
+   "Người hạn chế năng lực hành vi dân sự là người bị bệnh tâm thần"
+  ],
+  "a": 2,
+  "st": "r",
+  "nt": "Câu trên slide 252, không có đáp án. Phương án C là gần đúng nhất theo Điều 22 (mất NLHVDS là người do bệnh tâm thần hoặc bệnh khác mà không thể nhận thức, làm chủ hành vi); câu này đề cao chiều “mất NLHVDS → có bệnh”, còn chiều ngược lại (có bệnh → mất NLHVDS) là sai.",
+  "e": "Không phải ai bị bệnh tâm thần cũng mất NLHVDS: phải không thể nhận thức, làm chủ hành vi VÀ có quyết định của Tòa án. Ngược lại, người mất NLHVDS là người do bệnh tâm thần (hoặc bệnh khác) dẫn đến không thể nhận thức.",
+  "w": [
+   "Sai: thiếu điều kiện “không thể nhận thức” và quyết định của Tòa.",
+   "Sai: hạn chế NLHVDS liên quan nghiện ma túy, phá tán tài sản.",
+   "Đúng nhất: mất NLHVDS phát sinh từ bệnh tâm thần/bệnh khác.",
+   "Sai: nhầm với Điều 22."
+  ],
+  "k": "Mất NLHVDS (Điều 22) ↔ bệnh tâm thần/bệnh khác; Hạn chế (Điều 24) ↔ nghiện, phá tán tài sản.",
+  "law": "Điều 22, 24 BLDS 2015.",
+  "ref": [
+   [
+    "DS1",
+    24
+   ],
+   [
+    "DS1",
+    26
+   ]
+  ]
+ },
+ {
+  "id": "D64",
+  "ch": 3,
+  "tp": "Năng lực chủ thể của cá nhân",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo pháp luật dân sự, năng lực pháp luật dân sự của cá nhân",
+  "o": [
+   "chỉ có thể bị hạn chế bởi văn bản pháp luật.",
+   "không bị hạn chế trong mọi trường hợp.",
+   "là số lượng các quyền và nghĩa vụ dân sự.",
+   "chỉ được quy định trong văn bản pháp luật."
+  ],
+  "a": 3,
+  "st": "v",
+  "nt": "Câu trên slide 252 không kèm đáp án; đáp án nhất quán với câu 18 đề HK211 Ca 3.",
+  "e": "NLPLDS do Nhà nước ghi nhận trong pháp luật. Nó chỉ bị hạn chế bởi BLDS hoặc luật khác (không phải mọi văn bản pháp luật) – Điều 18.",
+  "w": [
+   "Sai: chỉ “luật” mới được hạn chế, không phải mọi văn bản pháp luật.",
+   "Sai: có thể bị hạn chế theo luật.",
+   "Sai: NLPLDS là “khả năng” có quyền, nghĩa vụ, không phải số lượng.",
+   "Đúng."
+  ],
+  "k": "NLPLDS là KHẢ NĂNG có quyền và nghĩa vụ dân sự.",
+  "law": "Điều 16, 18 BLDS 2015.",
+  "ref": [
+   [
+    "DS1",
+    17
+   ],
+   [
+    "DS1",
+    18
+   ]
+  ]
+ },
+ {
+  "id": "D65",
+  "ch": 3,
+  "tp": "Năng lực chủ thể của cá nhân",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo quy định của Bộ luật Dân sự 2015, người từ đủ 16 tuổi là",
+  "o": [
+   "người có năng lực hành vi dân sự chưa đầy đủ",
+   "người không có năng lực hành vi dân sự",
+   "người hạn chế năng lực hành vi dân sự",
+   "người có năng lực pháp luật dân sự chưa đầy đủ"
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Người 16 tuổi là người chưa thành niên (từ đủ 15 đến chưa đủ 18) → NLHVDS chưa đầy đủ.",
+  "w": [
+   "Đúng.",
+   "Sai.",
+   "Sai: “hạn chế NLHVDS” là khái niệm riêng của Điều 24.",
+   "Sai: NLPLDS luôn đầy đủ."
+  ],
+  "k": "Phân biệt “chưa đầy đủ” (do tuổi) với “hạn chế” (do Tòa án tuyên bố).",
+  "law": "Điều 21 BLDS 2015.",
+  "ref": [
+   [
+    "DS1",
+    21
+   ],
+   [
+    "DS1",
+    22
+   ]
+  ]
+ },
+ {
+  "id": "D66",
+  "ch": 3,
+  "tp": "Năng lực chủ thể của cá nhân",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Nhận định nào sau đây đúng khi đề cập đến người thành niên?",
+  "o": [
+   "Người thành niên là người từ 18 tuổi trở lên",
+   "Người thành niên là chủ thể quan hệ pháp luật dân sự",
+   "Người thành niên luôn là người có năng lực hành vi dân sự đầy đủ",
+   "Người thành niên luôn hoàn thiện về ý chí và tâm lý"
+  ],
+  "a": 1,
+  "st": "v",
+  "nt": "Nhất quán với câu 20 đề HK211 Ca 3: luật dùng “từ ĐỦ 18 tuổi”, nên phương án thiếu chữ “đủ” không được chọn.",
+  "e": "Mọi cá nhân đều là chủ thể quan hệ pháp luật dân sự. Các phương án khác thiếu chữ “đủ” hoặc dùng từ tuyệt đối “luôn”.",
+  "w": [
+   "Sai theo cách ra đề: thiếu “đủ”.",
+   "Đúng.",
+   "Sai: có ngoại lệ Điều 22, 23, 24.",
+   "Sai: không phải tiêu chí pháp lý."
+  ],
+  "k": "Cẩn thận với từ “luôn”, “mọi”, “chỉ” trong nhận định.",
+  "law": "Điều 20 BLDS 2015.",
+  "ref": [
+   [
+    "DS1",
+    21
+   ]
+  ]
+ },
+ {
+  "id": "D67",
+  "ch": 3,
+  "tp": "Năng lực chủ thể của cá nhân",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo Bộ luật Dân sự năm 2015, người hạn chế năng lực hành vi dân sự là",
+  "o": [
+   "người nghiện ma tuý, nghiện các chất kích thích khác",
+   "người không thể nhận thức, làm chủ được hành vi",
+   "người bị bệnh tâm thần hoặc bệnh khác tương tự",
+   "người chưa thành niên nghiện cờ bạc, nghiện ma tuý"
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Điều 24: người nghiện ma túy, chất kích thích khác dẫn đến phá tán tài sản gia đình, được Tòa án tuyên bố.",
+  "w": [
+   "Đúng.",
+   "Sai: đó là mất NLHVDS.",
+   "Sai: liên quan mất NLHVDS.",
+   "Sai: người chưa thành niên vốn đã có NLHVDS chưa đầy đủ; cờ bạc không phải căn cứ."
+  ],
+  "k": "Hạn chế NLHVDS chỉ đặt ra với người thành niên.",
+  "law": "Điều 24 BLDS 2015.",
+  "ref": [
+   [
+    "DS1",
+    26
+   ]
+  ]
+ },
+ {
+  "id": "D68",
+  "ch": 3,
+  "tp": "Pháp nhân",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo Bộ luật Dân sự năm 2015, một trong những điều kiện của pháp nhân là",
+  "o": [
+   "tổ chức phi chính phủ",
+   "có tài sản độc lập",
+   "tổ chức kinh tế",
+   "có nhận thức"
+  ],
+  "a": 1,
+  "st": "v",
+  "e": "Điều 74: pháp nhân phải có tài sản độc lập với cá nhân, pháp nhân khác và tự chịu trách nhiệm bằng tài sản của mình.",
+  "w": [
+   "Sai.",
+   "Đúng.",
+   "Sai: pháp nhân có thể là cơ quan nhà nước, tổ chức xã hội…",
+   "Sai: tiêu chí của cá nhân."
+  ],
+  "k": "4 điều kiện pháp nhân (Điều 74).",
+  "law": "Điều 74 BLDS 2015.",
+  "ref": [
+   [
+    "DS1",
+    27
+   ]
+  ]
+ },
+ {
+  "id": "D69",
+  "ch": 3,
+  "tp": "Pháp nhân",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Tổ chức nào sau đây là pháp nhân phi thương mại?",
+  "o": [
+   "Doanh nghiệp tư nhân.",
+   "Doanh nghiệp xã hội.",
+   "Công ty hợp danh.",
+   "Công ty cổ phần."
+  ],
+  "a": 1,
+  "st": "v",
+  "e": "Khoản 2 Điều 76 BLDS 2015 liệt kê doanh nghiệp xã hội trong nhóm pháp nhân phi thương mại (slide Chương 3 trang 37).",
+  "w": [
+   "Sai: không phải pháp nhân.",
+   "Đúng: theo Điều 76.",
+   "Sai: pháp nhân thương mại.",
+   "Sai: pháp nhân thương mại."
+  ],
+  "k": "Pháp nhân phi thương mại: không lấy lợi nhuận làm mục tiêu chính, lợi nhuận (nếu có) không chia cho thành viên.",
+  "law": "Điều 75, 76 BLDS 2015.",
+  "ref": [
+   [
+    "DS1",
+    36
+   ],
+   [
+    "DS1",
+    37
+   ]
+  ]
+ },
+ {
+  "id": "D70",
+  "ch": 3,
+  "tp": "Năng lực chủ thể của cá nhân",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo Bộ luật Dân sự 2015, năng lực hành vi dân sự của cá nhân là",
+  "o": [
+   "không thể bị hạn chế",
+   "không giống nhau",
+   "có từ khi cá nhân sinh ra",
+   "chấm dứt khi cá nhân chết"
+  ],
+  "a": 1,
+  "st": "v",
+  "e": "NLHVDS phụ thuộc độ tuổi, khả năng nhận thức → khác nhau giữa các cá nhân.",
+  "w": [
+   "Sai: có thể bị hạn chế (Điều 24).",
+   "Đúng.",
+   "Sai: đặc điểm của NLPLDS.",
+   "Bẫy: “chấm dứt khi chết” là quy định về NLPLDS (Điều 16)."
+  ],
+  "k": "NLPLDS: có từ khi sinh, hết khi chết, như nhau. NLHVDS: theo tuổi, nhận thức, khác nhau.",
+  "law": "Điều 16, 19 BLDS 2015.",
+  "ref": [
+   [
+    "DS1",
+    19
+   ],
+   [
+    "DS1",
+    20
+   ]
+  ]
+ },
+ {
+  "id": "D71",
+  "ch": 3,
+  "tp": "Năng lực chủ thể của cá nhân",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo Bộ luật Dân sự năm 2015, năng lực pháp luật dân sự của cá nhân là",
+  "o": [
+   "khả năng của cá nhân bằng hành vi xác lập nghĩa vụ dân sự.",
+   "số lượng các quyền và nghĩa vụ dân sự mà cá nhân có.",
+   "khả năng cá nhân có các quyền và nghĩa vụ dân sự.",
+   "bao gồm mọi quyền lợi mà cá nhân được hưởng."
+  ],
+  "a": 2,
+  "st": "v",
+  "e": "Khoản 1 Điều 16: NLPLDS của cá nhân là khả năng của cá nhân có quyền dân sự và nghĩa vụ dân sự.",
+  "w": [
+   "Sai: đó là NLHVDS.",
+   "Sai: không phải số lượng.",
+   "Đúng.",
+   "Sai."
+  ],
+  "k": "NLPLDS = khả năng CÓ quyền, nghĩa vụ; NLHVDS = khả năng BẰNG HÀNH VI xác lập, thực hiện.",
+  "law": "Điều 16, 19 BLDS 2015.",
+  "ref": [
+   [
+    "DS1",
+    17
+   ],
+   [
+    "DS1",
+    19
+   ]
+  ]
+ },
+ {
+  "id": "D72",
+  "ch": 3,
+  "tp": "Năng lực chủ thể của cá nhân",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo pháp luật dân sự Việt Nam, trong năng lực chủ thể của cá nhân:",
+  "o": [
+   "Người mất năng lực hành vi dân sự không được quyền xác lập, thực hiện mọi giao dịch dân sự.",
+   "Người mất năng lực hành vi dân sự là người không thể nhận thức, không làm chủ hành vi.",
+   "Người bị tuyên bố hạn chế năng lực hành vi dân sự thì không có năng lực pháp luật dân sự.",
+   "Người chưa thành niên được quyền tự do giao kết, thực hiện tất cả các giao dịch dân sự."
+  ],
+  "a": 1,
+  "st": "v",
+  "e": "Điều 22: người do bệnh tâm thần hoặc bệnh khác mà không thể nhận thức, làm chủ hành vi thì Tòa án ra quyết định tuyên bố mất NLHVDS.",
+  "w": [
+   "Sai: giao dịch được thực hiện thông qua người đại diện.",
+   "Đúng.",
+   "Sai: NLPLDS không bị ảnh hưởng.",
+   "Sai."
+  ],
+  "k": "Mất NLHVDS: giao dịch do người đại diện theo pháp luật xác lập, thực hiện.",
+  "law": "Điều 22 BLDS 2015.",
+  "ref": [
+   [
+    "DS1",
+    24
+   ]
+  ]
+ },
+ {
+  "id": "D73",
+  "ch": 3,
+  "tp": "Năng lực chủ thể của cá nhân",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo pháp luật dân sự Việt Nam, người từ đủ 15 tuổi đến chưa đủ 18 tuổi:",
+  "o": [
+   "không thể tự mình chuyển nhượng nhà ở do mình đứng tên hợp pháp",
+   "có quyền tự mình chuyển nhượng xe máy do mình đứng tên hợp pháp",
+   "có quyền tự mình xác lập, thực hiện mọi giao dịch dân sự",
+   "khi xác lập, thực hiện giao dịch dân sự phải được cha, mẹ đồng ý"
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Khoản 4 Điều 21: người từ đủ 15 đến chưa đủ 18 tuổi tự mình xác lập, thực hiện giao dịch, trừ giao dịch liên quan đến bất động sản, động sản phải đăng ký… phải được người đại diện theo pháp luật đồng ý. Nhà ở là bất động sản.",
+  "w": [
+   "Đúng.",
+   "Sai: xe máy là động sản phải đăng ký.",
+   "Sai: có ngoại lệ.",
+   "Sai: chỉ một số giao dịch mới cần đồng ý."
+  ],
+  "k": "15–<18 tuổi: cần đồng ý với giao dịch BĐS, động sản phải đăng ký.",
+  "law": "Khoản 4 Điều 21 BLDS 2015.",
+  "ref": [
+   [
+    "DS1",
+    22
+   ]
+  ]
+ },
+ {
+  "id": "D74",
+  "ch": 3,
+  "tp": "Năng lực chủ thể của cá nhân",
+  "ty": "tf",
+  "d": 1,
+  "q": "Nhận định: Trẻ em dưới 6 tuổi và người từ đủ 18 tuổi có năng lực hành vi dân sự như nhau.",
+  "o": [
+   "Đúng",
+   "Sai"
+  ],
+  "a": 1,
+  "st": "v",
+  "e": "Dưới 6 tuổi: không có NLHVDS (giao dịch do người đại diện thực hiện). Từ đủ 18 tuổi: NLHVDS đầy đủ (trừ ngoại lệ). Họ chỉ như nhau về NLPLDS.",
+  "w": [
+   "Sai.",
+   "Đúng."
+  ],
+  "k": "NLHVDS khác nhau theo độ tuổi.",
+  "law": "Điều 20, 21 BLDS 2015.",
+  "ref": [
+   [
+    "DS1",
+    21
+   ],
+   [
+    "DS1",
+    22
+   ]
+  ]
+ },
+ {
+  "id": "D75",
+  "ch": 3,
+  "tp": "Năng lực chủ thể của cá nhân",
+  "ty": "tf",
+  "d": 1,
+  "q": "Nhận định: Người thành niên là người có năng lực hành vi dân sự đầy đủ.",
+  "o": [
+   "Đúng",
+   "Sai"
+  ],
+  "a": 1,
+  "st": "v",
+  "e": "Người thành niên có NLHVDS đầy đủ, TRỪ người mất NLHVDS, người khó khăn trong nhận thức, làm chủ hành vi và người hạn chế NLHVDS (khoản 2 Điều 20).",
+  "w": [
+   "Sai: bỏ qua ngoại lệ.",
+   "Đúng."
+  ],
+  "k": "Thành niên chưa chắc có NLHVDS đầy đủ.",
+  "law": "Điều 20 BLDS 2015.",
+  "ref": [
+   [
+    "DS1",
+    21
+   ]
+  ]
+ },
+ {
+  "id": "D76",
+  "ch": 3,
+  "tp": "Năng lực chủ thể của cá nhân",
+  "ty": "tf",
+  "d": 1,
+  "q": "Nhận định: Người thành niên là người từ 18 tuổi trở lên.",
+  "o": [
+   "Đúng",
+   "Sai"
+  ],
+  "a": 1,
+  "st": "v",
+  "nt": "Theo cách đặt vấn đề của slide: luật dùng “từ đủ 18 tuổi trở lên”.",
+  "e": "Khoản 1 Điều 20: người thành niên là người từ ĐỦ 18 tuổi trở lên. Người “18 tuổi” chưa đủ ngày sinh vẫn là người chưa thành niên.",
+  "w": [
+   "Sai: thiếu “đủ”.",
+   "Đúng."
+  ],
+  "k": "Tuổi trong BLDS luôn tính “đủ”.",
+  "law": "Điều 20 BLDS 2015.",
+  "ref": [
+   [
+    "DS1",
+    21
+   ]
+  ]
+ },
+ {
+  "id": "D77",
+  "ch": 3,
+  "tp": "Năng lực chủ thể của cá nhân",
+  "ty": "tf",
+  "d": 1,
+  "q": "Nhận định: Người mù, câm hoặc điếc thì bị khó khăn trong nhận thức, làm chủ hành vi dân sự.",
+  "o": [
+   "Đúng",
+   "Sai"
+  ],
+  "a": 1,
+  "st": "v",
+  "e": "Khiếm khuyết thể chất không đồng nghĩa với khó khăn trong nhận thức. Chỉ khi người thành niên không đủ khả năng nhận thức, làm chủ hành vi (chưa đến mức mất NLHVDS) và có quyết định của Tòa án thì mới là người có khó khăn trong nhận thức, làm chủ hành vi (Điều 23).",
+  "w": [
+   "Sai.",
+   "Đúng."
+  ],
+  "k": "Mọi tình trạng NLHVDS đặc biệt đều cần quyết định của Tòa án.",
+  "law": "Điều 23 BLDS 2015.",
+  "ref": [
+   [
+    "DS1",
+    25
+   ]
+  ]
+ },
+ {
+  "id": "D78",
+  "ch": 3,
+  "tp": "Pháp nhân",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo Bộ luật Dân sự năm 2015, năng lực hành vi dân sự của các pháp nhân được thực hiện bởi chủ thể nào?",
+  "o": [
+   "Thông qua người đại diện hợp pháp của pháp nhân",
+   "Do chính pháp nhân tự thực hiện",
+   "Do chính người quản lý thực hiện",
+   "Pháp nhân không tồn tại năng lực hành vi dân sự"
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: NLHVDS của pháp nhân là khả năng pháp nhân thông qua người đại diện theo pháp luật xác lập, thực hiện quyền, nghĩa vụ dân sự.",
+  "w": [
+   "Đúng.",
+   "Sai: pháp nhân là tổ chức, phải hành động qua người đại diện.",
+   "Sai: chỉ người đại diện (theo pháp luật hoặc ủy quyền).",
+   "Sai."
+  ],
+  "k": "Pháp nhân hành động qua người đại diện.",
+  "law": "Điều 85, 86 BLDS 2015.",
+  "ref": [
+   [
+    "DS1",
+    32
+   ],
+   [
+    "DS1",
+    34
+   ]
+  ]
+ },
+ {
+  "id": "D79",
+  "ch": 3,
+  "tp": "Xác định di sản",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Ông A có ba người con là B, C, D đều là thành niên. Ông A chết, những người thân thích, bạn bè của người chết và các con ông A đến chia buồn, phúng số tiền 200 triệu đồng. Sau đám tang D yêu cầu chia số tiền trên vì cho rằng đó là di sản thừa kế, B không đồng ý, tranh chấp xảy ra. Vậy tiền phúng đám ma có phải là di sản thừa kế hay không?",
+  "st": "v",
+  "nt": "Slide Chương 3 P2 tr. 65 lưu ý riêng về “phúng điếu” khi xác định di sản.",
+  "e": "Mấu chốt: di sản chỉ gồm tài sản thuộc người chết vào thời điểm mở thừa kế.",
+  "k": "Di sản = tài sản riêng + phần tài sản trong tài sản chung của người chết.",
+  "law": "Điều 612 BLDS 2015.",
+  "ref": [
+   [
+    "TK",
+    7
+   ],
+   [
+    "TK",
+    65
+   ]
+  ],
+  "o": [
+   "Không phải di sản thừa kế, vì đây là tài sản phát sinh sau khi ông A chết do người khác tặng cho để lo tang lễ, không thuộc tài sản của ông A tại thời điểm mở thừa kế.",
+   "Là di sản thừa kế, vì tiền phúng điếu được tính chung vào khối tài sản của ông A để chia cho các con.",
+   "Là di sản thừa kế, nhưng chỉ phần còn dư sau khi trừ chi phí mai táng mới được chia theo pháp luật thừa kế.",
+   "Không xác định được vì pháp luật không có quy định về tiền phúng điếu."
+  ],
+  "a": 0,
+  "w": [
+   "Đúng. Theo Điều 612 BLDS 2015, di sản là tài sản thuộc về người chết tại thời điểm mở thừa kế. Tiền phúng điếu phát sinh sau khi ông A chết, do người khác tặng cho gia đình để lo tang lễ, không phải tài sản của ông A nên không phải di sản thừa kế.",
+   "Sai. Tiền phúng điếu không thuộc tài sản của người chết tại thời điểm mở thừa kế (phát sinh sau khi chết) nên không phải di sản, dù sau đó có dùng cho chi phí mai táng hay không.",
+   "Sai. Ngay cả phần còn dư sau mai táng cũng không phải di sản thừa kế, vì bản chất tiền phúng điếu từ đầu đã không thuộc tài sản của người chết; phần dư do gia đình tự thỏa thuận, không chia theo quy tắc thừa kế.",
+   "Sai. Điều 612 BLDS 2015 đã xác định rõ di sản là tài sản của người chết tại thời điểm mở thừa kế, đủ căn cứ để xác định tiền phúng điếu không phải di sản."
+  ]
+ },
+ {
+  "id": "D80",
+  "ch": 3,
+  "tp": "Quy định chung về thừa kế",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo quy định của Bộ luật Dân sự năm 2015, việc từ chối nhận di sản thừa kế phải được thực hiện",
+  "o": [
+   "Ngay tại thời điểm mở thừa kế",
+   "Sau 01 năm kể từ ngày mở thừa kế",
+   "Sau 06 tháng kể từ thời điểm mở thừa kế",
+   "Trước thời điểm phân chia di sản thừa kế"
+  ],
+  "a": 3,
+  "st": "v",
+  "e": "Khoản 2, 3 Điều 620: việc từ chối nhận di sản phải lập thành văn bản và phải được thể hiện trước thời điểm phân chia di sản.",
+  "w": [
+   "Sai.",
+   "Sai.",
+   "Sai: là thời hạn của BLDS cũ.",
+   "Đúng."
+  ],
+  "k": "Từ chối: bằng văn bản, trước khi phân chia, không nhằm trốn tránh nghĩa vụ.",
+  "law": "Điều 620 BLDS 2015.",
+  "ref": [
+   [
+    "TK",
+    20
+   ]
+  ]
+ },
+ {
+  "id": "D81",
+  "ch": 3,
+  "tp": "Xác định di sản",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo quy định Bộ luật Dân sự năm 2015, di sản thừa kế KHÔNG bao gồm:",
+  "o": [
+   "Nghĩa vụ mà người quá cố để lại",
+   "Tiền trúng thưởng xổ số",
+   "Tiền riêng của người quá cố",
+   "Tiền lãi do người quá cố cho vay"
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Điều 612: di sản gồm tài sản riêng và phần tài sản của người chết trong tài sản chung. Nghĩa vụ của người chết được thanh toán từ di sản (Điều 615) nhưng bản thân nghĩa vụ không phải là di sản (quan điểm 3 trên slide).",
+  "w": [
+   "Đúng: nghĩa vụ không phải di sản.",
+   "Sai: tiền trúng thưởng thuộc tài sản của người chết.",
+   "Sai: tài sản riêng là di sản.",
+   "Sai: khoản tiền lãi được hưởng là quyền tài sản – thuộc di sản."
+  ],
+  "k": "Người thừa kế thực hiện nghĩa vụ tài sản trong phạm vi di sản.",
+  "law": "Điều 612, 615 BLDS 2015.",
+  "ref": [
+   [
+    "TK",
+    17
+   ],
+   [
+    "TK",
+    65
+   ]
+  ]
+ },
+ {
+  "id": "D82",
+  "ch": 3,
+  "tp": "Quy định chung về thừa kế",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo quy định của Bộ luật Dân sự năm 2015, thời điểm mở thừa kế là",
+  "o": [
+   "thời điểm phân chia di sản thừa kế",
+   "thời điểm người thừa kế nhận di sản",
+   "thời điểm người có tài sản chết",
+   "thời điểm khai nhận di sản thừa kế"
+  ],
+  "a": 2,
+  "st": "v",
+  "e": "Khoản 1 Điều 611: thời điểm mở thừa kế là thời điểm người có tài sản chết (hoặc ngày được xác định là chết theo quyết định tuyên bố chết của Tòa án).",
+  "w": [
+   "Sai.",
+   "Sai.",
+   "Đúng.",
+   "Sai."
+  ],
+  "k": "Mọi tư cách thừa kế được xét tại thời điểm mở thừa kế.",
+  "law": "Điều 611 BLDS 2015.",
+  "ref": [
+   [
+    "TK",
+    5
+   ]
+  ]
+ },
+ {
+  "id": "D83",
+  "ch": 3,
+  "tp": "Thừa kế theo pháp luật",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Vợ chồng ông X và bà Y có tài sản chung là 600 triệu; có hai người con chung là A và B. Giả sử ông X chết không để lại di chúc thì phần di sản mà bà Y được hưởng là:",
+  "o": [
+   "100 triệu",
+   "150 triệu",
+   "300 triệu",
+   "400 triệu"
+  ],
+  "a": 0,
+  "st": "v",
+  "nt": "Slide 252 có kèm lời giải của giảng viên: mỗi người 100 triệu.",
+  "s": [
+   "Di sản ông X = 1/2 × 600 = 300 triệu.",
+   "Hàng 1: Y, A, B → chia đều 100 triệu.",
+   "Kết quả chia thừa kế không bao gồm 300 triệu là phần tài sản của bà Y."
+  ],
+  "e": "Phần 300 triệu của bà Y trong khối tài sản chung là tài sản của bà, không phải phần “được hưởng” từ di sản.",
+  "w": [
+   "Đúng.",
+   "Sai.",
+   "Sai: là di sản của ông X.",
+   "Sai: cộng nhầm phần tài sản chung của bà Y."
+  ],
+  "k": "Tách bạch phần tài sản chung của vợ/chồng còn sống với phần thừa kế.",
+  "law": "Điều 651 BLDS 2015.",
+  "ref": [
+   [
+    "TK",
+    7
+   ],
+   [
+    "TK",
+    29
+   ]
+  ]
+ },
+ {
+  "id": "D84",
+  "ch": 3,
+  "tp": "Thừa kế theo pháp luật",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Năm 1956 tại Sài Gòn, ông A sống cùng bà B và có 2 người con E, F (đều thành niên), đến năm 1959 ông A tiếp tục ở cùng bà M. Đến năm 1990, ông A sống cùng bà C và có con chung là H (16 tuổi). Tháng 11/2018, bệnh trở nặng nên lúc nguy kịch ông A có lập di chúc miệng (hợp pháp) với nội dung: cho bà C 216 triệu, cho bà B 200 triệu, cho E hưởng 50 triệu, cho F hưởng 50 triệu. Tháng 2/2019 sức khoẻ ông hồi phục nhưng đến tháng 4/2019 thì ông A qua đời. Nếu có tranh chấp, hãy xác định phần di sản mà anh H được hưởng. Biết di sản của ông A để lại là 516 triệu.",
+  "st": "v",
+  "nt": "Ví dụ trên slide giảng viên; lời giải dựa trên slide “Hàng thừa kế thứ 1” (Nghị quyết 02/HĐTP) chụp cùng bộ ảnh.",
+  "e": "Câu kết hợp ba kiến thức: thời hạn hiệu lực di chúc miệng, quan hệ hôn nhân nhiều vợ trước 1977 ở miền Nam, và hàng thừa kế thứ nhất.",
+  "k": "Nhiều vợ: miền Bắc trước 13/01/1960, miền Nam trước 25/3/1977 → các bà vợ đều là hàng thừa kế thứ nhất.",
+  "law": "Điều 629, 651 BLDS 2015; Nghị quyết 02/HĐTP ngày 19/10/1990.",
+  "ref": [
+   [
+    "TK",
+    33
+   ],
+   [
+    "TK",
+    53
+   ]
+  ],
+  "o": [
+   "103,2 triệu đồng (chia đều cho 5 người ở hàng thừa kế thứ nhất: bà B, bà M, E, F và H).",
+   "129 triệu đồng (chia đều cho 4 người: một người vợ hợp pháp cùng ba người con E, F, H).",
+   "86 triệu đồng (chia đều cho 6 người, tính cả bà C là vợ hợp pháp).",
+   "Theo di chúc miệng đã lập, H không được hưởng phần nào vì di chúc không cho H."
+  ],
+  "a": 0,
+  "w": [
+   "Đúng. Di chúc miệng lập 11/2018 nhưng đến 2/2019 ông A còn sống minh mẫn (hơn 3 tháng) nên di chúc miệng mặc nhiên bị hủy bỏ (khoản 2 Điều 629) → chia theo pháp luật. Theo Nghị quyết 02/HĐTP (19/10/1990), tại miền Nam quan hệ nhiều vợ xác lập trước 25/3/1977 vẫn được công nhận nên bà B (1956) và bà M (1959) đều là vợ hợp pháp; bà C (1990) chỉ chung sống, không phải vợ. Hàng thừa kế thứ nhất: bà B, bà M, E, F, H = 5 người → H = 516 : 5 = 103,2 triệu.",
+   "Sai. Bỏ sót bà M — theo Nghị quyết 02/HĐTP, cả bà B (1956) và bà M (1959) đều được công nhận là vợ hợp pháp vì xác lập quan hệ trước 25/3/1977 tại miền Nam, không chỉ một người.",
+   "Sai. Bà C chỉ chung sống với ông A từ năm 1990, sau khi pháp luật đã cấm chế độ đa thê, nên không được công nhận là vợ hợp pháp, không thuộc hàng thừa kế thứ nhất.",
+   "Sai. Di chúc miệng chỉ có hiệu lực nếu người lập di chúc chết trong vòng 3 tháng kể từ ngày lập; ông A còn sống đến tháng 4/2019 (hơn 3 tháng) nên di chúc miệng mặc nhiên bị hủy bỏ, di sản phải chia theo pháp luật chứ không theo di chúc này."
+  ]
+ },
+ {
+  "id": "D85",
+  "ch": 3,
+  "tp": "Thừa kế thế vị",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Ông A có các con C, D, E. Anh C có vợ là H và hai con là cháu X, cháu Y. Năm 2017, anh C chết do tai nạn giao thông. Năm 2018, ông A chết để lại di sản 1,2 tỷ đồng và không có di chúc. Hãy chia thừa kế di sản của A.",
+  "st": "v",
+  "nt": "Ví dụ kèm lời giải trên slide giảng viên (bộ ảnh 252).",
+  "e": "Phần của người chết trước được chia đều cho các con của người đó.",
+  "k": "Con dâu/con rể không thế vị.",
+  "law": "Điều 651, 652 BLDS 2015.",
+  "ref": [
+   [
+    "TK",
+    40
+   ]
+  ],
+  "o": [
+   "D = E = 400 triệu đồng; X = Y = 200 triệu đồng (con dâu H không được hưởng).",
+   "D = E = H = 400 triệu đồng (H được chia ngang hàng với D, E vì là vợ của C).",
+   "D = E = X = Y = 300 triệu đồng (chia đều cho 4 người).",
+   "D = E = 400 triệu đồng; H, X, Y mỗi người 133,3 triệu đồng (chia đều phần của C cho cả vợ và hai con)."
+  ],
+  "a": 0,
+  "w": [
+   "Đúng. Không có di chúc nên chia theo pháp luật; hàng thừa kế thứ nhất của A gồm C, D, E. C chết trước A (2017) nên X, Y thế vị phần của C theo Điều 652 BLDS 2015, còn H (con dâu) không được thế vị. D = E = phần của C = 1,2 tỷ : 3 = 400 triệu; phần của C chia đều cho X, Y = 400 : 2 = 200 triệu mỗi người.",
+   "Sai. H là con dâu, không phải con hay cháu của ông A nên không thuộc diện thừa kế thế vị theo Điều 652 BLDS 2015, dù là vợ của anh C.",
+   "Sai. D và E là con ruột của ông A nên mỗi người được một suất thừa kế trọn vẹn (400 triệu), không chia ngang hàng với X, Y (là thế vị, chỉ hưởng chung phần của cha mình).",
+   "Sai. Thừa kế thế vị chỉ áp dụng cho con của người chết trước (ở đây là X, Y), không áp dụng cho vợ/chồng của người đó (H); phần của C chỉ chia cho X và Y, không chia thêm cho H."
+  ]
+ }
 ]
