@@ -12,7 +12,8 @@ BASE = f'http://127.0.0.1:{PORT}/'
 BANK = json.load(open(os.path.join(SITE, 'bank.json'), encoding='utf-8'))
 QM = {q['id']: q for q in BANK['questions']}
 
-# Dữ liệu tài khoản dựng lại theo đúng trạng thái người dùng báo lỗi: Chương 2 – Ngẫu nhiên, câu 3/18 (câu 3 = P14, tự luận)
+# Dữ liệu tài khoản dựng lại theo đúng trạng thái người dùng báo lỗi: Chương 2 – Ngẫu nhiên, câu 3/18
+# (câu 3 = P14; từ 2026-12-22 P14 đã được chuyển từ tự luận sang trắc nghiệm, xem Test 1 bên dưới)
 RESUME = {"i": 2, "ans": {"P01": 2, "P02": 0}, "ids": ["P01","P02","P14","P13","P10","P09","P05","P15","P12","P17","P16","P08","P03","P06","P11","P07","P04","P18"],
           "src": None, "back": "#chapter-2", "done": {"P01": True, "P02": True}, "exam": None, "mode": "practice", "self": {}, "time": 0,
           "label": "Chương 2 – Ngẫu nhiên", "notes": {}, "order": {}, "start": 1797565072471, "submitted": False}
@@ -112,10 +113,10 @@ def main():
         btn.click()
         page.wait_for_selector('.qtext', timeout=3000)
         check('Chuyển đến trang làm bài, đúng câu 3/18', quiz_head(page) == 'Câu 3/18', quiz_head(page))
-        check('Đúng Chương 2 và đúng câu P14 (tự luận)', page.locator('.qwrap .row .chip').first.inner_text().startswith('Chương 2.') and QM['P14']['q'][:40] in page.locator('.qtext').inner_text())
+        check('Đúng Chương 2 và đúng câu P14 (trắc nghiệm)', page.locator('.qwrap .row .chip').first.inner_text().startswith('Chương 2.') and QM['P14']['q'][:40] in page.locator('.qtext').inner_text())
         check('Không có lỗi hiển thị', no_err_view(page))
-        page.click('#showModel'); page.click('[data-self="1"]')
-        check('Tự luận: xem đáp án mẫu và tự chấm được', page.locator('.model').count() == 1 and page.locator('.pal button.cur.ok').count() == 1)
+        answer_current(page, True)
+        check('Trắc nghiệm: chọn đáp án đúng, hiện phản hồi đúng và đánh dấu đúng trên bảng câu', page.locator('.fb.ok').count() == 1 and page.locator('.pal button.cur.ok').count() == 1)
         page.click('#next')
         check('Câu tiếp theo: 4/18 (P13)', quiz_head(page) == 'Câu 4/18')
         page.click(f'button.op[data-o="{QM["P13"]["a"]}"]')
@@ -299,11 +300,11 @@ def main():
         check('Lỗi tải ngân hàng câu hỏi: có thông báo và nút Thử lại', page.locator('text=Thử lại').count() == 1)
         ctx.close()
 
-        print('Test 10 – Di động 390px: không tràn ngang ở câu tự luận và trang kết quả')
+        print('Test 10 – Di động 390px: không tràn ngang ở trang làm bài')
         ctx, page = new_page(browser, 'guest', local=USER_STATE, viewport=(390, 844))
         ready(page); page.click('#resume'); page.wait_for_selector('.qtext')
         w1 = page.evaluate('document.documentElement.scrollWidth')
-        page.screenshot(path=os.path.join(os.path.dirname(os.path.abspath(__file__)), 'mobile_essay.png'))
+        page.screenshot(path=os.path.join(os.path.dirname(os.path.abspath(__file__)), 'mobile_quiz.png'))
         check('Không tràn ngang (scrollWidth = 390)', w1 <= 390, str(w1))
         ctx.close()
 
