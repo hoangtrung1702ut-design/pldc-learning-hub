@@ -68,7 +68,7 @@ main{max-width:1180px;margin:0 auto;padding:24px max(16px,4vw) 64px}
 .mute{color:var(--mute)}
 .small{font-size:14px}
 .chip{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--sky);color:light-dark(#0f2a5f,#dbe8fb);white-space:nowrap}
-.chip.ok{background:var(--okbg);color:var(--ok)}.chip.bad{background:var(--badbg);color:var(--bad)}.chip.warn{background:var(--warnbg);color:var(--warn)}
+.chip.ok{background:var(--okbg);color:var(--ok)}.chip.bad{background:var(--badbg);color:var(--bad)}.chip.warn{background:var(--warnbg);color:var(--warn)}.chip.ai{background:light-dark(#efe3fb,#2a1f42);color:light-dark(#6a2fb0,#c7a8f0)}
 .bar{height:8px;border-radius:99px;background:var(--sky);overflow:hidden}
 .bar i{display:block;height:100%;background:var(--navy);border-radius:99px}
 .bar.g i{background:var(--ok)}
@@ -349,7 +349,7 @@ V.learn=n=>{const c=chName(n);if(!c)return V.notfound();const qs=qsOf(n);const t
 
 V.exams=()=>`<h1 class="pg">Luyện đề thi</h1><p class="mute">Thứ tự câu và phương án giữ nguyên như tài liệu gốc. Trong chế độ thi, đáp án và giải thích chỉ hiện sau khi nộp bài. Câu tự luận của các bộ câu hỏi nằm trong phần ôn theo chương.</p>
  <div class="grid g2 sec">${D.exams.map(e=>{const obj=e.items.filter(it=>QM[it.id].ty!=='essay').length,ess=e.items.length-obj;const last=S.exams[e.id];
- return `<div class="card"><div class="row between"><span class="chip ${e.kind==='exam'?'':'warn'}">${e.kind==='exam'?'Đề thi':'Bộ câu hỏi trên lớp'}</span><span class="small mute">${esc(e.term)}</span></div>
+ return `<div class="card"><div class="row between"><span class="chip ${e.kind==='exam'?'':e.kind==='quiz'?'ai':'warn'}">${e.kind==='exam'?'Đề thi':e.kind==='quiz'?'Bộ quiz ôn tập':'Bộ câu hỏi trên lớp'}</span><span class="small mute">${esc(e.term)}</span></div>
  <h2 style="margin-top:10px">${esc(e.name)}</h2>
  <dl class="info"><dt>Ca thi</dt><dd>${esc(e.shift||'Không ghi')}</dd><dt>Ngày thi</dt><dd>${esc(e.date||'Không ghi')}</dd><dt>Số câu</dt><dd>${obj} câu trắc nghiệm/nhận định${ess?` + ${ess} câu tự luận`:''}</dd><dt>Thời gian</dt><dd>${e.time?e.time+' phút':'Không quy định – đồng hồ bấm giờ'}</dd><dt>Tài liệu nguồn</dt><dd>${esc(e.file)}</dd></dl>
  <p class="small mute">${esc(e.note)}</p>${last?`<p class="small">Lần gần nhất: <b>${last.score}/10</b> (${last.c}/${last.n} câu đúng) – ${fmtDate(last.t)}</p>`:''}
@@ -476,7 +476,7 @@ V.search=()=>{const [s,qs]=searchQs();
 
 V.about=()=>{const st={},ty={};for(const q of D.questions){st[q.st]=(st[q.st]||0)+1;ty[q.ty]=(ty[q.ty]||0)+1}
  const tot=D.exams.reduce((s,e)=>s+e.items.length,0);const rv=D.questions.filter(q=>q.st!=='v');
- return `<h1 class="pg">Kiểm kê ngân hàng câu hỏi</h1><p class="mute">Toàn bộ câu hỏi được trích từ tài liệu bạn cung cấp (không có câu tự tạo). Đáp án được đối chiếu với slide bài giảng và điều luật; câu còn tranh luận được gắn nhãn rõ ràng.</p>
+ return `<h1 class="pg">Kiểm kê ngân hàng câu hỏi</h1><p class="mute">Phần lớn câu hỏi được trích từ các đề thi, bộ câu hỏi trên lớp và tài liệu bạn cung cấp. Bên cạnh đó, 4 bộ "quiz ôn tập" (đánh dấu riêng, mỗi bộ 40 câu – Chương 1, 3, 4, 5) do AI biên soạn trực tiếp từ slide bài giảng để mở rộng phạm vi ôn tập lý thuyết, không trích từ một đề thi cụ thể nào. Đáp án được đối chiếu với slide bài giảng và điều luật; câu còn tranh luận được gắn nhãn rõ ràng.</p>
  <div class="grid g3 sec">${[[15,'Tài liệu đã đọc (6 nguồn câu hỏi, 9 bài giảng)'],[tot,'Lượt câu hỏi trích xuất'],[D.questions.length,'Câu hỏi duy nhất (sau khi gộp '+(tot-D.questions.length)+' câu trùng)'],[st.v||0,'Câu có đáp án đã kiểm chứng'],[(st.r||0)+(st.old||0),'Câu cần kiểm tra lại / theo luật cũ'],[D.exams.length,'Đề thi & bộ câu hỏi']].map(([v,l])=>`<div class="card"><div class="kpi">${v}</div><span class="small mute">${l}</span></div>`).join('')}</div>
  <div class="grid g2 sec"><div class="card scroll"><h2>Theo chương</h2><table><thead><tr><th>Chương</th><th>Số câu</th></tr></thead><tbody>${D.chapters.map(c=>`<tr><td>${c.n}. ${esc(c.full)}</td><td>${qsOf(c.n).length}</td></tr>`).join('')}</tbody></table>
  <p class="small mute">Loại câu: ${Object.entries(ty).map(([k,v])=>TY[k]+' '+v).join(' · ')}</p></div>
