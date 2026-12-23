@@ -21,6 +21,8 @@ Loại câu: trắc nghiệm 168, nhận định Đúng/Sai 27, tự luận ng�
 
 > Cập nhật 22/12/2026: 15 câu trước đây là tự luận ngắn (P14–P18, D79, D84, D85, H47–H51, H58, H60) đã được chuyển thành trắc nghiệm 4 phương án vì đề thi cuối kỳ thật không có câu tự luận. Số liệu ở trên đã cập nhật theo thay đổi này; các mục còn lại của báo cáo (lập ngày 17/12/2026) chưa viết lại toàn bộ.
 
+> Cập nhật 23/12/2026: Bổ sung **4 bộ "quiz ôn tập" tự biên soạn** (40 câu/bộ, 160 câu, 100% lý thuyết – mã N18–N57 Chương 1, D86–D125 Chương 3, L16–L55 Chương 4, H61–H100 Chương 5), do AI biên soạn trực tiếp từ toàn bộ nội dung các slide bài giảng gốc (không trích từ một đề thi cụ thể), nhằm mở rộng phạm vi ôn tập lý thuyết ngoài phạm vi các đề thi/bộ câu hỏi thực tế đã có. Không bao gồm bài tập tính toán (chia thừa kế, tổng hợp hình phạt…) – chỉ câu hỏi khái niệm/lý thuyết, có đầy đủ giải thích từng phương án và trích dẫn điều luật/slide. Ngân hàng câu hỏi hiện có **355 câu duy nhất** (328 trắc nghiệm, 27 nhận định Đúng/Sai), trong **10 đề thi/bộ câu hỏi** (6 bộ cũ + 4 bộ quiz mới). Số liệu chi tiết theo chương ở mục 2 bên dưới vẫn là số liệu cũ (195 câu, lập ngày 17/12/2026) và CHƯA bao gồm 160 câu quiz mới; xem `stats.json` để có số liệu đầy đủ, cập nhật tự động sau mỗi lần chạy `build.py`.
+
 ## 2. Số câu theo chương và chủ đề
 
 ### Chương 1. Những vấn đề cơ bản về Nhà nước – 17 câu

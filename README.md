@@ -23,6 +23,12 @@ Bộ kiểm thử bao gồm: tiếp tục lượt đang làm dở, tải lại t
 
 Đề thi cuối kỳ thật của môn không có câu tự luận, nên 15 câu trước đây ở dạng tự luận (P14–P18, D79, D84, D85, H47–H51, H58, H60) đã được chuyển thành trắc nghiệm 4 phương án, có đáp án và giải thích từng phương án, để luyện thi sát với đề thi thật. Ngân hàng câu hỏi hiện có 195 câu, gồm 168 trắc nghiệm và 27 nhận định Đúng/Sai, không còn câu tự luận nào. Mã nguồn vẫn hỗ trợ loại `essay` (phòng khi cần dùng lại sau này) nhưng hiện không có câu nào thuộc loại đó.
 
+## Cập nhật 23/12/2026 – Thêm 4 bộ quiz ôn tập tự biên soạn (160 câu)
+
+Bổ sung 4 bộ "quiz ôn tập" mới – `bank/ch1_quiz.json` (N18–N57, Chương 1), `bank/ch3_quiz.json` (D86–D125, Chương 3), `bank/ch4_quiz.json` (L16–L55, Chương 4), `bank/ch5_quiz.json` (H61–H100, Chương 5) – 40 câu lý thuyết/chương, 160 câu tổng cộng, do AI biên soạn trực tiếp từ toàn bộ nội dung slide bài giảng gốc (đọc đầy đủ, không chỉ mục lục), **không** trích từ một đề thi thực tế cụ thể nào. Mỗi câu có đáp án, giải thích từng phương án sai/đúng và trích dẫn điều luật/slide riêng (trường `ref`). Không bao gồm bài tập tính toán (chia thừa kế, tổng hợp hình phạt…) – chỉ câu hỏi khái niệm, đặc điểm, nguyên tắc, phân loại, nhận định đúng/sai, tình huống áp dụng lý thuyết ngắn.
+
+Các bộ này được khai báo trong `build.py` (`EXAMS`) với `kind:'quiz'` (giao diện hiển thị nhãn "Bộ quiz ôn tập", màu riêng, khác với "Đề thi" và "Bộ câu hỏi trên lớp") và dùng chung toàn bộ tính năng luyện đề đã có sẵn (chế độ luyện/thi, điều hướng, đánh dấu, chấm điểm, xáo câu/phương án, làm lại). Ngân hàng câu hỏi hiện có 355 câu duy nhất trong 10 đề thi/bộ câu hỏi (xem `INVENTORY.md` và `stats.json`).
+
 ## Quy tắc dữ liệu tiến độ
 
 - Mọi trang (trang chủ, thống kê, sổ tay, ôn chương) đọc cùng một nguồn: đối tượng tiến độ `S` (lưu ở `localStorage` khóa `pldc.v1`, và bảng `public.progress` khi đăng nhập).
@@ -37,7 +43,8 @@ site/                 ← toàn bộ website (đưa thư mục này lên Vercel)
   bank.json           ngân hàng câu hỏi đã dựng (sinh ra từ bank/ bằng build.py)
   config.js           cấu hình Supabase (để trống = chế độ khách)
 bank/                 ngân hàng câu hỏi gốc, tách theo chương (sửa ở đây)
-  ch1.json ch2.json ch3a.json ch3b.json ch4.json ch5a.json ch5b.json
+  ch1.json ch2.json ch3a.json ch3b.json ch4.json ch5a.json ch5b.json   (đề thi/bộ câu hỏi thực tế)
+  ch1_quiz.json ch3_quiz.json ch4_quiz.json ch5_quiz.json              (4 bộ quiz ôn tập tự biên soạn, xem cập nhật 23/12/2026)
 build.py              kiểm tra dữ liệu + dựng site/bank.json + báo cáo
 supabase_schema.sql   bảng lưu tiến độ + chính sách bảo mật (RLS)
 INVENTORY.md          báo cáo kiểm kê ngân hàng câu hỏi

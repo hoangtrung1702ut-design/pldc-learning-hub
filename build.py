@@ -84,6 +84,17 @@ q252 = items([('N11',1),('N12',1),('N13',1),('N14',2),('N15',3),('N16',4),('P09'
               ('D74',37),('D75',37),('D76',37),('D77',37),('D78',38),('D79',39),('D80',41),('N17',43),('D81',44),('D82',45),('D83',46),
               ('D84',47),('D85',49)])
 
+# ---------- 4 bộ quiz ôn thi tự biên soạn (160 câu, 100% lý thuyết, theo slide bài giảng) ----------
+# page=0 (không gắn trang đề thi cụ thể): mỗi câu tự có 'ref' riêng (DOCS code + trang/slide) để truy vết.
+quiz_ch1_ids = ['N%d' % i for i in range(18, 58)]
+quiz_ch3_ids = ['D%d' % i for i in range(86, 126)]
+quiz_ch4_ids = ['L%d' % i for i in range(16, 56)]
+quiz_ch5_ids = ['H%d' % i for i in range(61, 101)]
+quiz_ch1 = items([(q, 0) for q in quiz_ch1_ids])
+quiz_ch3 = items([(q, 0) for q in quiz_ch3_ids])
+quiz_ch4 = items([(q, 0) for q in quiz_ch4_ids])
+quiz_ch5 = items([(q, 0) for q in quiz_ch5_ids])
+
 EXAMS = [
  {'id':'hk211c3','name':'Đề thi cuối kỳ HK211 – Ca 3','term':'HK1 2021–2022','date':'08/12/2021','shift':'Ca 3 (14h00)','time':50,'kind':'exam',
   'file':'ĐỀ_PLDC_HK211_Ca_3.pdf','note':'Đề chính thức (bản đã che phần đầu). Phương án A trong file trùng đáp án của người ra đề ở 39/40 câu; câu 28 lệch – xem ghi chú trong câu.','items':hk211c3},
@@ -97,6 +108,14 @@ EXAMS = [
   'file':'Câu_hỏi_ôn_tập_PLDC_HK253.pdf','note':'Ảnh chụp slide bài kiểm tra trên lớp, không kèm đáp án; một số slide trùng nhau.','items':hk253},
  {'id':'q252','name':'Câu hỏi PLDC 252 (slide trên lớp)','term':'HK252','date':'','shift':'','time':0,'kind':'set',
   'file':'Câu hỏi PLDC 252.pdf','note':'50 ảnh chụp slide trên lớp gồm câu nhận định, trắc nghiệm, bài tập và một số slide lý thuyết. Câu có lời giải trên slide được ghi chú riêng.','items':q252},
+ {'id':'quiz_ch1','name':'Bộ quiz ôn tập – Chương 1: Nhà nước','term':'Bộ câu hỏi tự biên soạn','date':'','shift':'','time':0,'kind':'quiz',
+  'file':'Chương_1_Nhà_nước_và_pháp_luật.pptx (toàn bộ slide)','note':'40 câu lý thuyết do AI biên soạn trực tiếp từ slide bài giảng Chương 1, nhằm mở rộng phạm vi ôn tập ngoài các đề thi/bộ câu hỏi thực tế; không trích từ một đề thi cụ thể nào. Mỗi câu có trích dẫn slide riêng trong phần giải thích.','items':quiz_ch1},
+ {'id':'quiz_ch3','name':'Bộ quiz ôn tập – Chương 3: Dân sự','term':'Bộ câu hỏi tự biên soạn','date':'','shift':'','time':0,'kind':'quiz',
+  'file':'Chương_3_P1.pdf, Chương_3_P2.pdf (toàn bộ nội dung)','note':'40 câu lý thuyết do AI biên soạn trực tiếp từ slide bài giảng Chương 3 (giao dịch dân sự, tài sản, quyền sở hữu, nghĩa vụ, hợp đồng, bồi thường thiệt hại, thừa kế...), không bao gồm bài tập tính toán; không trích từ một đề thi cụ thể nào.','items':quiz_ch3},
+ {'id':'quiz_ch4','name':'Bộ quiz ôn tập – Chương 4: Lao động','term':'Bộ câu hỏi tự biên soạn','date':'','shift':'','time':0,'kind':'quiz',
+  'file':'Chương_4_-_LAO_ĐỘNG_-_252.pdf (toàn bộ nội dung)','note':'40 câu lý thuyết do AI biên soạn trực tiếp từ slide bài giảng Chương 4, không trích từ một đề thi cụ thể nào.','items':quiz_ch4},
+ {'id':'quiz_ch5','name':'Bộ quiz ôn tập – Chương 5: Hình sự','term':'Bộ câu hỏi tự biên soạn','date':'','shift':'','time':0,'kind':'quiz',
+  'file':'Chương_5_Luật_hình_sự.pptx (toàn bộ slide)','note':'40 câu lý thuyết do AI biên soạn trực tiếp từ slide bài giảng Chương 5, không bao gồm bài tập tính toán (tổng hợp hình phạt, án treo...); không trích từ một đề thi cụ thể nào.','items':quiz_ch5},
 ]
 
 # ---------- validation ----------
