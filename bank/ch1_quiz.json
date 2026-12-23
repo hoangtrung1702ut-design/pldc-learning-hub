@@ -1,0 +1,1294 @@
+[
+ {
+  "id": "N18",
+  "ch": 1,
+  "tp": "Nguồn gốc nhà nước",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo thuyết gia trưởng, Nhà nước ra đời như thế nào?",
+  "o": [
+   "Nhà nước là kết quả phát triển tự nhiên của gia đình, là hình thức tổ chức tự nhiên của cuộc sống con người giống như gia đình mở rộng.",
+   "Nhà nước do Thượng đế sáng tạo ra để bảo vệ trật tự xã hội vĩnh cửu.",
+   "Nhà nước là sản phẩm của một \"khế ước xã hội\" mà con người cùng nhau thỏa thuận ký kết.",
+   "Nhà nước xuất hiện khi xã hội phân chia thành giai cấp và có đấu tranh giai cấp."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Thuyết gia trưởng là một trong các học thuyết phi Mác-xít về nguồn gốc nhà nước, xem nhà nước như gia đình mở rộng, quyền lực nhà nước là sự tiếp nối tự nhiên của quyền gia trưởng (quyền của người đứng đầu gia đình, thị tộc).",
+  "w": [
+   "Đúng: thuyết gia trưởng coi quyền lực nhà nước là sự tiếp nối, mở rộng của quyền gia trưởng trong gia đình.",
+   "Sai: đây là nội dung của thuyết thần quyền.",
+   "Sai: đây là nội dung của thuyết khế ước xã hội.",
+   "Sai: đây là quan điểm của chủ nghĩa Mác-Lênin, không phải thuyết gia trưởng (một học thuyết phi Mác-xít)."
+  ],
+  "k": "Học thuyết phi Mác-xít: thần quyền (Thượng đế), gia trưởng (gia đình mở rộng), khế ước xã hội (thỏa thuận giữa người với người). Tất cả đều không chỉ ra được nguồn gốc kinh tế - xã hội thực sự của Nhà nước.",
+  "law": "Không có (lý luận chung, không phải điều luật thực định).",
+  "ref": [
+   [
+    "SL1",
+    5
+   ]
+  ]
+ },
+ {
+  "id": "N19",
+  "ch": 1,
+  "tp": "Nguồn gốc nhà nước",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Chủ nghĩa Mác-Lênin phê phán điểm chung nào của các học thuyết phi Mác-xít (thần quyền, gia trưởng, khế ước xã hội...) về nguồn gốc Nhà nước?",
+  "o": [
+   "Các học thuyết này đều tách rời cơ sở kinh tế - vật chất của xã hội và che giấu bản chất giai cấp của Nhà nước.",
+   "Các học thuyết này đều cho rằng Nhà nước chỉ là công cụ của giai cấp thống trị.",
+   "Các học thuyết này đều thừa nhận Nhà nước là một phạm trù lịch sử, sẽ tiêu vong.",
+   "Các học thuyết này đều xây dựng trên nền tảng chủ nghĩa duy vật biện chứng."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Theo slide, các nhà kinh điển Mác-Lênin đánh giá các học thuyết phi Mác-xít: (1) tách rời điều kiện vật chất - cơ sở nền tảng tồn tại của xã hội, (2) dựa trên chủ nghĩa duy tâm, và cố tình che giấu bản chất giai cấp của Nhà nước - vấn đề cốt lõi.",
+  "w": [
+   "Đúng: đây chính là hai điểm hạn chế cốt lõi mà các nhà kinh điển Mác-Lênin chỉ ra ở các học thuyết phi Mác-xít.",
+   "Sai: ngược lại, các học thuyết phi Mác-xít không nhìn nhận Nhà nước dưới góc độ giai cấp; chính Mác-Lênin mới nhấn mạnh bản chất giai cấp bị che giấu.",
+   "Sai: tính lịch sử, tạm thời của Nhà nước là quan điểm riêng của Mác-Lênin, không được các học thuyết phi Mác-xít thừa nhận.",
+   "Sai: ngược lại, hầu hết các học thuyết phi Mác-xít dựa trên chủ nghĩa duy tâm."
+  ],
+  "k": "Hạn chế của học thuyết phi Mác-xít: (1) không gắn với cơ sở kinh tế - vật chất, (2) duy tâm, (3) che giấu bản chất giai cấp của Nhà nước.",
+  "law": "Không có (lý luận chung).",
+  "ref": [
+   [
+    "SL1",
+    5
+   ]
+  ]
+ },
+ {
+  "id": "N20",
+  "ch": 1,
+  "tp": "Nguồn gốc nhà nước",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo quan điểm của chủ nghĩa Mác-Lênin, \"ba lần phân công lao động xã hội lớn\" (chăn nuôi tách khỏi trồng trọt, thủ công nghiệp tách khỏi nông nghiệp, thương nghiệp ra đời) có vai trò gì đối với sự ra đời của Nhà nước?",
+  "o": [
+   "Làm xuất hiện của cải dư thừa và chế độ tư hữu, từ đó phân hóa giàu nghèo, hình thành giai cấp và mâu thuẫn giai cấp dẫn tới sự ra đời của Nhà nước.",
+   "Là nguyên nhân trực tiếp khiến Thượng đế trao quyền lực cho nhà vua cai trị dân chúng.",
+   "Giúp các thị tộc, bộ lạc tự nguyện ký kết một khế ước để thành lập chính quyền chung.",
+   "Làm cho chế độ công xã nguyên thủy càng bền vững hơn vì mọi người cùng chia sẻ của cải."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Theo slide: ba lần phân công lao động xã hội (chăn nuôi tách trồng trọt; thủ công nghiệp tách nông nghiệp; thương nghiệp ra đời) là cơ sở kinh tế khiến xã hội có của cải dư thừa, xuất hiện tư hữu, xã hội phân chia giai cấp, mâu thuẫn giai cấp ngày càng gay gắt dẫn đến đấu tranh giai cấp - tiền đề cho Nhà nước ra đời.",
+  "w": [
+   "Đúng: ba lần phân công lao động là cơ sở kinh tế làm chế độ công xã nguyên thủy tan rã, xuất hiện tư hữu, giai cấp và đấu tranh giai cấp - tiền đề ra đời Nhà nước.",
+   "Sai: đây là lập luận của thuyết thần quyền, không phải quan điểm Mác-Lênin.",
+   "Sai: đây là lập luận của thuyết khế ước xã hội.",
+   "Sai: ba lần phân công lao động chính là nguyên nhân làm tan rã (chứ không phải củng cố) chế độ công xã nguyên thủy."
+  ],
+  "k": "Công xã nguyên thủy tan rã → tư hữu xuất hiện → có giai cấp và mâu thuẫn giai cấp → đấu tranh giai cấp → Nhà nước ra đời (khi mâu thuẫn giai cấp không thể điều hòa được).",
+  "law": "Không có (lý luận chung).",
+  "ref": [
+   [
+    "SL1",
+    8
+   ],
+   [
+    "SL1",
+    9
+   ]
+  ]
+ },
+ {
+  "id": "N21",
+  "ch": 1,
+  "tp": "Nguồn gốc nhà nước",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo quan điểm của chủ nghĩa Mác-Lênin, Nhà nước chỉ xuất hiện khi xã hội hội đủ những tiền đề nào?",
+  "o": [
+   "Tiền đề kinh tế (chế độ tư hữu xuất hiện) và tiền đề xã hội (xã hội phân chia giai cấp, mâu thuẫn lợi ích không thể điều hòa, có đấu tranh giai cấp).",
+   "Tiền đề tôn giáo (niềm tin vào đấng tối cao) và tiền đề đạo đức (con người biết phân biệt thiện - ác).",
+   "Tiền đề dân số (dân cư đông đúc) và tiền đề địa lý (có biên giới lãnh thổ rõ ràng).",
+   "Tiền đề văn hóa (có chữ viết) và tiền đề quân sự (có quân đội thường trực)."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Theo slide: \"Nhà nước chỉ xuất hiện khi xã hội loài người phát triển đến một giai đoạn nhất định, với các tiền đề về kinh tế (tư hữu xuất hiện), tiền đề về xã hội (xã hội phân chia thành các giai cấp, các tầng lớp xã hội khác nhau; mâu thuẫn về lợi ích không thể điều hoà được; đấu tranh giai cấp).\"",
+  "w": [
+   "Đúng: slide nêu rõ Nhà nước xuất hiện khi có đủ tiền đề kinh tế (tư hữu) và tiền đề xã hội (phân chia giai cấp, mâu thuẫn lợi ích, đấu tranh giai cấp).",
+   "Sai: đây không phải các tiền đề mà chủ nghĩa Mác-Lênin nêu ra.",
+   "Sai: dân số và địa lý không phải là tiền đề quyết định sự ra đời của Nhà nước theo quan điểm Mác-Lênin.",
+   "Sai: chữ viết và quân đội là biểu hiện của nhà nước sau khi đã hình thành, không phải tiền đề làm phát sinh Nhà nước."
+  ],
+  "k": "Nhà nước là phạm trù lịch sử: không vĩnh cửu, chỉ xuất hiện khi hội đủ tiền đề kinh tế (tư hữu) và tiền đề xã hội (giai cấp, mâu thuẫn, đấu tranh giai cấp).",
+  "law": "Không có (lý luận chung).",
+  "ref": [
+   [
+    "SL1",
+    10
+   ]
+  ]
+ },
+ {
+  "id": "N22",
+  "ch": 1,
+  "tp": "Nguồn gốc nhà nước",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Nhận định: \"Theo chủ nghĩa Mác-Lênin, Nhà nước là một phạm trù vĩnh cửu, tồn tại cùng với sự tồn tại của loài người.\" Nhận định này ĐÚNG hay SAI?",
+  "o": [
+   "Sai, vì Nhà nước là một phạm trù lịch sử: xuất hiện khi xã hội phát triển đến một trình độ nhất định và sẽ tiêu vong khi những tiền đề cho sự tồn tại của nó không còn nữa.",
+   "Đúng, vì ở thời kỳ công xã nguyên thủy đã tồn tại Nhà nước dưới hình thức sơ khai.",
+   "Đúng, vì Nhà nước là biểu hiện tất yếu của mọi tổ chức xã hội loài người, dù ở giai đoạn phát triển nào.",
+   "Sai, vì Nhà nước là phạm trù vĩnh cửu nhưng hình thức của nó thay đổi theo thời gian."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide khẳng định: Nhà nước là lực lượng nảy sinh từ xã hội, chỉ xuất hiện khi xã hội phát triển đến một trình độ nhất định; là một phạm trù lịch sử, xuất hiện khách quan nhưng không phải hiện tượng xã hội vĩnh cửu, bất biến. Vì vậy nhận định cho rằng Nhà nước \"vĩnh cửu\" là sai.",
+  "w": [
+   "Đúng: theo Mác-Lênin, Nhà nước \"là một phạm trù lịch sử, xuất hiện một cách khách quan nhưng không phải là hiện tượng xã hội vĩnh cửu và bất biến\" nên nhận định đề bài là sai.",
+   "Sai: ở thời kỳ công xã nguyên thủy chưa có Nhà nước, quyền lực khi đó là quyền lực xã hội gắn với thị tộc, bộ lạc chứ chưa phải quyền lực nhà nước.",
+   "Sai: ngược lại, Nhà nước chỉ xuất hiện ở một giai đoạn phát triển nhất định (có tư hữu, giai cấp), không phải mọi giai đoạn.",
+   "Sai: nhận định gốc nói Nhà nước \"vĩnh cửu\", đã không chính xác về bản chất (lịch sử, tạm thời) chứ không chỉ về hình thức."
+  ],
+  "k": "Nhà nước = phạm trù lịch sử (có ra đời, tồn tại, tiêu vong), không vĩnh cửu, không bất biến.",
+  "law": "Không có (lý luận chung).",
+  "ref": [
+   [
+    "SL1",
+    10
+   ]
+  ]
+ },
+ {
+  "id": "N23",
+  "ch": 1,
+  "tp": "Nguồn gốc nhà nước",
+  "ty": "mcq",
+  "d": 2,
+  "q": "So với thuyết thần quyền và thuyết gia trưởng, điểm tiến bộ của thuyết khế ước xã hội (tiêu biểu: Rút-xô) là gì?",
+  "o": [
+   "Thừa nhận quyền lực nhà nước bắt nguồn từ sự thỏa thuận, thống nhất ý chí giữa những con người tự do, bình đẳng chứ không phải do thần linh hay quyền gia trưởng ban cho.",
+   "Chỉ ra chính xác cơ sở kinh tế - xã hội (chế độ tư hữu, đấu tranh giai cấp) làm phát sinh Nhà nước.",
+   "Khẳng định Nhà nước là một phạm trù lịch sử, sẽ tiêu vong khi không còn giai cấp.",
+   "Chứng minh được bản chất giai cấp của Nhà nước trong mọi kiểu nhà nước."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Thuyết khế ước xã hội (Rút-xô...) cho rằng Nhà nước ra đời từ một \"khế ước\" - sự thỏa thuận giữa những con người sống trong trạng thái tự nhiên để cùng nhau lập ra chính quyền. Điểm tiến bộ so với thần quyền, gia trưởng là ở chỗ nó gắn quyền lực nhà nước với ý chí con người (chủ quyền nhân dân), dù vẫn chưa chỉ ra cơ sở kinh tế - xã hội (tư hữu, giai cấp) thực sự theo quan điểm duy vật lịch sử.",
+  "w": [
+   "Đúng: so với thần quyền (quyền lực do Thượng đế) và gia trưởng (quyền lực tiếp nối quyền gia đình), khế ước xã hội tiến bộ hơn ở chỗ đặt nguồn gốc quyền lực nhà nước vào ý chí, sự thỏa thuận của con người.",
+   "Sai: đây là đóng góp của chủ nghĩa Mác-Lênin, không phải của thuyết khế ước xã hội (một học thuyết phi Mác-xít).",
+   "Sai: tính lịch sử, sẽ tiêu vong của Nhà nước là luận điểm của Mác-Lênin, không phải của Rút-xô.",
+   "Sai: bản chất giai cấp của Nhà nước là phát hiện riêng của chủ nghĩa Mác-Lênin; thuyết khế ước xã hội không đặt vấn đề giai cấp."
+  ],
+  "k": "Khế ước xã hội tiến bộ vì đặt quyền lực NN vào tay con người (không phải thần linh/huyết thống) nhưng vẫn là học thuyết phi Mác-xít do chưa chỉ ra cơ sở kinh tế - giai cấp.",
+  "law": "Không có (lý luận chung).",
+  "ref": [
+   [
+    "SL1",
+    5
+   ]
+  ]
+ },
+ {
+  "id": "N24",
+  "ch": 1,
+  "tp": "Nguồn gốc nhà nước",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Sự tan rã của chế độ công xã nguyên thủy và sự xuất hiện của Nhà nước, theo quan điểm Mác-Lênin, diễn ra theo trình tự nào?",
+  "o": [
+   "Ba lần phân công lao động xã hội → xuất hiện của cải dư thừa, chế độ tư hữu → xã hội phân chia giai cấp, mâu thuẫn giai cấp → đấu tranh giai cấp → Nhà nước ra đời.",
+   "Thượng đế tạo ra loài người → loài người lập ra vua chúa → vua chúa ban hành pháp luật → Nhà nước ra đời.",
+   "Con người ký kết khế ước xã hội → thành lập chính quyền → chính quyền ban hành Hiến pháp → Nhà nước ra đời.",
+   "Chiến tranh giữa các bộ lạc → bộ lạc mạnh thôn tính bộ lạc yếu → hình thành lãnh thổ thống nhất → Nhà nước ra đời."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide trình bày rõ sơ đồ: ba lần phân công lao động xã hội là cơ sở kinh tế và xã hội làm chế độ công xã nguyên thủy tan rã → xuất hiện tư hữu → xã hội có giai cấp và mâu thuẫn giai cấp → đấu tranh giai cấp (khi mâu thuẫn không thể điều hòa) → Nhà nước ra đời để quản lý xã hội đã phân chia giai cấp đó.",
+  "w": [
+   "Đúng: đây đúng là trình tự được trình bày trong slide (sơ đồ: CXNT tan rã → xuất hiện tư hữu → có giai cấp, mâu thuẫn giai cấp → đấu tranh giai cấp).",
+   "Sai: đây là lôgic của thuyết thần quyền, không phải quan điểm Mác-Lênin.",
+   "Sai: đây là lôgic của thuyết khế ước xã hội.",
+   "Sai: chiến tranh, thôn tính lãnh thổ không phải là cách lý giải của chủ nghĩa Mác-Lênin về nguồn gốc Nhà nước."
+  ],
+  "k": "Trình tự: 3 lần phân công lao động → tư hữu → giai cấp, mâu thuẫn giai cấp → đấu tranh giai cấp → Nhà nước ra đời.",
+  "law": "Không có (lý luận chung).",
+  "ref": [
+   [
+    "SL1",
+    8
+   ],
+   [
+    "SL1",
+    9
+   ],
+   [
+    "SL1",
+    10
+   ]
+  ]
+ },
+ {
+  "id": "N25",
+  "ch": 1,
+  "tp": "Khái niệm nhà nước",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo định nghĩa trong bài giảng, Nhà nước là gì?",
+  "o": [
+   "Một tổ chức có quyền lực chính trị đặc biệt, có quyền quyết định cao nhất trong phạm vi lãnh thổ, thực hiện quản lý xã hội bằng pháp luật và bộ máy được duy trì bằng nguồn lực thuế đóng góp từ xã hội.",
+   "Một tổ chức xã hội tự nguyện của những người cùng chung lợi ích kinh tế, không có quyền lực cưỡng chế.",
+   "Một thiết chế tôn giáo có quyền ban hành các quy tắc đạo đức cho toàn xã hội.",
+   "Một liên minh quân sự giữa các bộ lạc nhằm chống lại kẻ thù chung."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Bài giảng định nghĩa: \"Nhà nước là một tổ chức có quyền lực chính trị đặc biệt, có quyền quyết định cao nhất trong phạm vi lãnh thổ, thực hiện quản lý xã hội bằng pháp luật và bộ máy được duy trì bằng nguồn lực thuế đóng góp từ xã hội.\"",
+  "w": [
+   "Đúng: đây chính là định nghĩa khái niệm nhà nước được nêu trong bài giảng (mục 2.1).",
+   "Sai: nhà nước có quyền lực chính trị đặc biệt và quyền cưỡng chế, khác với một tổ chức xã hội tự nguyện thông thường.",
+   "Sai: nhà nước không phải là một thiết chế tôn giáo.",
+   "Sai: nhà nước là một tổ chức quyền lực chính trị - xã hội toàn diện, không chỉ giới hạn ở liên minh quân sự."
+  ],
+  "k": "Khái niệm Nhà nước gồm các yếu tố cốt lõi: quyền lực chính trị đặc biệt, quyền quyết định cao nhất trong lãnh thổ, quản lý xã hội bằng pháp luật, bộ máy duy trì bằng thuế.",
+  "law": "Không có (khái niệm trong bài giảng).",
+  "ref": [
+   [
+    "SL1",
+    12
+   ]
+  ]
+ },
+ {
+  "id": "N26",
+  "ch": 1,
+  "tp": "Đặc trưng và nguyên tắc của Nhà nước",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Đặc trưng nào sau đây của Nhà nước thể hiện qua việc Nhà nước chia lãnh thổ thành các tỉnh, huyện, xã để quản lý dân cư theo đơn vị hành chính - lãnh thổ, thay vì theo huyết thống, thị tộc như trước đây?",
+  "o": [
+   "Nhà nước phân chia dân cư thành các đơn vị hành chính lãnh thổ và quản lý dân cư theo lãnh thổ.",
+   "Nhà nước thiết lập quyền lực công cộng đặc biệt, tách rời khỏi xã hội.",
+   "Nhà nước có chủ quyền quốc gia.",
+   "Nhà nước ban hành pháp luật và xác lập trật tự pháp luật."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Theo slide, một trong 5 đặc trưng của Nhà nước là: \"Phân chia dân cư thành các đơn vị hành chính lãnh thổ và quản lý\" - đây là điểm khác biệt căn bản so với tổ chức thị tộc, bộ lạc (vốn gắn kết theo huyết thống).",
+  "w": [
+   "Đúng: đây chính là đặc trưng \"phân chia dân cư thành các đơn vị hành chính lãnh thổ và quản lý\" - khác với tổ chức thị tộc, bộ lạc quản lý theo huyết thống.",
+   "Sai: đặc trưng này nói về bộ máy quyền lực cưỡng chế đặc biệt (quân đội, cảnh sát, tòa án...), không liên quan trực tiếp đến việc phân chia địa giới hành chính.",
+   "Sai: chủ quyền quốc gia là quyền tối cao đối ngoại/đối nội, khác với việc phân chia đơn vị hành chính - lãnh thổ để quản lý dân cư.",
+   "Sai: đặc trưng này nói về việc ban hành pháp luật, không phải việc phân chia lãnh thổ hành chính."
+  ],
+  "k": "5 đặc trưng của Nhà nước: (1) phân chia dân cư theo lãnh thổ; (2) quyền lực công cộng đặc biệt; (3) chủ quyền quốc gia; (4) ban hành pháp luật, xác lập trật tự pháp luật; (5) quy định và thu thuế bắt buộc.",
+  "law": "Không có (lý luận chung).",
+  "ref": [
+   [
+    "SL1",
+    14
+   ]
+  ]
+ },
+ {
+  "id": "N27",
+  "ch": 1,
+  "tp": "Đặc trưng và nguyên tắc của Nhà nước",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Vì sao thuế được xem là một đặc trưng riêng có của Nhà nước (so với các tổ chức xã hội khác)?",
+  "o": [
+   "Vì chỉ Nhà nước mới có quyền quy định và thu thuế một cách bắt buộc đối với toàn xã hội để nuôi dưỡng bộ máy của mình, trong khi các tổ chức khác không có quyền này.",
+   "Vì thuế là khoản đóng góp tự nguyện mà người dân có thể từ chối nộp nếu không đồng ý.",
+   "Vì thuế chỉ được thu từ các doanh nghiệp, không thu từ cá nhân.",
+   "Vì thuế là nguồn thu duy nhất và lớn nhất của mọi tổ chức chính trị - xã hội, kể cả Mặt trận Tổ quốc."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide xác định đặc trưng của Nhà nước: \"Quy định và thu thuế một cách bắt buộc\" - vì Nhà nước cần nguồn lực vật chất để duy trì bộ máy quản lý xã hội rộng lớn (công chức, quân đội, cơ sở hạ tầng...), và chỉ Nhà nước với quyền lực công cộng đặc biệt mới có thể bắt buộc toàn xã hội đóng góp.",
+  "w": [
+   "Đúng: slide nêu rõ Nhà nước \"được quyền quy định và thu thuế một cách bắt buộc\" để bảo đảm nguồn lực duy trì bộ máy - đây là quyền năng mà không tổ chức xã hội nào khác (đoàn thể, hiệp hội...) có được.",
+   "Sai: thuế mang tính bắt buộc, cưỡng chế, không phải khoản đóng góp tự nguyện có thể từ chối.",
+   "Sai: thuế được thu từ cả cá nhân và tổ chức/doanh nghiệp theo quy định pháp luật.",
+   "Sai: các tổ chức chính trị - xã hội khác (như Mặt trận Tổ quốc, đoàn thể) không có quyền thu thuế; đây là đặc quyền riêng của Nhà nước."
+  ],
+  "k": "Thuế là đặc trưng riêng có của Nhà nước: tính bắt buộc + mục đích nuôi dưỡng bộ máy nhà nước, phân biệt với đóng góp tự nguyện cho các tổ chức xã hội khác.",
+  "law": "Không có (lý luận chung).",
+  "ref": [
+   [
+    "SL1",
+    15
+   ]
+  ]
+ },
+ {
+  "id": "N28",
+  "ch": 1,
+  "tp": "Đặc trưng và nguyên tắc của Nhà nước",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Quyền lực nhà nước, theo bài giảng, được định nghĩa là gì?",
+  "o": [
+   "Là khả năng và sức mạnh của Nhà nước có thể bắt các tổ chức và cá nhân trong xã hội phục tùng ý chí của nó.",
+   "Là quyền lực của riêng một cá nhân đứng đầu Nhà nước, không bị ràng buộc bởi pháp luật.",
+   "Là quyền lực tồn tại trong mọi hình thái xã hội, kể cả xã hội công xã nguyên thủy.",
+   "Là quyền lực chỉ được thực hiện thông qua biện pháp giáo dục, thuyết phục, không mang tính cưỡng chế."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide nêu: \"Quyền lực nhà nước là khả năng và sức mạnh của nhà nước có thể bắt các tổ chức và cá nhân trong xã hội phục tùng ý chí của nó\", được bảo đảm bằng bộ máy cưỡng chế.",
+  "w": [
+   "Đúng: bài giảng định nghĩa \"Quyền lực nhà nước là khả năng và sức mạnh của nhà nước có thể bắt các tổ chức và cá nhân trong xã hội phục tùng ý chí của nó.\"",
+   "Sai: quyền lực nhà nước ở Việt Nam là quyền lực thống nhất thuộc về Nhân dân, không phải quyền lực riêng của một cá nhân và vẫn phải vận hành trong khuôn khổ Hiến pháp, pháp luật.",
+   "Sai: quyền lực nhà nước chỉ xuất hiện cùng với Nhà nước; ở công xã nguyên thủy chưa có Nhà nước nên chưa có quyền lực nhà nước (chỉ có quyền lực xã hội của thị tộc).",
+   "Sai: quyền lực nhà nước có cả yếu tố cưỡng chế (bộ máy cưỡng chế) bên cạnh giáo dục, thuyết phục; đây là điểm khác với quyền lực xã hội thông thường."
+  ],
+  "k": "Quyền lực nhà nước = khả năng, sức mạnh buộc các chủ thể trong xã hội phục tùng ý chí của Nhà nước; là một dạng \"quyền lực công cộng đặc biệt\".",
+  "law": "Không có (lý luận chung).",
+  "ref": [
+   [
+    "SL1",
+    16
+   ]
+  ]
+ },
+ {
+  "id": "N29",
+  "ch": 1,
+  "tp": "Đặc trưng và nguyên tắc của Nhà nước",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Về mặt nội dung, quyền lực nhà nước gồm hai yếu tố hình thức cơ bản nào để vận hành?",
+  "o": [
+   "Chỉ huy và phục tùng.",
+   "Lập pháp và hành pháp.",
+   "Thuyết phục và cưỡng chế.",
+   "Trung ương và địa phương."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Theo slide \"QUYỀN LỰC CÔNG CỘNG ĐẶC BIỆT (QUYỀN LỰC NHÀ NƯỚC)\": quyền lực nhà nước có 2 yếu tố hình thức là chỉ huy và phục tùng, được thể hiện qua nội dung và hình thức tổ chức cụ thể của quyền lực nhà nước.",
+  "w": [
+   "Đúng: slide nêu \"2 yếu tố hình thức của quyền lực là chỉ huy và phục tùng\" - đây là cặp quan hệ cơ bản để quyền lực nhà nước vận hành (chủ thể ra mệnh lệnh - chủ thể phục tùng).",
+   "Sai: lập pháp - hành pháp là hai trong ba quyền (cùng tư pháp) cấu thành quyền lực nhà nước thống nhất, không phải \"yếu tố hình thức\" của quyền lực theo slide.",
+   "Sai: thuyết phục và cưỡng chế là các phương pháp thực hiện quyền lực, khác với \"yếu tố hình thức\" chỉ huy - phục tùng mà slide đề cập.",
+   "Sai: trung ương - địa phương là cách tổ chức theo cấp bậc hành chính, không phải yếu tố hình thức của quyền lực nhà nước."
+  ],
+  "k": "Quyền lực nhà nước vận hành qua quan hệ chỉ huy (chủ thể có quyền ra lệnh) - phục tùng (chủ thể phải tuân theo).",
+  "law": "Không có (lý luận chung).",
+  "ref": [
+   [
+    "SL1",
+    17
+   ]
+  ]
+ },
+ {
+  "id": "N30",
+  "ch": 1,
+  "tp": "Bộ máy nhà nước",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Khái niệm \"Bộ máy nhà nước\" theo bài giảng được hiểu là gì?",
+  "o": [
+   "Là hệ thống các cơ quan nhà nước từ trung ương xuống địa phương, được tổ chức theo những nguyên tắc chung thống nhất, tạo thành cơ chế đồng bộ để thực hiện nhiệm vụ, chức năng của Nhà nước.",
+   "Là tập hợp tất cả công dân có quyền bầu cử trong một quốc gia.",
+   "Là một cơ quan nhà nước cụ thể có thẩm quyền cao nhất, ví dụ như Quốc hội.",
+   "Là toàn bộ hệ thống pháp luật thực định đang có hiệu lực trong một quốc gia."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: Bộ máy nhà nước là hệ thống các cơ quan nhà nước từ trung ương xuống địa phương, được tổ chức theo những nguyên tắc chung thống nhất, tạo thành cơ chế đồng bộ để thực hiện các nhiệm vụ và chức năng của nhà nước.",
+  "w": [
+   "Đúng: slide định nghĩa Bộ máy nhà nước gồm 3 yếu tố: hệ thống cơ quan từ trung ương đến địa phương; tổ chức theo nguyên tắc chung thống nhất; tạo cơ chế đồng bộ thực hiện nhiệm vụ, chức năng nhà nước.",
+   "Sai: đây là khái niệm liên quan đến cử tri/Nhân dân, không phải khái niệm bộ máy nhà nước (một hệ thống cơ quan).",
+   "Sai: Quốc hội chỉ là một cơ quan nhà nước cụ thể, bộ máy nhà nước là toàn bộ hệ thống nhiều cơ quan khác nhau.",
+   "Sai: đây là khái niệm hệ thống pháp luật/pháp chế, khác với khái niệm bộ máy nhà nước (hệ thống tổ chức, con người)."
+  ],
+  "k": "Bộ máy nhà nước = hệ thống cơ quan (TW → địa phương) + nguyên tắc tổ chức thống nhất + cơ chế đồng bộ thực hiện chức năng, nhiệm vụ nhà nước.",
+  "law": "Không có (lý luận chung).",
+  "ref": [
+   [
+    "SL1",
+    19
+   ]
+  ]
+ },
+ {
+  "id": "N31",
+  "ch": 1,
+  "tp": "Bộ máy nhà nước",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Đặc điểm nào sau đây KHÔNG phải là dấu hiệu để xác định một tổ chức có phải là \"cơ quan nhà nước\" (bộ phận cấu thành bộ máy nhà nước) hay không?",
+  "o": [
+   "Tổ chức đó được thành lập và hoạt động hoàn toàn dựa trên nguồn kinh phí tự huy động từ hội viên, không nhận ngân sách nhà nước.",
+   "Là một tổ chức cấu thành bộ máy nhà nước.",
+   "Có tính chất, chức năng, nhiệm vụ, quyền hạn, cơ cấu tổ chức và hình thức hoạt động riêng.",
+   "Có thể phân biệt được với các tổ chức khác trong xã hội (ví dụ tổ chức chính trị - xã hội, tổ chức xã hội)."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide liệt kê 3 dấu hiệu của cơ quan nhà nước: (1) là một tổ chức cấu thành bộ máy nhà nước; (2) có tính chất, chức năng, nhiệm vụ, quyền hạn, cơ cấu tổ chức, hình thức riêng; (3) có thể phân biệt với các tổ chức khác. Phương án nêu \"tự huy động kinh phí từ hội viên\" là đặc điểm của một hội/đoàn thể tự nguyện, không phải của cơ quan nhà nước (vốn được bảo đảm bằng ngân sách nhà nước - từ thuế).",
+  "w": [
+   "Đúng: đây KHÔNG phải dấu hiệu slide nêu ra; thực chất cơ quan nhà nước hoạt động bằng ngân sách nhà nước (từ thuế), không phải \"tự huy động từ hội viên\" như một hội, đoàn thể.",
+   "Sai: đây là dấu hiệu slide nêu rõ (\"là một tổ chức cấu thành bộ máy nhà nước\") nên không phải đáp án cần chọn.",
+   "Sai: đây là dấu hiệu slide nêu rõ.",
+   "Sai: đây là dấu hiệu slide nêu rõ (\"có thể phân biệt với các tổ chức khác\")."
+  ],
+  "k": "Cơ quan nhà nước: bộ phận cấu thành bộ máy NN, có thẩm quyền riêng, phân biệt với tổ chức xã hội khác; được bảo đảm hoạt động bằng ngân sách nhà nước (thuế), không phải hội phí.",
+  "law": "Không có (lý luận chung).",
+  "ref": [
+   [
+    "SL1",
+    20
+   ],
+   [
+    "SL1",
+    22
+   ]
+  ]
+ },
+ {
+  "id": "N32",
+  "ch": 1,
+  "tp": "Hệ thống chính trị",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Hệ thống chính trị của nước Cộng hòa xã hội chủ nghĩa Việt Nam bao gồm những thành tố nào?",
+  "o": [
+   "Nhà nước, các Đảng phái (Đảng Cộng sản Việt Nam), các Đoàn thể, các tổ chức chính trị - xã hội, hoạt động trong khuôn khổ pháp luật hiện hành.",
+   "Chỉ bao gồm duy nhất Nhà nước và hệ thống cơ quan hành chính các cấp.",
+   "Chỉ bao gồm Đảng Cộng sản Việt Nam với tư cách là lực lượng lãnh đạo duy nhất.",
+   "Bao gồm Nhà nước và các doanh nghiệp nhà nước, không bao gồm các tổ chức chính trị - xã hội."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"Hệ thống chính trị là một cơ cấu bao gồm Nhà nước, các Đảng phái, các Đoàn thể, các tổ chức chính trị - xã hội tồn tại và hoạt động trong khuôn khổ pháp luật hiện hành, được chế định theo tư tưởng giai cấp cầm quyền, nhằm tác động vào các quá trình kinh tế - xã hội với mục đích duy trì và phát triển chế độ đó.\"",
+  "w": [
+   "Đúng: slide định nghĩa hệ thống chính trị là một cơ cấu bao gồm Nhà nước, các Đảng phái, các Đoàn thể, các tổ chức chính trị - xã hội, hoạt động trong khuôn khổ pháp luật hiện hành, được chế định theo tư tưởng giai cấp cầm quyền.",
+   "Sai: định nghĩa trong slide rộng hơn, không chỉ giới hạn ở bộ máy nhà nước/hành chính.",
+   "Sai: Đảng chỉ là một thành tố (dù giữ vai trò lãnh đạo) trong hệ thống chính trị, không phải toàn bộ hệ thống chính trị.",
+   "Sai: tổ chức chính trị - xã hội (như Mặt trận Tổ quốc, Công đoàn...) là thành tố của hệ thống chính trị theo định nghĩa slide."
+  ],
+  "k": "Hệ thống chính trị = Nhà nước + Đảng + Đoàn thể + tổ chức chính trị - xã hội, hoạt động trong khuôn khổ pháp luật.",
+  "law": "Không có (lý luận chung).",
+  "ref": [
+   [
+    "SL1",
+    43
+   ]
+  ]
+ },
+ {
+  "id": "N33",
+  "ch": 1,
+  "tp": "Hệ thống chính trị",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Mặt trận Tổ quốc Việt Nam được mô tả trong bài giảng với tính chất nào?",
+  "o": [
+   "Là tổ chức liên minh chính trị, liên hiệp tự nguyện của tổ chức chính trị, các tổ chức chính trị - xã hội, tổ chức xã hội và các cá nhân tiêu biểu trong các giai cấp, tầng lớp xã hội, dân tộc, tôn giáo, người Việt Nam định cư ở nước ngoài.",
+   "Là một cơ quan nhà nước trong bộ máy nhà nước, có chức năng lập pháp.",
+   "Là cơ quan tư pháp thực hiện quyền xét xử các tranh chấp chính trị.",
+   "Là tổ chức duy nhất có quyền giới thiệu nhân sự ứng cử đại biểu Quốc hội."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"Mặt trận Tổ quốc Việt Nam là tổ chức liên minh chính trị, liên hiệp tự nguyện của tổ chức chính trị, các tổ chức chính trị - xã hội, tổ chức xã hội và các cá nhân tiêu biểu trong các giai cấp, tầng lớp xã hội, dân tộc, tôn giáo, người Việt Nam định cư ở nước ngoài.\"",
+  "w": [
+   "Đúng: slide định nghĩa đúng nguyên văn tính chất của Mặt trận Tổ quốc Việt Nam là tổ chức liên minh chính trị, liên hiệp tự nguyện.",
+   "Sai: Mặt trận Tổ quốc là một tổ chức chính trị - xã hội trong hệ thống chính trị, không phải cơ quan nhà nước trong bộ máy nhà nước (không thuộc nhánh lập pháp/hành pháp/tư pháp).",
+   "Sai: Mặt trận Tổ quốc không phải cơ quan tư pháp và không có chức năng xét xử.",
+   "Sai: việc giới thiệu người ứng cử đại biểu Quốc hội có sự tham gia của nhiều chủ thể theo quy trình hiệp thương, Mặt trận Tổ quốc không phải chủ thể \"duy nhất\"."
+  ],
+  "k": "Mặt trận Tổ quốc Việt Nam = tổ chức liên minh chính trị, liên hiệp tự nguyện, không phải cơ quan nhà nước.",
+  "law": "Không có (lý luận chung).",
+  "ref": [
+   [
+    "SL1",
+    44
+   ]
+  ]
+ },
+ {
+  "id": "N34",
+  "ch": 1,
+  "tp": "Nguyên tắc tổ chức bộ máy nhà nước",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Nguyên tắc \"tất cả quyền lực nhà nước thuộc về Nhân dân\" trong tổ chức bộ máy nhà nước Việt Nam có cơ sở hiến định tại điều nào của Hiến pháp 2013?",
+  "o": [
+   "Điều 2 Hiến pháp năm 2013.",
+   "Điều 4 Hiến pháp năm 2013.",
+   "Điều 8 Hiến pháp năm 2013.",
+   "Điều 70 Hiến pháp năm 2013."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide xác định rõ: nguyên tắc \"tất cả quyền lực nhà nước thuộc về Nhân dân\" có cơ sở hiến định tại Điều 2 Hiến pháp năm 2013, với nội dung quyền lực nhà nước do Nhân dân, vì Nhân dân.",
+  "w": [
+   "Đúng: slide nêu rõ cơ sở hiến định của nguyên tắc \"tất cả quyền lực nhà nước thuộc về Nhân dân\" là Điều 2 Hiến pháp 2013.",
+   "Sai: Điều 4 Hiến pháp 2013 là cơ sở hiến định của nguyên tắc Đảng lãnh đạo.",
+   "Sai: Điều 8 Hiến pháp 2013 là cơ sở hiến định của nguyên tắc Nhà nước tổ chức, hoạt động và quản lý xã hội bằng Hiến pháp và pháp luật.",
+   "Sai: Điều 70 Hiến pháp 2013 quy định về nhiệm vụ, quyền hạn của Quốc hội, không phải cơ sở của nguyên tắc quyền lực thuộc về Nhân dân."
+  ],
+  "k": "Mỗi nguyên tắc tổ chức bộ máy nhà nước gắn với một điều cụ thể của Hiến pháp 2013: Điều 2 (quyền lực thuộc Nhân dân; thống nhất-phân công-phối hợp-kiểm soát), Điều 4 (Đảng lãnh đạo), Điều 8 (pháp quyền, tập trung dân chủ).",
+  "law": "Điều 2 Hiến pháp 2013.",
+  "ref": [
+   [
+    "SL1",
+    26
+   ]
+  ]
+ },
+ {
+  "id": "N35",
+  "ch": 1,
+  "tp": "Nguyên tắc tổ chức bộ máy nhà nước",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Nội dung nguyên tắc \"tất cả quyền lực nhà nước thuộc về Nhân dân\" được thể hiện qua mấy khía cạnh cơ bản theo bài giảng?",
+  "o": [
+   "Hai khía cạnh: (1) tất cả quyền lực nhà nước thuộc về Nhân dân; (2) quyền lực nhà nước do Nhân dân, vì Nhân dân.",
+   "Một khía cạnh duy nhất: Nhân dân trực tiếp quản lý mọi công việc nhà nước mà không qua cơ quan đại diện.",
+   "Ba khía cạnh: lập pháp, hành pháp và tư pháp đều do Nhân dân trực tiếp đảm nhiệm.",
+   "Bốn khía cạnh gắn với bốn cấp chính quyền: trung ương, tỉnh, huyện, xã."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide nêu nội dung nguyên tắc gồm 2 ý: (1) Tất cả quyền lực nhà nước thuộc về Nhân dân; (2) Quyền lực nhà nước do Nhân dân, vì Nhân dân - với cơ sở hiến định là Điều 2 Hiến pháp 2013.",
+  "w": [
+   "Đúng: slide trình bày nguyên tắc này qua 2 nội dung: (1) tất cả quyền lực nhà nước thuộc về Nhân dân, (2) quyền lực nhà nước do Nhân dân, vì Nhân dân.",
+   "Sai: Nhân dân thực hiện quyền lực nhà nước cả trực tiếp và thông qua các cơ quan đại diện (Quốc hội, HĐND), không chỉ trực tiếp.",
+   "Sai: ba quyền lập pháp - hành pháp - tư pháp được phân công cho các cơ quan nhà nước thực hiện (Quốc hội, Chính phủ, Tòa án), không phải Nhân dân trực tiếp đảm nhiệm cả ba.",
+   "Sai: nội dung nguyên tắc không được slide chia theo 4 cấp chính quyền."
+  ],
+  "k": "Nguyên tắc quyền lực thuộc về Nhân dân = (1) quyền lực thuộc về Nhân dân + (2) do Nhân dân, vì Nhân dân (Điều 2 HP 2013).",
+  "law": "Điều 2 Hiến pháp 2013.",
+  "ref": [
+   [
+    "SL1",
+    26
+   ]
+  ]
+ },
+ {
+  "id": "N36",
+  "ch": 1,
+  "tp": "Nguyên tắc tổ chức bộ máy nhà nước",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Nguyên tắc \"quyền lực nhà nước là thống nhất, có sự phân công, phối hợp, kiểm soát giữa các cơ quan nhà nước\" gồm mấy nội dung cơ bản?",
+  "o": [
+   "Bốn nội dung: khẳng định quyền lực nhà nước thống nhất không phân chia; quyền lực phải được phân công cho các cơ quan thực hiện; các cơ quan phải phối hợp với nhau; phải có cơ chế kiểm soát quyền lực.",
+   "Hai nội dung: phân quyền tuyệt đối giữa ba nhánh lập pháp, hành pháp, tư pháp độc lập hoàn toàn với nhau và kiểm soát lẫn nhau như mô hình tam quyền phân lập cổ điển.",
+   "Một nội dung duy nhất: quyền lực nhà nước chỉ tập trung vào Quốc hội.",
+   "Ba nội dung: quyền lập pháp, hành pháp, tư pháp hoàn toàn tách biệt và không được phối hợp với nhau."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide trình bày 4 nội dung của nguyên tắc: (1) khẳng định quyền lực nhà nước thống nhất, không phân chia, là Nhà nước của Nhân dân, do Nhân dân, vì Nhân dân; (2) quyền lực phải được phân công cho các cơ quan nhà nước thực hiện; (3) các cơ quan nhà nước phải phối hợp với nhau; (4) có cơ chế kiểm soát quyền lực.",
+  "w": [
+   "Đúng: slide trình bày 4 nội dung: (1) khẳng định QLNN thống nhất, không phân chia; (2) quyền lực phải được phân công cho các cơ quan nhà nước thực hiện; (3) các cơ quan phải phối hợp với nhau; (4) có cơ chế kiểm soát quyền lực.",
+   "Sai: mô hình Việt Nam không theo \"tam quyền phân lập\" kiểu phương Tây (ba nhánh độc lập, kiểm soát - đối trọng lẫn nhau tuyệt đối) mà là quyền lực thống nhất, có phân công, phối hợp và kiểm soát.",
+   "Sai: nguyên tắc không có nghĩa quyền lực \"chỉ tập trung vào Quốc hội\"; quyền lực nhà nước là thống nhất nhưng được phân công cho nhiều cơ quan (Quốc hội, Chính phủ, Tòa án...) thực hiện.",
+   "Sai: các cơ quan vẫn phải phối hợp với nhau khi thực hiện quyền lập pháp, hành pháp, tư pháp, không \"hoàn toàn tách biệt\"."
+  ],
+  "k": "Nguyên tắc thống nhất - phân công - phối hợp - kiểm soát: 4 nội dung, khác về bản chất với \"tam quyền phân lập\" (ba nhánh độc lập, đối trọng) của phương Tây.",
+  "law": "Điều 2 Hiến pháp 2013.",
+  "ref": [
+   [
+    "SL1",
+    28
+   ],
+   [
+    "SL1",
+    29
+   ],
+   [
+    "SL1",
+    30
+   ]
+  ]
+ },
+ {
+  "id": "N37",
+  "ch": 1,
+  "tp": "Nguyên tắc tổ chức bộ máy nhà nước",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Cơ sở hiến định của nguyên tắc \"Đảng lãnh đạo\" đối với Nhà nước và xã hội Việt Nam được quy định tại đâu?",
+  "o": [
+   "Điều 4 Hiến pháp năm 2013.",
+   "Điều 2 Hiến pháp năm 2013.",
+   "Điều 8 Hiến pháp năm 2013.",
+   "Điều 70 Hiến pháp năm 2013."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide trích dẫn Điều 4 Hiến pháp 2013: \"Đảng Cộng sản Việt Nam - Đội tiên phong của giai cấp công nhân... là lực lượng lãnh đạo Nhà nước và xã hội\", là cơ sở hiến định của nguyên tắc Đảng lãnh đạo.",
+  "w": [
+   "Đúng: slide nêu rõ cơ sở hiến định của nguyên tắc Đảng lãnh đạo là Điều 4 Hiến pháp năm 2013.",
+   "Sai: Điều 2 là cơ sở của nguyên tắc quyền lực thuộc về Nhân dân và nguyên tắc thống nhất - phân công - phối hợp - kiểm soát quyền lực.",
+   "Sai: Điều 8 là cơ sở của nguyên tắc Nhà nước tổ chức, hoạt động, quản lý xã hội bằng Hiến pháp và pháp luật.",
+   "Sai: Điều 70 quy định nhiệm vụ, quyền hạn của Quốc hội."
+  ],
+  "k": "Nguyên tắc Đảng lãnh đạo: cơ sở hiến định là Điều 4 Hiến pháp 2013.",
+  "law": "Điều 4 Hiến pháp 2013.",
+  "ref": [
+   [
+    "SL1",
+    31
+   ],
+   [
+    "SL1",
+    32
+   ]
+  ]
+ },
+ {
+  "id": "N38",
+  "ch": 1,
+  "tp": "Nguyên tắc tổ chức bộ máy nhà nước",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo bài giảng, Đảng lãnh đạo Nhà nước và xã hội thông qua những phương thức nào?",
+  "o": [
+   "Vạch ra cương lĩnh, đường lối, chủ trương, chính sách lớn; giới thiệu, đào tạo, bồi dưỡng nhân sự; kiểm tra, giám sát; và bằng phương pháp dân chủ, giáo dục, thuyết phục.",
+   "Trực tiếp ban hành văn bản quy phạm pháp luật thay cho Quốc hội và Chính phủ.",
+   "Trực tiếp xét xử các vụ án thay cho Tòa án nhân dân.",
+   "Chỉ thông qua con đường duy nhất là bầu cử đại biểu Quốc hội."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide trình bày nội dung nguyên tắc Đảng lãnh đạo qua 4 phương thức: (1) vạch ra cương lĩnh, đường lối, chủ trương, chính sách lớn; (2) giới thiệu, đào tạo, bồi dưỡng nhân sự có phẩm chất, năng lực; (3) kiểm tra, giám sát; (4) lãnh đạo bằng phương pháp dân chủ, giáo dục, thuyết phục - chứ không làm thay chức năng của các cơ quan nhà nước.",
+  "w": [
+   "Đúng: slide liệt kê 4 nội dung lãnh đạo của Đảng: vạch ra cương lĩnh, đường lối, chủ trương, chính sách lớn; giới thiệu, đào tạo, bồi dưỡng nhân sự có phẩm chất, năng lực; kiểm tra, giám sát; bằng phương pháp dân chủ, giáo dục, thuyết phục.",
+   "Sai: việc ban hành văn bản quy phạm pháp luật thuộc thẩm quyền của các cơ quan nhà nước (Quốc hội, Chính phủ...) theo Hiến pháp, pháp luật, không phải Đảng trực tiếp ban hành thay.",
+   "Sai: hoạt động xét xử là chức năng riêng của Tòa án nhân dân (quyền tư pháp), Đảng không trực tiếp xét xử thay Tòa án.",
+   "Sai: Đảng lãnh đạo bằng nhiều phương thức như đã nêu, không chỉ giới hạn ở việc tổ chức bầu cử Quốc hội."
+  ],
+  "k": "Đảng lãnh đạo Nhà nước qua: cương lĩnh/đường lối - nhân sự - kiểm tra/giám sát - phương pháp dân chủ/giáo dục/thuyết phục (không làm thay chức năng lập pháp/hành pháp/tư pháp của các cơ quan nhà nước).",
+  "law": "Điều 4 Hiến pháp 2013.",
+  "ref": [
+   [
+    "SL1",
+    33
+   ],
+   [
+    "SL1",
+    34
+   ]
+  ]
+ },
+ {
+  "id": "N39",
+  "ch": 1,
+  "tp": "Nguyên tắc tổ chức bộ máy nhà nước",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Nguyên tắc \"Nhà nước được tổ chức, hoạt động và quản lý xã hội bằng Hiến pháp và pháp luật\" có cơ sở hiến định tại điều nào?",
+  "o": [
+   "Điều 8 Hiến pháp năm 2013.",
+   "Điều 2 Hiến pháp năm 2013.",
+   "Điều 4 Hiến pháp năm 2013.",
+   "Điều 102 Hiến pháp năm 2013."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide trích Điều 8 Hiến pháp 2013: \"Nhà nước được tổ chức và hoạt động theo Hiến pháp và pháp luật, quản lý xã hội bằng Hiến pháp và pháp luật, thực hiện nguyên tắc tập trung dân chủ.\"",
+  "w": [
+   "Đúng: slide xác định cơ sở hiến định của nguyên tắc này là Điều 8 Hiến pháp 2013.",
+   "Sai: Điều 2 là cơ sở của nguyên tắc quyền lực thuộc về Nhân dân và thống nhất - phân công - phối hợp - kiểm soát.",
+   "Sai: Điều 4 là cơ sở của nguyên tắc Đảng lãnh đạo.",
+   "Sai: Điều 102 Hiến pháp 2013 quy định về Tòa án nhân dân, không liên quan đến nguyên tắc pháp quyền."
+  ],
+  "k": "Nguyên tắc pháp quyền (tổ chức, hoạt động, quản lý xã hội bằng Hiến pháp, pháp luật) và nguyên tắc tập trung dân chủ đều có cơ sở hiến định tại Điều 8 Hiến pháp 2013.",
+  "law": "Điều 8 Hiến pháp 2013.",
+  "ref": [
+   [
+    "SL1",
+    35
+   ],
+   [
+    "SL1",
+    36
+   ]
+  ]
+ },
+ {
+  "id": "N40",
+  "ch": 1,
+  "tp": "Nguyên tắc tổ chức bộ máy nhà nước",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Nội dung cốt lõi của nguyên tắc Nhà nước tổ chức, hoạt động, quản lý xã hội bằng Hiến pháp và pháp luật là gì?",
+  "o": [
+   "Pháp luật là chuẩn mực cao nhất trong tổ chức và hoạt động của bộ máy nhà nước; các nhà chức trách phải sử dụng pháp luật để thực hiện hoạt động quản lý xã hội.",
+   "Pháp luật chỉ áp dụng cho công dân, còn bộ máy nhà nước có thể hành động theo mệnh lệnh của người đứng đầu cơ quan mà không cần căn cứ pháp luật.",
+   "Hiến pháp chỉ có giá trị tuyên ngôn chính trị, không có hiệu lực pháp lý bắt buộc đối với các cơ quan nhà nước.",
+   "Nguyên tắc này chỉ áp dụng cho các cơ quan hành pháp, không áp dụng cho Quốc hội và Tòa án."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: nội dung nguyên tắc gồm (1) pháp luật là chuẩn mực cao nhất trong tổ chức, hoạt động của bộ máy nhà nước, (2) các nhà chức trách phải sử dụng pháp luật để thực hiện hoạt động quản lý xã hội - áp dụng cho toàn bộ bộ máy nhà nước.",
+  "w": [
+   "Đúng: slide nêu nội dung nguyên tắc gồm: pháp luật là chuẩn mực cao nhất trong tổ chức và hoạt động của bộ máy nhà nước; các nhà chức trách phải sử dụng pháp luật để quản lý xã hội.",
+   "Sai: nguyên tắc này áp dụng cho chính bộ máy nhà nước (buộc Nhà nước hoạt động trong khuôn khổ pháp luật), không loại trừ cơ quan nhà nước khỏi phạm vi điều chỉnh.",
+   "Sai: Hiến pháp là đạo luật gốc, có hiệu lực pháp lý cao nhất, bắt buộc thực hiện đối với mọi cơ quan nhà nước, tổ chức, cá nhân - không chỉ là tuyên ngôn chính trị.",
+   "Sai: nguyên tắc áp dụng cho toàn bộ bộ máy nhà nước, bao gồm cả Quốc hội (lập pháp) và Tòa án (tư pháp), không riêng cơ quan hành pháp."
+  ],
+  "k": "Nguyên tắc pháp quyền: pháp luật là chuẩn mực cao nhất, ràng buộc chính Nhà nước khi tổ chức, hoạt động, quản lý xã hội.",
+  "law": "Điều 8 Hiến pháp 2013.",
+  "ref": [
+   [
+    "SL1",
+    37
+   ]
+  ]
+ },
+ {
+  "id": "N41",
+  "ch": 1,
+  "tp": "Nguyên tắc tổ chức bộ máy nhà nước",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo nguyên tắc tập trung dân chủ, mối quan hệ nào sau đây là ĐÚNG?",
+  "o": [
+   "Quyết định của cơ quan nhà nước cấp trên có tính bắt buộc đối với cơ quan nhà nước cấp dưới; trong cơ quan làm việc theo chế độ tập thể thì thiểu số phục tùng đa số, còn theo chế độ thủ trưởng thì nhân viên phục tùng thủ trưởng.",
+   "Quyết định của cơ quan nhà nước cấp dưới có tính bắt buộc đối với cơ quan nhà nước cấp trên.",
+   "Mọi cơ quan nhà nước đều làm việc theo chế độ tập thể, không có cơ quan nào làm việc theo chế độ thủ trưởng.",
+   "Các cơ quan đại diện quyền lực nhà nước do cấp trên bổ nhiệm, không do Nhân dân bầu ra."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide liệt kê 3 nội dung nguyên tắc tập trung dân chủ: (1) cơ quan đại diện quyền lực nhà nước do Nhân dân trực tiếp bầu ra; (2) quyết định của CQNN trung ương/cấp trên có tính bắt buộc với CQNN địa phương/cấp dưới; (3) cơ quan làm việc theo chế độ tập thể thì thiểu số phục tùng đa số, theo chế độ thủ trưởng thì nhân viên phục tùng thủ trưởng.",
+  "w": [
+   "Đúng: slide nêu 3 nội dung của nguyên tắc tập trung dân chủ, trong đó có: quyết định của cơ quan TW/cấp trên có tính bắt buộc với cơ quan địa phương/cấp dưới; chế độ tập thể thì thiểu số phục tùng đa số, chế độ thủ trưởng thì nhân viên phục tùng thủ trưởng.",
+   "Sai: đây ngược với nội dung nguyên tắc tập trung dân chủ (cấp dưới phục tùng cấp trên, không phải ngược lại).",
+   "Sai: slide không khẳng định \"mọi cơ quan\" chỉ làm việc theo chế độ tập thể; thực tế có cơ quan làm việc theo chế độ tập thể (ví dụ Chính phủ, Quốc hội) và có cơ quan theo chế độ thủ trưởng (ví dụ Bộ do Bộ trưởng đứng đầu).",
+   "Sai: một nội dung khác của nguyên tắc tập trung dân chủ là \"các cơ quan đại diện quyền lực nhà nước đều do Nhân dân trực tiếp bầu ra\", không phải do cấp trên bổ nhiệm."
+  ],
+  "k": "Tập trung dân chủ: (1) đại biểu do dân bầu, (2) cấp dưới phục tùng cấp trên, (3) thiểu số phục tùng đa số (tập thể) hoặc nhân viên phục tùng thủ trưởng (chế độ thủ trưởng).",
+  "law": "Điều 8 Hiến pháp 2013.",
+  "ref": [
+   [
+    "SL1",
+    38
+   ]
+  ]
+ },
+ {
+  "id": "N42",
+  "ch": 1,
+  "tp": "Bộ máy nhà nước",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo Điều 69 Hiến pháp 2013, Quốc hội có những tính chất nào?",
+  "o": [
+   "Là cơ quan đại biểu cao nhất của Nhân dân, cơ quan quyền lực nhà nước cao nhất của nước Cộng hòa xã hội chủ nghĩa Việt Nam.",
+   "Là cơ quan hành chính nhà nước cao nhất, chấp hành Hiến pháp và pháp luật.",
+   "Là cơ quan xét xử cao nhất, thực hiện quyền tư pháp.",
+   "Là cơ quan thực hành quyền công tố và kiểm sát hoạt động tư pháp."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Theo Điều 69 Hiến pháp 2013, Quốc hội có hai tính chất: là cơ quan đại biểu/đại diện cao nhất của Nhân dân; là cơ quan quyền lực nhà nước cao nhất của nước Cộng hòa xã hội chủ nghĩa Việt Nam.",
+  "w": [
+   "Đúng: Điều 69 Hiến pháp 2013 quy định Quốc hội là cơ quan đại biểu cao nhất của Nhân dân, cơ quan quyền lực nhà nước cao nhất của nước Cộng hòa xã hội chủ nghĩa Việt Nam.",
+   "Sai: đây là tính chất của Chính phủ (Điều 94 Hiến pháp 2013), không phải Quốc hội.",
+   "Sai: đây là tính chất của Tòa án nhân dân (Điều 102 Hiến pháp 2013).",
+   "Sai: đây là chức năng của Viện kiểm sát nhân dân (Điều 109 Hiến pháp 2013)."
+  ],
+  "k": "Quốc hội (Điều 69 HP 2013): cơ quan đại biểu cao nhất của Nhân dân + cơ quan quyền lực nhà nước cao nhất.",
+  "law": "Điều 69 Hiến pháp 2013.",
+  "ref": [
+   [
+    "SL1",
+    46
+   ]
+  ]
+ },
+ {
+  "id": "N43",
+  "ch": 1,
+  "tp": "Bộ máy nhà nước",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Quốc hội Việt Nam được trao thực hiện những chức năng nào theo bài giảng?",
+  "o": [
+   "Thực hiện quyền lập hiến, quyền lập pháp; quyết định các vấn đề quan trọng của đất nước; giám sát tối cao đối với hoạt động của Nhà nước.",
+   "Thực hiện quyền hành pháp, tổ chức thi hành Hiến pháp và pháp luật.",
+   "Thực hiện quyền tư pháp, xét xử các vụ án.",
+   "Thực hành quyền công tố, kiểm sát hoạt động tư pháp."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: Quốc hội được trao ba chức năng: (1) thực hiện quyền lập pháp (lập hiến); (2) quyết định các vấn đề quan trọng của đất nước; (3) giám sát tối cao đối với hoạt động Nhà nước.",
+  "w": [
+   "Đúng: slide nêu Quốc hội có 3 chức năng: thực hiện quyền lập hiến/lập pháp; quyết định các vấn đề quan trọng của đất nước; giám sát tối cao đối với hoạt động Nhà nước.",
+   "Sai: quyền hành pháp thuộc về Chính phủ, không phải chức năng của Quốc hội.",
+   "Sai: quyền tư pháp (xét xử) thuộc về Tòa án nhân dân.",
+   "Sai: quyền công tố, kiểm sát hoạt động tư pháp thuộc về Viện kiểm sát nhân dân."
+  ],
+  "k": "Ba chức năng của Quốc hội: lập hiến/lập pháp - quyết định vấn đề quan trọng - giám sát tối cao.",
+  "law": "Điều 69, 70 Hiến pháp 2013.",
+  "ref": [
+   [
+    "SL1",
+    47
+   ]
+  ]
+ },
+ {
+  "id": "N44",
+  "ch": 1,
+  "tp": "Bộ máy nhà nước",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo Điều 113 Hiến pháp 2013, Hội đồng nhân dân là:",
+  "o": [
+   "Cơ quan quyền lực nhà nước ở địa phương, đại diện cho ý chí, nguyện vọng và quyền làm chủ của Nhân dân, do Nhân dân địa phương bầu ra, chịu trách nhiệm trước Nhân dân địa phương và cơ quan nhà nước cấp trên.",
+   "Cơ quan hành chính nhà nước ở địa phương, là cơ quan chấp hành của Hội đồng nhân dân cùng cấp.",
+   "Cơ quan xét xử ở địa phương, thực hiện quyền tư pháp tại địa phương.",
+   "Cơ quan đại diện của Chính phủ đặt tại địa phương để giám sát Ủy ban nhân dân."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Theo Điều 113 Hiến pháp 2013: HĐND là cơ quan quyền lực nhà nước ở địa phương, đại diện cho ý chí, nguyện vọng và quyền làm chủ của Nhân dân, do Nhân dân địa phương bầu ra, chịu trách nhiệm trước Nhân dân địa phương và cơ quan nhà nước cấp trên.",
+  "w": [
+   "Đúng: Điều 113 Hiến pháp 2013 quy định HĐND là cơ quan quyền lực nhà nước ở địa phương, đại diện cho ý chí, nguyện vọng, quyền làm chủ của Nhân dân, do Nhân dân địa phương bầu, chịu trách nhiệm trước Nhân dân địa phương và cơ quan nhà nước cấp trên.",
+   "Sai: đây là tính chất của Ủy ban nhân dân (Điều 114 Hiến pháp 2013), không phải HĐND.",
+   "Sai: HĐND không phải cơ quan xét xử; chức năng xét xử thuộc Tòa án nhân dân.",
+   "Sai: HĐND là cơ quan quyền lực nhà nước ở địa phương do dân bầu, không phải cơ quan đại diện của Chính phủ."
+  ],
+  "k": "HĐND = cơ quan quyền lực nhà nước + cơ quan dân cử ở địa phương; phân biệt với UBND = cơ quan chấp hành + cơ quan hành chính nhà nước ở địa phương.",
+  "law": "Điều 113 Hiến pháp 2013.",
+  "ref": [
+   [
+    "SL1",
+    49
+   ],
+   [
+    "SL1",
+    50
+   ]
+  ]
+ },
+ {
+  "id": "N45",
+  "ch": 1,
+  "tp": "Bộ máy nhà nước",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Hội đồng nhân dân được mô tả là \"cơ quan duy nhất ở địa phương do cử tri địa phương trực tiếp bầu ra; đại diện tiêu biểu nhất cho tiếng nói, ý chí của nhân dân địa phương\". Nhận định này giúp phân biệt HĐND với cơ quan nào sau đây ngay tại địa phương?",
+  "o": [
+   "Ủy ban nhân dân cùng cấp - là cơ quan do Hội đồng nhân dân cùng cấp bầu ra (gián tiếp), không do cử tri trực tiếp bầu.",
+   "Tòa án nhân dân cấp tỉnh - do Quốc hội bầu ra.",
+   "Viện kiểm sát nhân dân cấp tỉnh - do Chủ tịch nước bổ nhiệm.",
+   "Mặt trận Tổ quốc Việt Nam cấp tỉnh - do các tổ chức thành viên hiệp thương cử ra."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide nhấn mạnh: HĐND là cơ quan duy nhất ở địa phương do cử tri địa phương trực tiếp bầu ra, trong khi UBND (cơ quan chấp hành của HĐND, cơ quan hành chính nhà nước ở địa phương) do chính HĐND cùng cấp bầu ra - tức bầu gián tiếp, không phải cử tri trực tiếp bầu UBND.",
+  "w": [
+   "Đúng: UBND là cơ quan chấp hành của HĐND cùng cấp, do HĐND bầu ra (bầu gián tiếp qua đại biểu dân cử), khác với HĐND - cơ quan duy nhất ở địa phương do chính cử tri trực tiếp bầu.",
+   "Sai: Thẩm phán TAND cấp tỉnh không do Quốc hội trực tiếp bầu theo quy trình như đại biểu HĐND; đây không phải điểm so sánh mà bài giảng nêu ra.",
+   "Sai: việc bổ nhiệm nhân sự VKSND không phải là nội dung so sánh trực tiếp với tính chất \"do cử tri bầu\" của HĐND trong bài giảng.",
+   "Sai: Mặt trận Tổ quốc không phải là cơ quan nhà nước trong bộ máy nhà nước nên không phải đối tượng so sánh \"bầu cử\" với HĐND trong bối cảnh câu hỏi."
+  ],
+  "k": "Chỉ đại biểu HĐND (và đại biểu Quốc hội) do cử tri trực tiếp bầu; UBND do HĐND cùng cấp bầu (gián tiếp).",
+  "law": "Điều 113, 114 Hiến pháp 2013.",
+  "ref": [
+   [
+    "SL1",
+    50
+   ],
+   [
+    "SL1",
+    51
+   ]
+  ]
+ },
+ {
+  "id": "N46",
+  "ch": 1,
+  "tp": "Bộ máy nhà nước",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo Điều 86 Hiến pháp 2013, Chủ tịch nước có vị trí, vai trò gì?",
+  "o": [
+   "Là người đứng đầu Nhà nước, thay mặt nước Cộng hòa xã hội chủ nghĩa Việt Nam về đối nội và đối ngoại.",
+   "Là người đứng đầu Chính phủ, chịu trách nhiệm trước Quốc hội về hoạt động của Chính phủ.",
+   "Là người đứng đầu Quốc hội, chủ tọa các kỳ họp Quốc hội.",
+   "Là người đứng đầu Tòa án nhân dân tối cao, trực tiếp xét xử các vụ án đặc biệt nghiêm trọng."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Theo Điều 86 Hiến pháp 2013, Chủ tịch nước là người đứng đầu Nhà nước, thay mặt nước Cộng hòa xã hội chủ nghĩa Việt Nam về đối nội và đối ngoại.",
+  "w": [
+   "Đúng: Điều 86 Hiến pháp 2013 quy định Chủ tịch nước là người đứng đầu Nhà nước, thay mặt nước Cộng hòa xã hội chủ nghĩa Việt Nam về đối nội và đối ngoại.",
+   "Sai: người đứng đầu Chính phủ, chịu trách nhiệm trước Quốc hội về hoạt động của Chính phủ là Thủ tướng Chính phủ, không phải Chủ tịch nước.",
+   "Sai: người chủ tọa các kỳ họp Quốc hội là Chủ tịch Quốc hội.",
+   "Sai: người đứng đầu Tòa án nhân dân tối cao là Chánh án Tòa án nhân dân tối cao; Chủ tịch nước không trực tiếp xét xử."
+  ],
+  "k": "Chủ tịch nước (Điều 86 HP 2013) = người đứng đầu Nhà nước, đại diện đối nội và đối ngoại - khác với Thủ tướng (đứng đầu Chính phủ) và Chủ tịch Quốc hội (đứng đầu Quốc hội).",
+  "law": "Điều 86 Hiến pháp 2013.",
+  "ref": [
+   [
+    "SL1",
+    53
+   ]
+  ]
+ },
+ {
+  "id": "N47",
+  "ch": 1,
+  "tp": "Bộ máy nhà nước",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo Điều 94 Hiến pháp 2013, Chính phủ có tính chất nào?",
+  "o": [
+   "Là cơ quan hành chính nhà nước cao nhất của nước Cộng hòa xã hội chủ nghĩa Việt Nam, thực hiện quyền hành pháp, là cơ quan chấp hành của Quốc hội.",
+   "Là cơ quan quyền lực nhà nước cao nhất, thực hiện quyền lập pháp.",
+   "Là cơ quan xét xử cao nhất, thực hiện quyền tư pháp.",
+   "Là cơ quan đại diện cho ý chí, nguyện vọng của Nhân dân cả nước."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Theo Điều 94 Hiến pháp 2013: Chính phủ là cơ quan hành chính nhà nước cao nhất của nước Cộng hòa xã hội chủ nghĩa Việt Nam, thực hiện quyền hành pháp, là cơ quan chấp hành của Quốc hội.",
+  "w": [
+   "Đúng: Điều 94 Hiến pháp 2013 quy định Chính phủ là cơ quan hành chính nhà nước cao nhất, thực hiện quyền hành pháp, là cơ quan chấp hành của Quốc hội.",
+   "Sai: cơ quan quyền lực nhà nước cao nhất, thực hiện quyền lập pháp là Quốc hội, không phải Chính phủ.",
+   "Sai: cơ quan xét xử, thực hiện quyền tư pháp là Tòa án nhân dân.",
+   "Sai: cơ quan đại diện cho ý chí, nguyện vọng của Nhân dân cả nước (ở tầm quốc gia) là Quốc hội."
+  ],
+  "k": "Chính phủ (Điều 94 HP 2013): cơ quan hành chính NN cao nhất + thực hiện quyền hành pháp + cơ quan chấp hành của Quốc hội.",
+  "law": "Điều 94 Hiến pháp 2013.",
+  "ref": [
+   [
+    "SL1",
+    55
+   ]
+  ]
+ },
+ {
+  "id": "N48",
+  "ch": 1,
+  "tp": "Bộ máy nhà nước",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Chính phủ có những chức năng nào theo bài giảng?",
+  "o": [
+   "Tổ chức thi hành Hiến pháp và pháp luật; hoạch định chính sách quốc gia, trình dự án luật, pháp lệnh.",
+   "Giám sát tối cao đối với hoạt động của Nhà nước; quyết định các vấn đề quan trọng của đất nước.",
+   "Thực hành quyền công tố; kiểm sát hoạt động tư pháp.",
+   "Xét xử sơ thẩm, phúc thẩm các vụ án hình sự, dân sự."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: Chính phủ có chức năng tổ chức thi hành Hiến pháp và pháp luật; hoạch định chính sách quốc gia, trình dự án luật, pháp lệnh - thể hiện đúng vai trò cơ quan hành pháp, chấp hành của Quốc hội.",
+  "w": [
+   "Đúng: slide nêu Chính phủ có các chức năng: tổ chức thi hành Hiến pháp và pháp luật; hoạch định chính sách quốc gia, trình dự án luật, pháp lệnh.",
+   "Sai: đây là chức năng của Quốc hội, không phải Chính phủ.",
+   "Sai: đây là chức năng của Viện kiểm sát nhân dân.",
+   "Sai: đây là chức năng của Tòa án nhân dân."
+  ],
+  "k": "Chức năng Chính phủ: tổ chức thi hành Hiến pháp/pháp luật + hoạch định chính sách, trình dự án luật - gắn với vai trò cơ quan hành pháp.",
+  "law": "Điều 94, 96 Hiến pháp 2013.",
+  "ref": [
+   [
+    "SL1",
+    56
+   ]
+  ]
+ },
+ {
+  "id": "N49",
+  "ch": 1,
+  "tp": "Bộ máy nhà nước",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo Điều 114 Hiến pháp 2013, Ủy ban nhân dân có tính chất nào?",
+  "o": [
+   "Là cơ quan chấp hành của Hội đồng nhân dân cùng cấp, là cơ quan hành chính nhà nước tại địa phương.",
+   "Là cơ quan quyền lực nhà nước ở địa phương, do cử tri địa phương trực tiếp bầu ra.",
+   "Là cơ quan đại diện cho ý chí, nguyện vọng của Nhân dân địa phương.",
+   "Là cơ quan xét xử ở địa phương, thực hiện quyền tư pháp tại địa phương."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Theo Điều 114 Hiến pháp 2013: UBND là cơ quan chấp hành của HĐND cùng cấp, là cơ quan hành chính nhà nước tại địa phương.",
+  "w": [
+   "Đúng: Điều 114 Hiến pháp 2013 quy định UBND là cơ quan chấp hành của HĐND cùng cấp, là cơ quan hành chính nhà nước ở địa phương.",
+   "Sai: cơ quan quyền lực nhà nước ở địa phương, do cử tri trực tiếp bầu là HĐND (Điều 113), không phải UBND.",
+   "Sai: cơ quan đại diện cho ý chí, nguyện vọng của Nhân dân địa phương là HĐND.",
+   "Sai: UBND không phải cơ quan xét xử; chức năng xét xử thuộc Tòa án nhân dân."
+  ],
+  "k": "UBND (Điều 114 HP 2013) = cơ quan chấp hành của HĐND + cơ quan hành chính nhà nước ở địa phương (được HĐND cùng cấp bầu ra).",
+  "law": "Điều 114 Hiến pháp 2013.",
+  "ref": [
+   [
+    "SL1",
+    57
+   ]
+  ]
+ },
+ {
+  "id": "N50",
+  "ch": 1,
+  "tp": "Bộ máy nhà nước",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Nhiệm kỳ của Ủy ban nhân dân ở một cấp chính quyền địa phương được xác định như thế nào?",
+  "o": [
+   "Theo nhiệm kỳ của Hội đồng nhân dân cùng cấp; khi HĐND hết nhiệm kỳ, UBND tiếp tục làm nhiệm vụ cho đến khi HĐND khóa mới bầu ra UBND khóa mới.",
+   "Là 5 năm cố định, độc lập hoàn toàn với nhiệm kỳ của Hội đồng nhân dân cùng cấp.",
+   "Do Chính phủ ấn định riêng cho từng địa phương, không phụ thuộc Hội đồng nhân dân.",
+   "Chấm dứt ngay lập tức khi Hội đồng nhân dân cùng cấp hết nhiệm kỳ, không có giai đoạn chuyển tiếp."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"Nhiệm kỳ của Ủy ban nhân dân ở cấp chính quyền địa phương theo nhiệm kỳ của Hội đồng nhân dân cùng cấp. Khi Hội đồng nhân dân hết nhiệm kỳ, Ủy ban nhân dân tiếp tục làm nhiệm vụ cho đến khi Hội đồng nhân dân khóa mới bầu ra Ủy ban nhân dân khóa mới.\"",
+  "w": [
+   "Đúng: bài giảng nêu nhiệm kỳ UBND theo nhiệm kỳ HĐND cùng cấp; khi HĐND hết nhiệm kỳ, UBND vẫn tiếp tục làm nhiệm vụ cho đến khi HĐND khóa mới bầu ra UBND khóa mới (bảo đảm hoạt động hành chính liên tục).",
+   "Sai: nhiệm kỳ UBND gắn liền, phụ thuộc vào nhiệm kỳ HĐND cùng cấp (vì UBND do HĐND bầu ra), không phải một con số cố định độc lập.",
+   "Sai: nhiệm kỳ UBND không do Chính phủ tự ấn định độc lập mà gắn với nhiệm kỳ HĐND cùng cấp theo quy định của Hiến pháp, pháp luật.",
+   "Sai: để tránh khoảng trống quyền lực hành chính, UBND tiếp tục làm nhiệm vụ cho đến khi có UBND khóa mới, không chấm dứt ngay lập tức."
+  ],
+  "k": "Nhiệm kỳ UBND gắn với nhiệm kỳ HĐND cùng cấp; có giai đoạn UBND cũ tiếp tục hoạt động để bảo đảm tính liên tục của bộ máy hành chính địa phương.",
+  "law": "Không có (lý luận chung, bài giảng).",
+  "ref": [
+   [
+    "SL1",
+    59
+   ]
+  ]
+ },
+ {
+  "id": "N51",
+  "ch": 1,
+  "tp": "Bộ máy nhà nước",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo Điều 102 Hiến pháp 2013, Tòa án nhân dân có vị trí, chức năng gì?",
+  "o": [
+   "Là cơ quan xét xử của nước Cộng hòa xã hội chủ nghĩa Việt Nam, thực hiện quyền tư pháp.",
+   "Là cơ quan hành chính nhà nước cao nhất, thực hiện quyền hành pháp.",
+   "Là cơ quan quyền lực nhà nước cao nhất, thực hiện quyền lập pháp.",
+   "Là cơ quan thực hành quyền công tố, kiểm sát hoạt động tư pháp."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Theo Điều 102 Hiến pháp 2013: Tòa án nhân dân là cơ quan xét xử của nước Cộng hòa xã hội chủ nghĩa Việt Nam, thực hiện quyền tư pháp.",
+  "w": [
+   "Đúng: Điều 102 Hiến pháp 2013 quy định Tòa án nhân dân là cơ quan xét xử của nước Cộng hòa xã hội chủ nghĩa Việt Nam, thực hiện quyền tư pháp.",
+   "Sai: cơ quan hành chính nhà nước cao nhất, thực hiện quyền hành pháp là Chính phủ.",
+   "Sai: cơ quan quyền lực nhà nước cao nhất, thực hiện quyền lập pháp là Quốc hội.",
+   "Sai: cơ quan thực hành quyền công tố, kiểm sát hoạt động tư pháp là Viện kiểm sát nhân dân (Điều 109 Hiến pháp 2013)."
+  ],
+  "k": "Tòa án nhân dân (Điều 102 HP 2013) = cơ quan xét xử, thực hiện quyền tư pháp.",
+  "law": "Điều 102 Hiến pháp 2013.",
+  "ref": [
+   [
+    "SL1",
+    60
+   ]
+  ]
+ },
+ {
+  "id": "N52",
+  "ch": 1,
+  "tp": "Bộ máy nhà nước",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Hệ thống Tòa án nhân dân Việt Nam, theo sơ đồ bài giảng, được tổ chức theo các cấp nào?",
+  "o": [
+   "Tòa án nhân dân tối cao; Tòa án nhân dân cấp tỉnh; Tòa án nhân dân khu vực; và hệ thống Tòa án quân sự (trung ương, quân khu, khu vực).",
+   "Chỉ có hai cấp: Tòa án nhân dân tối cao và Tòa án nhân dân cấp xã.",
+   "Chỉ có Tòa án nhân dân tối cao, không có tòa án nào ở địa phương.",
+   "Tòa án nhân dân được tổ chức hoàn toàn theo đơn vị hành chính xã, phường."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Sơ đồ bài giảng thể hiện hệ thống TAND: TAND tối cao → TAND cấp tỉnh → TAND khu vực (thay cho cấp huyện trước đây), song song với hệ thống Tòa án quân sự (trung ương - quân khu - khu vực) và các Toà Phúc thẩm TANDTC tại Hà Nội, Đà Nẵng, TP.HCM.",
+  "w": [
+   "Đúng: sơ đồ bài giảng thể hiện hệ thống TAND gồm: TAND tối cao, TAND cấp tỉnh, TAND khu vực, cùng hệ thống Tòa án quân sự trung ương - quân khu - khu vực, và các Tòa Phúc thẩm TANDTC.",
+   "Sai: không có \"Tòa án nhân dân cấp xã\" trong sơ đồ; hệ thống tòa án không tổ chức đến cấp xã.",
+   "Sai: ngoài TAND tối cao còn có TAND cấp tỉnh, TAND khu vực và Tòa án quân sự các cấp theo sơ đồ.",
+   "Sai: hệ thống TAND tổ chức theo mô hình riêng (tối cao - cấp tỉnh - khu vực), không hoàn toàn trùng với đơn vị hành chính xã, phường."
+  ],
+  "k": "Hệ thống TAND: tối cao - cấp tỉnh - khu vực + hệ thống tòa án quân sự riêng (trung ương - quân khu - khu vực).",
+  "law": "Luật Tổ chức TAND.",
+  "ref": [
+   [
+    "SL1",
+    40
+   ],
+   [
+    "SL1",
+    41
+   ]
+  ]
+ },
+ {
+  "id": "N53",
+  "ch": 1,
+  "tp": "Bộ máy nhà nước",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo Điều 109 Hiến pháp 2013, Viện kiểm sát nhân dân có chức năng gì?",
+  "o": [
+   "Thực hành quyền công tố và kiểm sát hoạt động tư pháp.",
+   "Thực hiện quyền tư pháp, trực tiếp xét xử các vụ án.",
+   "Thực hiện quyền hành pháp, quản lý nhà nước về an ninh, trật tự.",
+   "Thực hiện quyền giám sát tối cao đối với toàn bộ hoạt động của Nhà nước."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Theo Điều 109 Hiến pháp 2013: Viện kiểm sát nhân dân thực hành quyền công tố, kiểm sát hoạt động tư pháp.",
+  "w": [
+   "Đúng: Điều 109 Hiến pháp 2013 quy định VKSND thực hành quyền công tố, kiểm sát hoạt động tư pháp.",
+   "Sai: quyền tư pháp (xét xử) thuộc về Tòa án nhân dân, không phải Viện kiểm sát.",
+   "Sai: quyền hành pháp, quản lý nhà nước về an ninh trật tự thuộc hệ thống cơ quan hành chính nhà nước (Bộ Công an, UBND...), không phải chức năng của VKSND.",
+   "Sai: quyền giám sát tối cao đối với hoạt động của Nhà nước thuộc về Quốc hội, không phải Viện kiểm sát nhân dân."
+  ],
+  "k": "VKSND (Điều 109 HP 2013) = thực hành quyền công tố + kiểm sát hoạt động tư pháp.",
+  "law": "Điều 109 Hiến pháp 2013.",
+  "ref": [
+   [
+    "SL1",
+    61
+   ]
+  ]
+ },
+ {
+  "id": "N54",
+  "ch": 1,
+  "tp": "Bộ máy nhà nước",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Hội đồng bầu cử quốc gia và Kiểm toán nhà nước được xếp vào nhóm cơ quan nào trong bộ máy nhà nước Việt Nam?",
+  "o": [
+   "Cơ quan hiến định độc lập - không thuộc hệ thống lập pháp, hành pháp hay tư pháp, do Hiến pháp quy định và hoạt động độc lập, chỉ tuân theo pháp luật.",
+   "Cơ quan thuộc hệ thống hành pháp, chịu sự quản lý trực tiếp của Chính phủ.",
+   "Cơ quan thuộc hệ thống tư pháp, chịu sự quản lý của Tòa án nhân dân tối cao.",
+   "Cơ quan thuộc Quốc hội, là các Ủy ban của Quốc hội."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide xếp Hội đồng bầu cử quốc gia và Kiểm toán nhà nước vào nhóm \"Cơ quan hiến định độc lập\" - đây là điểm mới của Hiến pháp 2013 so với Hiến pháp 1992, nhằm bảo đảm tính độc lập, khách quan trong tổ chức bầu cử và kiểm toán ngân sách nhà nước.",
+  "w": [
+   "Đúng: slide xếp Hội đồng bầu cử quốc gia và Kiểm toán nhà nước vào nhóm \"Cơ quan hiến định độc lập\" - không thuộc ba nhánh lập pháp, hành pháp, tư pháp truyền thống.",
+   "Sai: hai cơ quan này không chịu sự quản lý trực tiếp của Chính phủ như các cơ quan thuộc hệ thống hành pháp.",
+   "Sai: hai cơ quan này không thuộc hệ thống tư pháp và không chịu sự quản lý của TANDTC.",
+   "Sai: Hội đồng bầu cử quốc gia và Kiểm toán nhà nước là cơ quan hiến định độc lập do Hiến pháp quy định riêng, không phải các Ủy ban trực thuộc, giúp việc cho Quốc hội."
+  ],
+  "k": "Cơ quan hiến định độc lập (Hội đồng bầu cử quốc gia, Kiểm toán nhà nước): không thuộc lập pháp/hành pháp/tư pháp, do Hiến pháp quy định riêng, hoạt động độc lập.",
+  "law": "Hiến pháp 2013 (quy định về Hội đồng bầu cử quốc gia, Kiểm toán nhà nước).",
+  "ref": [
+   [
+    "SL1",
+    62
+   ]
+  ]
+ },
+ {
+  "id": "N55",
+  "ch": 1,
+  "tp": "Bộ máy nhà nước",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Việc Hiến pháp 2013 quy định Hội đồng bầu cử quốc gia và Kiểm toán nhà nước là \"cơ quan hiến định độc lập\" (không thuộc hẳn về lập pháp, hành pháp hay tư pháp) phản ánh điều gì trong tổ chức bộ máy nhà nước Việt Nam?",
+  "o": [
+   "Bộ máy nhà nước Việt Nam không chỉ gồm ba nhánh quyền lực truyền thống (lập pháp, hành pháp, tư pháp) mà còn có thêm nhóm cơ quan hiến định độc lập để thực hiện các chức năng đặc thù cần tính độc lập, khách quan cao.",
+   "Hội đồng bầu cử quốc gia và Kiểm toán nhà nước thực chất chỉ là các đơn vị giúp việc nội bộ của Quốc hội, không có vị trí hiến định riêng.",
+   "Việt Nam đã chính thức áp dụng mô hình \"tam quyền phân lập\" kiểu phương Tây với ba nhánh quyền lực độc lập, đối trọng nhau.",
+   "Hai cơ quan này có quyền phủ quyết các đạo luật do Quốc hội ban hành."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Việc ghi nhận \"cơ quan hiến định độc lập\" là điểm mới của Hiến pháp 2013, thể hiện bộ máy nhà nước Việt Nam, bên cạnh việc tổ chức quyền lực thống nhất có phân công - phối hợp - kiểm soát giữa lập pháp, hành pháp, tư pháp, còn có thêm nhóm cơ quan đặc thù để bảo đảm tính khách quan, độc lập cho những lĩnh vực quan trọng (bầu cử, kiểm toán ngân sách).",
+  "w": [
+   "Đúng: sự xuất hiện của \"cơ quan hiến định độc lập\" trong Hiến pháp 2013 cho thấy bộ máy nhà nước Việt Nam có thêm nhóm cơ quan thứ tư, bên cạnh lập pháp - hành pháp - tư pháp, nhằm bảo đảm tính độc lập, khách quan khi thực hiện các nhiệm vụ đặc thù như tổ chức bầu cử, kiểm toán.",
+   "Sai: nếu chỉ là đơn vị giúp việc nội bộ của Quốc hội thì không cần được quy định là \"cơ quan hiến định độc lập\" riêng biệt trong Hiến pháp.",
+   "Sai: Việt Nam tổ chức quyền lực nhà nước theo nguyên tắc thống nhất, có phân công - phối hợp - kiểm soát, không theo mô hình tam quyền phân lập đối trọng của phương Tây.",
+   "Sai: Hiến pháp không trao cho Hội đồng bầu cử quốc gia hay Kiểm toán nhà nước quyền phủ quyết luật do Quốc hội ban hành."
+  ],
+  "k": "Cơ quan hiến định độc lập là nhóm cơ quan thứ tư bên cạnh ba nhánh quyền lực truyền thống, phục vụ mục tiêu khách quan hóa một số chức năng đặc thù của Nhà nước.",
+  "law": "Hiến pháp 2013.",
+  "ref": [
+   [
+    "SL1",
+    62
+   ]
+  ]
+ },
+ {
+  "id": "N56",
+  "ch": 1,
+  "tp": "Nguyên tắc tổ chức bộ máy nhà nước",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Một đại biểu Hội đồng nhân dân cấp xã vi phạm pháp luật nghiêm trọng và bị cử tri tại địa phương kiến nghị bãi nhiệm. Căn cứ nguyên tắc nào trong tổ chức bộ máy nhà nước để cử tri có quyền này?",
+  "o": [
+   "Nguyên tắc tất cả quyền lực nhà nước thuộc về Nhân dân: đại biểu do Nhân dân bầu ra nên có thể bị cử tri hoặc Hội đồng nhân dân bãi nhiệm khi không còn xứng đáng với sự tín nhiệm của Nhân dân.",
+   "Nguyên tắc Đảng lãnh đạo: chỉ có tổ chức Đảng mới có quyền bãi nhiệm đại biểu dân cử.",
+   "Nguyên tắc tập trung dân chủ: chỉ cơ quan nhà nước cấp trên mới có quyền bãi nhiệm đại biểu Hội đồng nhân dân cấp dưới.",
+   "Nguyên tắc pháp quyền: chỉ Tòa án mới có thẩm quyền bãi nhiệm đại biểu dân cử."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Điều 7 Hiến pháp 2013 quy định: đại biểu Quốc hội, đại biểu Hội đồng nhân dân bị cử tri hoặc Quốc hội, Hội đồng nhân dân bãi nhiệm khi không còn xứng đáng với sự tín nhiệm của Nhân dân - đây là hệ quả trực tiếp của nguyên tắc \"tất cả quyền lực nhà nước thuộc về Nhân dân\": quyền lực mà đại biểu thực hiện là do Nhân dân ủy quyền nên Nhân dân có quyền thu hồi khi đại biểu không còn xứng đáng.",
+  "w": [
+   "Đúng: theo Điều 7 Hiến pháp 2013 (gắn với nguyên tắc quyền lực thuộc về Nhân dân), đại biểu Quốc hội, đại biểu HĐND bị cử tri hoặc Quốc hội, HĐND bãi nhiệm khi không còn xứng đáng với sự tín nhiệm của Nhân dân - vì quyền lực mà đại biểu nắm giữ là do Nhân dân ủy quyền.",
+   "Sai: việc bãi nhiệm đại biểu dân cử là cơ chế hiến định thuộc thẩm quyền của cử tri/cơ quan dân cử, không phải thẩm quyền riêng của tổ chức Đảng.",
+   "Sai: nguyên tắc tập trung dân chủ nói về quan hệ giữa cơ quan nhà nước cấp trên - cấp dưới, không phải cơ sở trực tiếp cho quyền bãi nhiệm của cử tri đối với đại biểu dân cử.",
+   "Sai: thẩm quyền bãi nhiệm đại biểu dân cử thuộc về cử tri hoặc cơ quan dân cử (Quốc hội, HĐND) theo Hiến pháp, không phải Tòa án."
+  ],
+  "k": "Quyền bãi nhiệm đại biểu dân cử của cử tri là biểu hiện cụ thể của nguyên tắc quyền lực nhà nước thuộc về Nhân dân (Điều 2, Điều 7 Hiến pháp 2013).",
+  "law": "Điều 2, Điều 7 Hiến pháp 2013.",
+  "ref": [
+   [
+    "SL1",
+    26
+   ],
+   [
+    "SL1",
+    27
+   ]
+  ]
+ },
+ {
+  "id": "N57",
+  "ch": 1,
+  "tp": "Bộ máy nhà nước",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Việc bầu cử đại biểu Quốc hội và đại biểu Hội đồng nhân dân, theo Điều 7 Hiến pháp 2013, phải được tiến hành theo các nguyên tắc nào?",
+  "o": [
+   "Phổ thông, bình đẳng, trực tiếp và bỏ phiếu kín.",
+   "Gián tiếp thông qua đại cử tri đoàn, công khai danh tính người bỏ phiếu.",
+   "Chỉ dành cho công dân từ đủ 21 tuổi trở lên tham gia bỏ phiếu.",
+   "Do Chính phủ chỉ định danh sách cử tri tại mỗi địa phương."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Khoản 1 Điều 7 Hiến pháp 2013: \"Việc bầu cử đại biểu Quốc hội và đại biểu Hội đồng nhân dân được tiến hành theo nguyên tắc phổ thông, bình đẳng, trực tiếp và bỏ phiếu kín.\"",
+  "w": [
+   "Đúng: khoản 1 Điều 7 Hiến pháp 2013 quy định việc bầu cử đại biểu Quốc hội và đại biểu HĐND được tiến hành theo nguyên tắc phổ thông, bình đẳng, trực tiếp và bỏ phiếu kín.",
+   "Sai: bầu cử ở Việt Nam là bầu cử trực tiếp (cử tri trực tiếp bỏ phiếu), không qua đại cử tri đoàn, và bỏ phiếu kín (không công khai danh tính lựa chọn), không phải bỏ phiếu công khai.",
+   "Sai: độ tuổi 21 là điều kiện liên quan đến quyền ứng cử (tự ứng cử/được giới thiệu ứng cử), còn quyền bầu cử (đi bỏ phiếu) áp dụng từ đủ 18 tuổi trở lên theo nguyên tắc phổ thông.",
+   "Sai: danh sách cử tri được lập theo quy định pháp luật về bầu cử tại từng địa phương, không phải do Chính phủ tùy ý chỉ định."
+  ],
+  "k": "Bốn nguyên tắc bầu cử theo Hiến pháp: phổ thông - bình đẳng - trực tiếp - bỏ phiếu kín.",
+  "law": "Điều 7 Hiến pháp 2013.",
+  "ref": [
+   [
+    "SL1",
+    27
+   ]
+  ]
+ }
+]

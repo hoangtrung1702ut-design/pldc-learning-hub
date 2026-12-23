@@ -1,0 +1,1286 @@
+[
+ {
+  "id": "L16",
+  "ch": 4,
+  "tp": "Người lao động và người sử dụng lao động",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo khoản 1 Điều 3 Bộ luật Lao động năm 2019, \"người lao động\" được định nghĩa là gì?",
+  "o": [
+   "Là người làm việc cho người sử dụng lao động theo thỏa thuận, được trả lương và chịu sự quản lý, điều hành, giám sát của người sử dụng lao động.",
+   "Là bất kỳ cá nhân nào từ đủ 18 tuổi trở lên, không phân biệt có đi làm hay không.",
+   "Là người đứng đầu một doanh nghiệp, cơ quan, tổ chức có thuê mướn, sử dụng lao động.",
+   "Là người học nghề, tập nghề tại cơ sở giáo dục nghề nghiệp mà chưa từng đi làm."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Khoản 1 Điều 3 BLLĐ 2019: \"Người lao động là người làm việc cho người sử dụng lao động theo thỏa thuận, được trả lương và chịu sự quản lý, điều hành, giám sát của người sử dụng lao động.\"",
+  "w": [
+   "Đúng: khoản 1 Điều 3 BLLĐ 2019 định nghĩa đúng khái niệm người lao động.",
+   "Sai: định nghĩa người lao động gắn với việc LÀM VIỆC CHO người sử dụng lao động theo thỏa thuận, hưởng lương, chịu sự quản lý - không phải chỉ dựa vào độ tuổi.",
+   "Sai: đây là mô tả về người đứng đầu/đại diện của người SỬ DỤNG lao động, trái ngược với vị trí của người lao động.",
+   "Sai: người học nghề, tập nghề là một nhóm chủ thể riêng được BLLĐ điều chỉnh (Điều 61), không đồng nhất với khái niệm người lao động nói chung."
+  ],
+  "k": "Người lao động = làm việc theo thỏa thuận + được trả lương + chịu sự quản lý/điều hành/giám sát của NSDLĐ.",
+  "law": "Khoản 1 Điều 3 Bộ luật Lao động 2019.",
+  "ref": [
+   [
+    "LD",
+    5
+   ]
+  ]
+ },
+ {
+  "id": "L17",
+  "ch": 4,
+  "tp": "Người lao động và người sử dụng lao động",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Độ tuổi lao động tối thiểu của người lao động theo khoản 1 Điều 3 Bộ luật Lao động năm 2019 là bao nhiêu?",
+  "o": [
+   "Đủ 15 tuổi, trừ trường hợp quy định tại Mục 1 Chương XI của Bộ luật này.",
+   "Đủ 18 tuổi, không có ngoại lệ.",
+   "Đủ 16 tuổi, trừ trường hợp pháp luật có quy định khác.",
+   "Đủ 13 tuổi đối với mọi loại công việc."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Khoản 1 Điều 3 BLLĐ 2019: \"Độ tuổi lao động tối thiểu của người lao động là đủ 15 tuổi, trừ trường hợp quy định tại Mục 1 Chương XI của Bộ luật này.\"",
+  "w": [
+   "Đúng: khoản 1 Điều 3 BLLĐ 2019 quy định độ tuổi lao động tối thiểu là đủ 15 tuổi, trừ trường hợp quy định riêng tại Mục 1 Chương XI (lao động chưa thành niên).",
+   "Sai: 18 tuổi không phải là độ tuổi lao động tối thiểu chung; pháp luật cho phép người từ đủ 15 tuổi làm việc, và trong một số trường hợp đặc thù còn thấp hơn.",
+   "Sai: độ tuổi lao động tối thiểu theo luật là đủ 15 tuổi, không phải 16 tuổi.",
+   "Sai: đủ 13 tuổi chỉ được làm một số công việc nhẹ nhất định theo danh mục quy định (ví dụ biểu diễn nghệ thuật, thể thao), không áp dụng cho \"mọi loại công việc\"."
+  ],
+  "k": "Độ tuổi lao động tối thiểu: đủ 15 tuổi (có ngoại lệ cho lao động chưa thành niên dưới 15 tuổi với công việc nhẹ, nghệ thuật, thể thao).",
+  "law": "Khoản 1 Điều 3 Bộ luật Lao động 2019.",
+  "ref": [
+   [
+    "LD",
+    5
+   ]
+  ]
+ },
+ {
+  "id": "L18",
+  "ch": 4,
+  "tp": "Người lao động và người sử dụng lao động",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo bài giảng, người lao động chưa thành niên từ đủ 13 tuổi đến chưa đủ 15 tuổi chỉ được làm những công việc nào?",
+  "o": [
+   "Danh mục công việc nhẹ: biểu diễn nghệ thuật, vận động viên thể thao, lập trình phần mềm, các nghề truyền thống, nghề thủ công mỹ nghệ...",
+   "Mọi công việc, miễn là có sự đồng ý của cha mẹ.",
+   "Công việc sản xuất hóa chất, khí gas, chất nổ, miễn là có người giám sát.",
+   "Công việc lặn biển, làm việc dưới nước, dưới lòng đất, hang động, hầm."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: nhóm \"Từ đủ 13 tuổi đến chưa đủ 15 tuổi\" chỉ được làm theo \"Danh mục công việc nhẹ: Biểu diễn nghệ thuật; Vận động viên thể thao; Lập trình phần mềm; Các nghề truyền thống; Các nghề thủ công mỹ nghệ,…\" - phạm vi hẹp hơn nhiều so với nhóm từ đủ 15 đến chưa đủ 18 tuổi.",
+  "w": [
+   "Đúng: slide xác định đúng danh mục công việc nhẹ dành cho nhóm tuổi từ đủ 13 đến chưa đủ 15: biểu diễn nghệ thuật, vận động viên thể thao, lập trình phần mềm, nghề truyền thống, nghề thủ công mỹ nghệ...",
+   "Sai: nhóm tuổi này KHÔNG được làm \"mọi công việc\" dù có sự đồng ý của cha mẹ; pháp luật giới hạn chặt chẽ trong danh mục công việc nhẹ cụ thể do tính chất chưa phát triển đầy đủ của các em.",
+   "Sai: sản xuất hóa chất, khí gas, chất nổ là nhóm công việc bị CẤM đối với lao động chưa thành niên (kể cả nhóm từ đủ 15 đến chưa đủ 18 tuổi theo Điều 147), không phải công việc được phép cho nhóm 13-15 tuổi.",
+   "Sai: lặn biển, làm việc dưới nước/dưới lòng đất/hang động/hầm cũng thuộc nhóm công việc bị cấm sử dụng lao động chưa thành niên theo Điều 147 BLLĐ."
+  ],
+  "k": "Lao động chưa thành niên theo độ tuổi: chưa đủ 13 - chỉ nghệ thuật/thể thao có sự đồng ý của cơ quan lao động; 13 đến chưa đủ 15 - danh mục công việc nhẹ cụ thể; 15 đến chưa đủ 18 - được làm nhiều việc hơn, trừ công việc nặng nhọc/độc hại/nguy hiểm theo Điều 147.",
+  "law": "Bộ luật Lao động 2019 (quy định về lao động chưa thành niên).",
+  "ref": [
+   [
+    "LD",
+    6
+   ]
+  ]
+ },
+ {
+  "id": "L19",
+  "ch": 4,
+  "tp": "Người lao động và người sử dụng lao động",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo khoản 2 Điều 3 Bộ luật Lao động năm 2019, \"người sử dụng lao động\" được định nghĩa là gì?",
+  "o": [
+   "Là doanh nghiệp, cơ quan, tổ chức, hợp tác xã, hộ gia đình, cá nhân có thuê mướn, sử dụng người lao động làm việc cho mình theo thỏa thuận; trường hợp là cá nhân thì phải có năng lực hành vi dân sự đầy đủ.",
+   "Chỉ bao gồm các doanh nghiệp có vốn đầu tư nước ngoài hoạt động tại Việt Nam.",
+   "Chỉ bao gồm cơ quan nhà nước có chức năng quản lý lao động.",
+   "Là bất kỳ cá nhân nào, không phân biệt có năng lực hành vi dân sự hay không, miễn là có nhu cầu thuê người làm việc."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Khoản 2 Điều 3 BLLĐ 2019: \"Người sử dụng lao động là doanh nghiệp, cơ quan, tổ chức, hợp tác xã, hộ gia đình, cá nhân có thuê mướn, sử dụng người lao động làm việc cho mình theo thỏa thuận; trường hợp người sử dụng lao động là cá nhân thì phải có năng lực hành vi dân sự đầy đủ.\"",
+  "w": [
+   "Đúng: khoản 2 Điều 3 BLLĐ 2019 định nghĩa đúng và đầy đủ khái niệm người sử dụng lao động, bao gồm điều kiện về năng lực hành vi dân sự nếu là cá nhân.",
+   "Sai: khái niệm người sử dụng lao động không giới hạn ở doanh nghiệp có vốn đầu tư nước ngoài mà bao gồm mọi loại hình: doanh nghiệp, cơ quan, tổ chức, hợp tác xã, hộ gia đình, cá nhân.",
+   "Sai: người sử dụng lao động là chủ thể thuê mướn, sử dụng lao động (bên trong quan hệ lao động), khác với cơ quan quản lý nhà nước về lao động (bên quản lý nhà nước, như Bộ Lao động...).",
+   "Sai: luật quy định rõ nếu người sử dụng lao động là cá nhân thì PHẢI có năng lực hành vi dân sự đầy đủ, đây là điều kiện bắt buộc, không phải \"không phân biệt\"."
+  ],
+  "k": "Người sử dụng lao động: đa dạng chủ thể (doanh nghiệp/cơ quan/tổ chức/hợp tác xã/hộ gia đình/cá nhân); nếu là cá nhân phải có đầy đủ NLHVDS.",
+  "law": "Khoản 2 Điều 3 Bộ luật Lao động 2019.",
+  "ref": [
+   [
+    "LD",
+    7
+   ]
+  ]
+ },
+ {
+  "id": "L20",
+  "ch": 4,
+  "tp": "Đối tượng áp dụng và điều chỉnh",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo Điều 2 Bộ luật Lao động năm 2019, đối tượng áp dụng của Bộ luật này bao gồm những ai?",
+  "o": [
+   "Người lao động, người học nghề, người tập nghề và người làm việc không có quan hệ lao động; người sử dụng lao động; người lao động nước ngoài làm việc tại Việt Nam; cơ quan, tổ chức, cá nhân khác có liên quan trực tiếp đến quan hệ lao động.",
+   "Chỉ người lao động Việt Nam làm việc trong nước, không bao gồm người lao động nước ngoài.",
+   "Chỉ người sử dụng lao động là doanh nghiệp nhà nước.",
+   "Chỉ các bên đã ký kết hợp đồng lao động bằng văn bản."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Điều 2 BLLĐ 2019 quy định đối tượng áp dụng gồm: (1) người lao động, người học nghề, người tập nghề và người làm việc không có quan hệ lao động; (2) người sử dụng lao động; (3) người lao động nước ngoài làm việc tại Việt Nam; (4) cơ quan, tổ chức, cá nhân khác có liên quan trực tiếp đến quan hệ lao động.",
+  "w": [
+   "Đúng: Điều 2 BLLĐ 2019 liệt kê đủ 4 nhóm đối tượng áp dụng.",
+   "Sai: khoản 3 Điều 2 BLLĐ 2019 quy định rõ người lao động nước ngoài làm việc tại Việt Nam cũng thuộc đối tượng áp dụng của Bộ luật.",
+   "Sai: đối tượng áp dụng bao gồm mọi người sử dụng lao động (doanh nghiệp, cơ quan, tổ chức, hợp tác xã, hộ gia đình, cá nhân), không giới hạn ở doanh nghiệp nhà nước.",
+   "Sai: đối tượng áp dụng còn bao gồm cả người làm việc không có quan hệ lao động (không trên cơ sở hợp đồng lao động) và người học nghề, tập nghề, không chỉ giới hạn ở các bên đã ký HĐLĐ bằng văn bản."
+  ],
+  "k": "Đối tượng áp dụng BLLĐ 2019: NLĐ/người học-tập nghề/người làm việc không QHLĐ + NSDLĐ + NLĐ nước ngoài tại VN + cơ quan/tổ chức/cá nhân liên quan trực tiếp.",
+  "law": "Điều 2 Bộ luật Lao động 2019.",
+  "ref": [
+   [
+    "LD",
+    8
+   ]
+  ]
+ },
+ {
+  "id": "L21",
+  "ch": 4,
+  "tp": "Đối tượng áp dụng và điều chỉnh",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Quan hệ lao động - đối tượng điều chỉnh của pháp luật lao động - được định nghĩa và phân loại như thế nào theo bài giảng?",
+  "o": [
+   "Là quan hệ xã hội phát sinh trong việc thuê mướn, sử dụng lao động, trả lương giữa người lao động, người sử dụng lao động, các tổ chức đại diện của các bên, cơ quan nhà nước có thẩm quyền; bao gồm quan hệ lao động cá nhân và quan hệ lao động tập thể.",
+   "Chỉ bao gồm quan hệ giữa người lao động với cơ quan bảo hiểm xã hội.",
+   "Chỉ bao gồm quan hệ giữa các doanh nghiệp với nhau trong cùng một ngành nghề.",
+   "Chỉ bao gồm quan hệ lao động tập thể, không có quan hệ lao động cá nhân."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"Quan hệ lao động là quan hệ xã hội phát sinh trong việc thuê mướn, sử dụng lao động, trả lương giữa người lao động, người sử dụng lao động, các tổ chức đại diện của các bên, cơ quan nhà nước có thẩm quyền. Quan hệ lao động bao gồm quan hệ lao động cá nhân và quan hệ lao động tập thể.\"",
+  "w": [
+   "Đúng: slide định nghĩa đúng khái niệm quan hệ lao động và đúng 2 loại cấu thành: quan hệ lao động cá nhân và quan hệ lao động tập thể.",
+   "Sai: quan hệ với cơ quan bảo hiểm xã hội chỉ là MỘT trong các \"quan hệ khác liên quan trực tiếp đến quan hệ lao động\" (như quan hệ về bảo hiểm xã hội, giải quyết tranh chấp lao động...), không phải toàn bộ nội hàm của khái niệm quan hệ lao động.",
+   "Sai: quan hệ giữa các doanh nghiệp cùng ngành nghề (ví dụ quan hệ cạnh tranh, hợp tác kinh doanh) không thuộc phạm vi khái niệm \"quan hệ lao động\" theo Điều 1 BLLĐ.",
+   "Sai: theo slide, quan hệ lao động bao gồm CẢ quan hệ lao động cá nhân (trên cơ sở HĐLĐ giữa NLĐ và NSDLĐ) và quan hệ lao động tập thể (giữa tổ chức đại diện NLĐ với NSDLĐ/tổ chức đại diện NSDLĐ), không chỉ có một loại."
+  ],
+  "k": "Quan hệ lao động = quan hệ cá nhân (NLĐ-NSDLĐ theo HĐLĐ) + quan hệ tập thể (tổ chức đại diện NLĐ - NSDLĐ/tổ chức đại diện NSDLĐ).",
+  "law": "Điều 1 Bộ luật Lao động 2019.",
+  "ref": [
+   [
+    "LD",
+    9
+   ],
+   [
+    "LD",
+    10
+   ],
+   [
+    "LD",
+    11
+   ],
+   [
+    "LD",
+    12
+   ]
+  ]
+ },
+ {
+  "id": "L22",
+  "ch": 4,
+  "tp": "Đối tượng áp dụng và điều chỉnh",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Pháp luật lao động sử dụng những phương pháp điều chỉnh nào theo bài giảng?",
+  "o": [
+   "Phương pháp thỏa thuận; phương pháp mệnh lệnh; phương pháp thông qua hoạt động của tổ chức đại diện người lao động tác động vào các quan hệ phát sinh trong quá trình lao động.",
+   "Chỉ duy nhất phương pháp mệnh lệnh - phục tùng, giống như Luật Hành chính.",
+   "Chỉ duy nhất phương pháp bình đẳng - thỏa thuận, giống hoàn toàn Luật Dân sự.",
+   "Phương pháp hòa giải bắt buộc tại Tòa án trước khi giao kết hợp đồng lao động."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide liệt kê 3 phương pháp điều chỉnh của pháp luật lao động: (1) phương pháp thỏa thuận; (2) phương pháp mệnh lệnh; (3) phương pháp thông qua hoạt động của tổ chức đại diện người lao động tác động vào các quan hệ phát sinh trong quá trình lao động.",
+  "w": [
+   "Đúng: slide liệt kê đúng 3 phương pháp điều chỉnh của pháp luật lao động.",
+   "Sai: pháp luật lao động không chỉ dùng mệnh lệnh (ví dụ về an toàn lao động, kỷ luật) mà còn có phương pháp thỏa thuận (giao kết HĐLĐ) và phương pháp qua tổ chức đại diện NLĐ - khác với Luật Hành chính (chủ yếu mệnh lệnh - phục tùng).",
+   "Sai: ngoài thỏa thuận, pháp luật lao động còn có yếu tố mệnh lệnh (NSDLĐ quản lý, điều hành NLĐ) và phương pháp qua tổ chức đại diện - đây là điểm khác biệt so với Luật Dân sự (thuần túy bình đẳng, thỏa thuận, tự định đoạt).",
+   "Sai: không có quy định bắt buộc hòa giải tại Tòa án như một \"phương pháp điều chỉnh\" trước khi giao kết hợp đồng lao động; đây không phải nội dung slide nêu."
+  ],
+  "k": "Phương pháp điều chỉnh của PLLĐ: thỏa thuận + mệnh lệnh + qua tổ chức đại diện NLĐ - phản ánh tính chất \"vừa bình đẳng vừa phục tùng\" đặc thù của quan hệ lao động.",
+  "law": "Không có (lý luận chung, bài giảng).",
+  "ref": [
+   [
+    "LD",
+    14
+   ]
+  ]
+ },
+ {
+  "id": "L23",
+  "ch": 4,
+  "tp": "Đối tượng áp dụng và điều chỉnh",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo bài giảng, pháp luật lao động Việt Nam có những nguyên tắc cơ bản nào?",
+  "o": [
+   "Bảo vệ người lao động; bảo vệ quyền và lợi ích hợp pháp của người sử dụng lao động, kết hợp hài hòa giữa chính sách kinh tế và chính sách xã hội; tôn trọng và nghiêm chỉnh tuân thủ những quy phạm pháp luật lao động quốc tế đã phê chuẩn.",
+   "Chỉ có một nguyên tắc duy nhất là bảo vệ tuyệt đối người sử dụng lao động.",
+   "Chỉ có một nguyên tắc duy nhất là bảo vệ tuyệt đối người lao động, bất kể lợi ích của người sử dụng lao động.",
+   "Nguyên tắc tự do cạnh tranh giữa các doanh nghiệp trong việc trả lương cho người lao động."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"Pháp luật lao động Việt Nam có các nguyên tắc sau: Bảo vệ NLĐ; Bảo vệ quyền và lợi ích hợp pháp của NSDLĐ: Kết hợp hài hoà giữa chính sách kinh tế và chính sách xã hội; Tôn trọng và nghiêm chỉnh tuân thủ những quy phạm pháp luật lao động quốc tế đã phê chuẩn.\"",
+  "w": [
+   "Đúng: slide liệt kê đúng 3 nguyên tắc cơ bản của pháp luật lao động Việt Nam.",
+   "Sai: pháp luật lao động không chỉ bảo vệ người sử dụng lao động mà đặt nguyên tắc bảo vệ người lao động lên hàng đầu, đồng thời vẫn kết hợp hài hòa với bảo vệ lợi ích hợp pháp của NSDLĐ.",
+   "Sai: nguyên tắc không phải \"bảo vệ tuyệt đối\" chỉ một bên mà phải \"kết hợp hài hòa giữa chính sách kinh tế và chính sách xã hội\", tức cân bằng lợi ích của cả NLĐ và NSDLĐ.",
+   "Sai: \"tự do cạnh tranh trong trả lương\" không phải là một nguyên tắc cơ bản của pháp luật lao động theo bài giảng; tiền lương vẫn phải tuân theo các quy định tối thiểu, nguyên tắc trả lương của pháp luật."
+  ],
+  "k": "3 nguyên tắc cơ bản PLLĐ: bảo vệ NLĐ + bảo vệ quyền lợi hợp pháp NSDLĐ (hài hòa KT-XH) + tôn trọng pháp luật lao động quốc tế đã phê chuẩn.",
+  "law": "Không có (lý luận chung, bài giảng).",
+  "ref": [
+   [
+    "LD",
+    15
+   ]
+  ]
+ },
+ {
+  "id": "L24",
+  "ch": 4,
+  "tp": "Học nghề, đào tạo nghề",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo khoản 1 Điều 61 Bộ luật Lao động năm 2019, \"học nghề để làm việc cho người sử dụng lao động\" là gì?",
+  "o": [
+   "Là việc người sử dụng lao động tuyển người vào để đào tạo nghề nghiệp tại nơi làm việc; thời gian học nghề theo chương trình đào tạo của từng trình độ theo quy định của Luật Giáo dục nghề nghiệp.",
+   "Là việc người lao động tự mình đăng ký học tại trường nghề mà không có sự tuyển dụng của bất kỳ người sử dụng lao động nào.",
+   "Là việc người sử dụng lao động cử người lao động đang làm việc đi đào tạo nâng cao trình độ, kỹ năng nghề ở nước ngoài.",
+   "Là việc người lao động tự bỏ chi phí học nghề mà không ký bất kỳ hợp đồng nào với người sử dụng lao động."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Khoản 1 Điều 61 BLLĐ 2019: \"Học nghề để làm việc cho người sử dụng lao động là việc người sử dụng lao động tuyển người vào để đào tạo nghề nghiệp tại nơi làm việc. Thời gian học nghề theo chương trình đào tạo của từng trình độ theo quy định của Luật Giáo dục nghề nghiệp.\"",
+  "w": [
+   "Đúng: khoản 1 Điều 61 BLLĐ 2019 định nghĩa đúng khái niệm học nghề để làm việc cho NSDLĐ.",
+   "Sai: đây là việc học nghề tại cơ sở giáo dục nghề nghiệp không gắn với một NSDLĐ cụ thể nào, khác với \"học nghề để làm việc cho NSDLĐ\" (NSDLĐ chủ động tuyển người để đào tạo tại nơi làm việc của mình).",
+   "Sai: đây là khái niệm \"đào tạo, nâng cao trình độ nghề cho NLĐ đang sử dụng\" theo Điều 62 BLLĐ, áp dụng cho người ĐANG làm việc, khác với học nghề ban đầu theo Điều 61 (dành cho người được tuyển vào để đào tạo).",
+   "Sai: pháp luật yêu cầu hình thức là ký hợp đồng đào tạo nghề (theo Luật Giáo dục nghề nghiệp) khi học nghề/tập nghề để làm việc cho NSDLĐ, không phải trường hợp tự học không có hợp đồng."
+  ],
+  "k": "Học nghề để làm việc cho NSDLĐ (Điều 61): NSDLĐ chủ động tuyển người vào đào tạo nghề tại nơi làm việc, theo hình thức ký hợp đồng đào tạo nghề.",
+  "law": "Khoản 1 Điều 61 Bộ luật Lao động 2019.",
+  "ref": [
+   [
+    "LD",
+    17
+   ],
+   [
+    "LD",
+    18
+   ]
+  ]
+ },
+ {
+  "id": "L25",
+  "ch": 4,
+  "tp": "Học nghề, đào tạo nghề",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo bài giảng, điều kiện áp dụng với người học nghề, người tập nghề để làm việc cho người sử dụng lao động là gì?",
+  "o": [
+   "Người học nghề, người tập nghề phải đủ 14 tuổi trở lên; riêng công việc nặng nhọc, độc hại, nguy hiểm phải từ đủ 18 tuổi trở lên (trừ lĩnh vực nghệ thuật, thể dục, thể thao).",
+   "Người học nghề, người tập nghề phải đủ 18 tuổi trở lên trong mọi trường hợp, không có ngoại lệ.",
+   "Người sử dụng lao động được thu học phí của người học nghề, người tập nghề theo thỏa thuận.",
+   "Người học nghề, người tập nghề không bao giờ được trả lương, dù có trực tiếp tham gia lao động."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"Người sử dụng lao động: không được thu học phí; phải ký hợp đồng đào tạo. Người học nghề, người tập nghề: phải đủ 14 tuổi trở lên. Công việc nặng nhọc, độc hại, nguy hiểm phải từ đủ 18 tuổi trở lên, trừ lĩnh vực nghệ thuật, thể dục, thể thao. Nếu người học nghề, người tập nghề trực tiếp hoặc tham gia lao động thì phải được trả lương theo thỏa thuận.\"",
+  "w": [
+   "Đúng: slide xác định đúng điều kiện độ tuổi: đủ 14 tuổi trở lên nói chung; từ đủ 18 tuổi trở lên nếu là công việc nặng nhọc, độc hại, nguy hiểm (trừ nghệ thuật, thể dục, thể thao).",
+   "Sai: mức tuổi tối thiểu chung cho người học nghề, tập nghề là đủ 14 tuổi, không phải 18 tuổi trong mọi trường hợp; yêu cầu đủ 18 tuổi chỉ áp dụng riêng cho công việc nặng nhọc, độc hại, nguy hiểm.",
+   "Sai: slide nêu rõ \"Người sử dụng lao động: không được thu học phí\" đối với người học nghề, tập nghề để làm việc cho mình - đây là quy định bảo vệ người học nghề.",
+   "Sai: slide nêu rõ \"Nếu người học nghề, người tập nghề trực tiếp hoặc tham gia lao động thì phải được trả lương theo thỏa thuận\" - tức vẫn được trả lương khi có tham gia lao động thực tế."
+  ],
+  "k": "Điều kiện học nghề/tập nghề cho NSDLĐ: đủ 14 tuổi (18 tuổi nếu việc nặng nhọc/độc hại/nguy hiểm, trừ nghệ thuật/thể thao); NSDLĐ không thu học phí, phải ký HĐ đào tạo; được trả lương nếu có tham gia lao động.",
+  "law": "Điều 61 Bộ luật Lao động 2019.",
+  "ref": [
+   [
+    "LD",
+    18
+   ]
+  ]
+ },
+ {
+  "id": "L26",
+  "ch": 4,
+  "tp": "Học nghề, đào tạo nghề",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo Điều 62 Bộ luật Lao động năm 2019, hợp đồng đào tạo nghề giữa người sử dụng lao động và người lao động đang làm việc phải có những nội dung chủ yếu nào?",
+  "o": [
+   "Nghề đào tạo; địa điểm, thời gian và tiền lương trong thời gian đào tạo; thời hạn cam kết phải làm việc sau khi được đào tạo; chi phí đào tạo và trách nhiệm hoàn trả chi phí đào tạo; trách nhiệm của mỗi bên.",
+   "Chỉ cần ghi rõ mức lương sau khi đào tạo xong, không cần ghi các nội dung khác.",
+   "Chỉ cần có chữ ký của người sử dụng lao động, không cần chữ ký của người lao động.",
+   "Chỉ áp dụng khi người lao động được đào tạo ở nước ngoài, không áp dụng khi đào tạo trong nước."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"Hợp đồng đào tạo nghề phải có các nội dung chủ yếu sau đây: Nghề đào tạo; Địa điểm, thời gian và tiền lương trong thời gian đào tạo; Thời hạn cam kết phải làm việc sau khi được đào tạo; Chi phí đào tạo và trách nhiệm hoàn trả chi phí đào tạo; Trách nhiệm của người sử dụng lao động; Trách nhiệm của người lao động.\"",
+  "w": [
+   "Đúng: slide liệt kê đầy đủ các nội dung chủ yếu của hợp đồng đào tạo nghề theo Điều 62 BLLĐ.",
+   "Sai: hợp đồng đào tạo nghề phải có đầy đủ các nội dung chủ yếu như nghề đào tạo, địa điểm/thời gian/tiền lương, thời hạn cam kết làm việc, chi phí đào tạo và trách nhiệm hoàn trả, trách nhiệm mỗi bên - không chỉ riêng mức lương sau đào tạo.",
+   "Sai: hợp đồng đào tạo nghề là sự thỏa thuận giữa hai bên (NSDLĐ và NLĐ), cần có sự xác nhận/ký kết của cả hai bên để có giá trị ràng buộc.",
+   "Sai: theo slide, hợp đồng đào tạo nghề phải ký kết khi NLĐ được đào tạo nâng cao trình độ, kỹ năng nghề, đào tạo lại \"ở trong nước HOẶC nước ngoài\" từ kinh phí của NSDLĐ, áp dụng cho cả hai trường hợp."
+  ],
+  "k": "Hợp đồng đào tạo nghề (Điều 62): nghề đào tạo + địa điểm/thời gian/lương + cam kết làm việc sau đào tạo + chi phí & trách nhiệm hoàn trả + trách nhiệm mỗi bên.",
+  "law": "Điều 62 Bộ luật Lao động 2019.",
+  "ref": [
+   [
+    "LD",
+    20
+   ],
+   [
+    "LD",
+    21
+   ]
+  ]
+ },
+ {
+  "id": "L27",
+  "ch": 4,
+  "tp": "Thử việc",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo bài giảng, chi phí đào tạo nghề (mà người lao động có thể phải hoàn trả nếu vi phạm cam kết) bao gồm những khoản nào?",
+  "o": [
+   "Các khoản chi có chứng từ hợp lệ về chi phí trả cho người dạy, tài liệu học tập, trường, lớp, máy, thiết bị, vật liệu thực hành, các chi phí khác hỗ trợ người học và tiền lương, tiền đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp cho người học trong thời gian đi học; nếu đào tạo ở nước ngoài còn gồm chi phí đi lại, sinh hoạt.",
+   "Chỉ bao gồm duy nhất học phí nộp cho cơ sở đào tạo.",
+   "Chỉ bao gồm tiền lương trả cho người lao động trong thời gian đào tạo, không bao gồm bất kỳ khoản nào khác.",
+   "Không bao gồm bất kỳ khoản bảo hiểm xã hội, bảo hiểm y tế nào."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"Chi phí đào tạo bao gồm các khoản chi có chứng từ hợp lệ về chi phí trả cho người dạy, tài liệu học tập, trường, lớp, máy, thiết bị, vật liệu thực hành, các chi phí khác hỗ trợ cho người học và tiền lương, tiền đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp cho người học trong thời gian đi học. Trường hợp người lao động được gửi đi đào tạo ở nước ngoài thì chi phí đào tạo còn bao gồm chi phí đi lại, chi phí sinh hoạt trong thời gian đào tạo.\"",
+  "w": [
+   "Đúng: slide liệt kê đầy đủ, chi tiết các khoản cấu thành \"chi phí đào tạo\" theo quy định của Bộ luật Lao động.",
+   "Sai: chi phí đào tạo không chỉ gồm học phí mà còn nhiều khoản khác như tài liệu, cơ sở vật chất, tiền lương, bảo hiểm trong thời gian học, và chi phí đi lại/sinh hoạt nếu học ở nước ngoài.",
+   "Sai: tiền lương chỉ là MỘT trong nhiều khoản cấu thành chi phí đào tạo, bên cạnh chi phí trả cho người dạy, tài liệu, cơ sở vật chất, bảo hiểm, và chi phí đi lại/sinh hoạt (nếu đào tạo ở nước ngoài).",
+   "Sai: slide nêu rõ chi phí đào tạo bao gồm cả \"tiền đóng bảo hiểm xã hội, bảo hiểm y tế, bảo hiểm thất nghiệp cho người học trong thời gian đi học\"."
+  ],
+  "k": "Chi phí đào tạo: chi phí dạy học + cơ sở vật chất/tài liệu + lương & bảo hiểm trong thời gian học + (nếu ở nước ngoài) chi phí đi lại, sinh hoạt.",
+  "law": "Điều 62 Bộ luật Lao động 2019.",
+  "ref": [
+   [
+    "LD",
+    22
+   ]
+  ]
+ },
+ {
+  "id": "L28",
+  "ch": 4,
+  "tp": "Thử việc",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo Điều 24 Bộ luật Lao động năm 2019, nguyên tắc về số lần thử việc đối với một công việc được quy định như thế nào?",
+  "o": [
+   "Người sử dụng lao động chỉ được quyền yêu cầu người lao động thử việc 01 lần đối với một công việc.",
+   "Người sử dụng lao động được yêu cầu người lao động thử việc nhiều lần đối với cùng một công việc, không giới hạn số lần.",
+   "Người lao động được quyền tự yêu cầu thử việc thêm lần thứ hai nếu không hài lòng với kết quả lần đầu.",
+   "Số lần thử việc do hai bên tự do thỏa thuận mà không có giới hạn theo luật định."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Điều 24 BLLĐ 2019 (qua slide): \"Chỉ được quyền yêu cầu NLĐ thử việc 1 lần đối với một công việc và không quá những thời hạn được quy định. Không áp dụng thử việc đối với người lao động giao kết hợp đồng lao động có thời hạn dưới 01 tháng.\"",
+  "w": [
+   "Đúng: slide nêu rõ \"Chỉ được quyền yêu cầu NLĐ thử việc 1 lần đối với một công việc và không quá những thời hạn được quy định.\"",
+   "Sai: pháp luật giới hạn chỉ 01 lần thử việc đối với một công việc, không cho phép yêu cầu thử việc nhiều lần cho cùng công việc đó.",
+   "Sai: quyền yêu cầu thử việc thuộc về NSDLĐ trong phạm vi 01 lần theo luật định, không phải quyền của NLĐ tự yêu cầu thêm lần thứ hai.",
+   "Sai: số lần thử việc (01 lần) là giới hạn do pháp luật quy định bắt buộc, không phải vấn đề hai bên được tự do thỏa thuận vượt quá giới hạn này."
+  ],
+  "k": "Thử việc: chỉ 01 lần cho một công việc; không áp dụng với HĐLĐ có thời hạn dưới 01 tháng.",
+  "law": "Điều 24 Bộ luật Lao động 2019.",
+  "ref": [
+   [
+    "LD",
+    23
+   ]
+  ]
+ },
+ {
+  "id": "L29",
+  "ch": 4,
+  "tp": "Thử việc",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo bài giảng, thời gian thử việc tối đa đối với công việc của người quản lý doanh nghiệp là bao lâu?",
+  "o": [
+   "Không quá 180 ngày.",
+   "Không quá 60 ngày.",
+   "Không quá 30 ngày.",
+   "Không quá 06 ngày làm việc."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"THỜI GIAN THỬ VIỆC: 1. Không quá 180 ngày đối với công việc của người quản lý doanh nghiệp...; 2. Không quá 60 ngày đối với công việc có chức danh nghề nghiệp cần trình độ chuyên môn, kỹ thuật từ cao đẳng trở lên; 3. Không quá 30 ngày đối với công việc có chức danh nghề nghiệp cần trình độ chuyên môn, kỹ thuật trung cấp, công nhân kỹ thuật, nhân viên nghiệp vụ; 4. Không quá 06 ngày làm việc đối với công việc khác.\"",
+  "w": [
+   "Đúng: slide quy định thời gian thử việc không quá 180 ngày đối với công việc của người quản lý doanh nghiệp theo quy định của Luật Doanh nghiệp, Luật Quản lý, sử dụng vốn nhà nước đầu tư vào sản xuất, kinh doanh tại doanh nghiệp.",
+   "Sai: 60 ngày là thời gian thử việc tối đa áp dụng cho công việc có chức danh nghề nghiệp cần trình độ chuyên môn, kỹ thuật từ cao đẳng trở lên, không phải người quản lý doanh nghiệp.",
+   "Sai: 30 ngày là thời gian thử việc tối đa áp dụng cho công việc có chức danh nghề nghiệp cần trình độ trung cấp, công nhân kỹ thuật, nhân viên nghiệp vụ.",
+   "Sai: 06 ngày làm việc là thời gian thử việc tối đa áp dụng cho các công việc khác (không thuộc 3 nhóm trên)."
+  ],
+  "k": "Thời gian thử việc tối đa theo loại công việc: 180 ngày (quản lý DN) / 60 ngày (cao đẳng trở lên) / 30 ngày (trung cấp, công nhân kỹ thuật) / 06 ngày làm việc (việc khác).",
+  "law": "Điều 25 Bộ luật Lao động 2019.",
+  "ref": [
+   [
+    "LD",
+    24
+   ]
+  ]
+ },
+ {
+  "id": "L30",
+  "ch": 4,
+  "tp": "Thử việc",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo Điều 26 Bộ luật Lao động năm 2019, tiền lương thử việc được xác định như thế nào?",
+  "o": [
+   "Do hai bên thỏa thuận nhưng ít nhất phải bằng 85% mức lương của công việc đó.",
+   "Do hai bên thỏa thuận tự do, có thể thấp hơn 50% mức lương của công việc đó.",
+   "Bắt buộc phải bằng 100% mức lương chính thức của công việc đó.",
+   "Người sử dụng lao động có quyền không trả bất kỳ khoản lương nào trong thời gian thử việc."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Điều 26 BLLĐ 2019: \"Tiền lương của người lao động trong thời gian thử việc do hai bên thỏa thuận nhưng ít nhất phải bằng 85% mức lương của công việc đó.\"",
+  "w": [
+   "Đúng: Điều 26 BLLĐ 2019 quy định tiền lương thử việc do hai bên thỏa thuận nhưng ít nhất phải bằng 85% mức lương của công việc đó.",
+   "Sai: pháp luật đặt ra mức sàn tối thiểu là 85% mức lương công việc đó, hai bên không được thỏa thuận thấp hơn mức sàn này (như 50%).",
+   "Sai: luật chỉ yêu cầu tối thiểu 85%, không bắt buộc phải bằng 100% mức lương chính thức trong thời gian thử việc.",
+   "Sai: pháp luật lao động vẫn yêu cầu trả lương thử việc (ít nhất 85%), NSDLĐ không có quyền không trả lương cho NLĐ trong thời gian thử việc."
+  ],
+  "k": "Lương thử việc: do thỏa thuận, tối thiểu 85% mức lương chính thức của công việc.",
+  "law": "Điều 26 Bộ luật Lao động 2019.",
+  "ref": [
+   [
+    "LD",
+    25
+   ]
+  ]
+ },
+ {
+  "id": "L31",
+  "ch": 4,
+  "tp": "Hợp đồng lao động",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo khoản 1 Điều 13 Bộ luật Lao động năm 2019, một thỏa thuận được coi là hợp đồng lao động khi nào, dù hai bên đặt tên gọi khác?",
+  "o": [
+   "Khi thỏa thuận có nội dung thể hiện về việc làm có trả công, tiền lương và sự quản lý, điều hành, giám sát của một bên.",
+   "Chỉ khi văn bản thỏa thuận ghi rõ tiêu đề \"Hợp đồng lao động\".",
+   "Chỉ khi thỏa thuận được lập thành văn bản có công chứng.",
+   "Chỉ khi thỏa thuận có thời hạn từ 12 tháng trở lên."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Khoản 1 Điều 13 BLLĐ 2019: \"Trường hợp hai bên thỏa thuận bằng tên gọi khác nhưng có nội dung thể hiện về việc làm có trả công, tiền lương và sự quản lý, điều hành, giám sát của một bên thì được coi là hợp đồng lao động.\"",
+  "w": [
+   "Đúng: khoản 1 Điều 13 BLLĐ 2019 quy định rõ: dù đặt tên gọi khác, nếu nội dung thể hiện việc làm có trả công/tiền lương và sự quản lý, điều hành, giám sát của một bên thì vẫn được coi là hợp đồng lao động.",
+   "Sai: luật xác định bản chất của hợp đồng lao động dựa trên NỘI DUNG thỏa thuận, không phụ thuộc vào TÊN GỌI mà hai bên đặt cho văn bản đó.",
+   "Sai: hợp đồng lao động có thể được giao kết bằng lời nói, văn bản hoặc qua phương tiện điện tử tùy trường hợp, không bắt buộc phải công chứng.",
+   "Sai: hợp đồng lao động không bị giới hạn phải có thời hạn từ 12 tháng trở lên mới được công nhận; có cả hợp đồng không xác định thời hạn và hợp đồng xác định thời hạn (tối đa không quá 36 tháng), kể cả hợp đồng dưới 1 tháng vẫn có thể được coi là HĐLĐ."
+  ],
+  "k": "Bản chất HĐLĐ được xác định theo NỘI DUNG (việc làm + trả công/lương + quản lý/điều hành/giám sát), không phụ thuộc tên gọi của văn bản.",
+  "law": "Khoản 1 Điều 13 Bộ luật Lao động 2019.",
+  "ref": [
+   [
+    "LD",
+    27
+   ]
+  ]
+ },
+ {
+  "id": "L32",
+  "ch": 4,
+  "tp": "Hợp đồng lao động",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo bài giảng, trong trường hợp nào hợp đồng lao động được giao kết bằng LỜI NÓI (không bắt buộc bằng văn bản)?",
+  "o": [
+   "Hợp đồng lao động có thời hạn dưới 01 tháng, trừ giao kết với nhóm người lao động do 01 người được ủy quyền, người lao động dưới 15 tuổi, người lao động giúp việc gia đình.",
+   "Mọi hợp đồng lao động, không phân biệt thời hạn.",
+   "Chỉ hợp đồng lao động không xác định thời hạn.",
+   "Chỉ hợp đồng lao động đối với người lao động nước ngoài làm việc tại Việt Nam."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"Hình thức HĐLĐ bằng lời nói: HĐLĐ có thời hạn dưới 1 tháng trừ giao kết với HĐLĐ với nhóm NLĐ do 01 người được uỷ quyền; NLĐ dưới 15 tuổi; NLĐ giúp việc gia đình => cspl khoản 2 Điều 18, điểm a khoản 1 Điều 145, khoản 1 Điều 162.\"",
+  "w": [
+   "Đúng: slide xác định đúng phạm vi hợp đồng lao động có thể giao kết bằng lời nói (dưới 01 tháng) và các ngoại lệ phải bằng văn bản dù dưới 1 tháng (nhóm ủy quyền, dưới 15 tuổi, giúp việc gia đình).",
+   "Sai: luật quy định hình thức văn bản là bắt buộc đối với HĐLĐ có thời hạn từ 01 tháng trở lên; chỉ HĐLĐ dưới 01 tháng (và không thuộc các ngoại lệ) mới được giao kết bằng lời nói.",
+   "Sai: ngược lại, hợp đồng không xác định thời hạn luôn phải giao kết bằng văn bản (có thời hạn từ 01 tháng trở lên nên thuộc diện bắt buộc văn bản), không thể giao kết bằng lời nói.",
+   "Sai: hình thức hợp đồng (lời nói hay văn bản) được xác định theo thời hạn hợp đồng và một số trường hợp đặc thù về chủ thể (dưới 15 tuổi, giúp việc gia đình, nhóm ủy quyền), không phải theo quốc tịch của người lao động."
+  ],
+  "k": "HĐLĐ bằng lời nói: chỉ áp dụng cho HĐLĐ dưới 01 tháng, trừ 3 ngoại lệ (nhóm NLĐ ủy quyền giao kết, NLĐ dưới 15 tuổi, NLĐ giúp việc gia đình - các trường hợp này luôn phải bằng văn bản).",
+  "law": "Khoản 2 Điều 14 Bộ luật Lao động 2019.",
+  "ref": [
+   [
+    "LD",
+    28
+   ]
+  ]
+ },
+ {
+  "id": "L33",
+  "ch": 4,
+  "tp": "Hợp đồng lao động",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo khoản 1 Điều 20 Bộ luật Lao động năm 2019, hợp đồng lao động được giao kết theo một trong các loại nào?",
+  "o": [
+   "Hợp đồng lao động không xác định thời hạn và hợp đồng lao động xác định thời hạn (không quá 36 tháng kể từ thời điểm có hiệu lực).",
+   "Hợp đồng lao động ngắn hạn (dưới 1 năm) và hợp đồng lao động dài hạn (trên 1 năm), không có loại nào khác.",
+   "Hợp đồng lao động thời vụ và hợp đồng lao động theo mùa vụ, là hai loại duy nhất.",
+   "Hợp đồng lao động thử việc và hợp đồng lao động chính thức."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Khoản 1 Điều 20 BLLĐ 2019: \"Gồm: a) Hợp đồng lao động không xác định thời hạn là hợp đồng mà trong đó hai bên không xác định thời hạn, thời điểm chấm dứt hiệu lực của hợp đồng; b) Hợp đồng lao động xác định thời hạn là hợp đồng mà trong đó hai bên xác định thời hạn, thời điểm chấm dứt hiệu lực của hợp đồng trong thời gian không quá 36 tháng kể từ thời điểm có hiệu lực của hợp đồng.\"",
+  "w": [
+   "Đúng: khoản 1 Điều 20 BLLĐ 2019 quy định đúng 2 loại hợp đồng lao động: không xác định thời hạn và xác định thời hạn (tối đa 36 tháng).",
+   "Sai: BLLĐ 2019 không còn phân loại theo \"ngắn hạn/dài hạn\" như cách gọi này; chỉ có 2 loại chính thức là không xác định thời hạn và xác định thời hạn (tối đa 36 tháng).",
+   "Sai: \"hợp đồng lao động theo mùa vụ\" là loại hợp đồng đã tồn tại trong Bộ luật Lao động 2012 nhưng không còn là một loại hợp đồng riêng biệt theo BLLĐ 2019 (chỉ còn 2 loại: xác định thời hạn và không xác định thời hạn).",
+   "Sai: hợp đồng thử việc (hoặc nội dung thử việc trong HĐLĐ) là một giai đoạn/thỏa thuận riêng theo Điều 24-27, không phải là một trong hai loại hợp đồng lao động chính thức theo Điều 20."
+  ],
+  "k": "BLLĐ 2019 chỉ còn 2 loại HĐLĐ: không xác định thời hạn và xác định thời hạn (tối đa 36 tháng) - không còn loại \"theo mùa vụ hoặc theo một công việc nhất định có thời hạn dưới 12 tháng\" như luật cũ.",
+  "law": "Khoản 1 Điều 20 Bộ luật Lao động 2019.",
+  "ref": [
+   [
+    "LD",
+    31
+   ],
+   [
+    "LD",
+    32
+   ]
+  ]
+ },
+ {
+  "id": "L34",
+  "ch": 4,
+  "tp": "Hợp đồng lao động",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo khoản 2 Điều 20 Bộ luật Lao động năm 2019, nếu hợp đồng lao động xác định thời hạn hết hạn mà người lao động vẫn tiếp tục làm việc và trong 30 ngày hai bên không ký hợp đồng mới thì hệ quả pháp lý là gì?",
+  "o": [
+   "Hợp đồng đã giao kết trở thành hợp đồng lao động không xác định thời hạn.",
+   "Hợp đồng lao động đương nhiên chấm dứt ngay khi hết 30 ngày mà không có bất kỳ hệ quả nào khác.",
+   "Người lao động đương nhiên bị coi là vi phạm kỷ luật lao động.",
+   "Người sử dụng lao động có quyền sa thải người lao động ngay lập tức mà không cần lý do."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Điểm b khoản 2 Điều 20 BLLĐ 2019: \"Nếu hết thời hạn 30 ngày kể từ ngày hợp đồng lao động hết hạn mà hai bên không ký kết hợp đồng lao động mới thì hợp đồng đã giao kết theo quy định tại điểm b khoản 1 Điều này trở thành hợp đồng lao động không xác định thời hạn.\"",
+  "w": [
+   "Đúng: điểm b khoản 2 Điều 20 BLLĐ 2019 quy định rõ hệ quả này - bảo vệ người lao động khỏi tình trạng hợp đồng xác định thời hạn bị kéo dài vô thời hạn mà không được chuyển đổi.",
+   "Sai: luật không quy định hợp đồng \"đương nhiên chấm dứt\" trong trường hợp này; ngược lại, hợp đồng đã giao kết (xác định thời hạn) chuyển hóa thành hợp đồng không xác định thời hạn để bảo vệ quyền lợi liên tục của NLĐ.",
+   "Sai: việc hết hạn hợp đồng và chưa ký hợp đồng mới trong 30 ngày không đồng nghĩa với hành vi vi phạm kỷ luật lao động của NLĐ; đây là vấn đề về loại hợp đồng, không phải về kỷ luật lao động.",
+   "Sai: đây không phải là căn cứ để NSDLĐ sa thải NLĐ; ngược lại, pháp luật bảo vệ NLĐ bằng cách chuyển hợp đồng cũ thành không xác định thời hạn trong tình huống này."
+  ],
+  "k": "HĐLĐ xác định thời hạn hết hạn + NLĐ tiếp tục làm + quá 30 ngày không ký mới → chuyển thành HĐLĐ không xác định thời hạn (bảo vệ NLĐ).",
+  "law": "Khoản 2 Điều 20 Bộ luật Lao động 2019.",
+  "ref": [
+   [
+    "LD",
+    32
+   ],
+   [
+    "LD",
+    33
+   ]
+  ]
+ },
+ {
+  "id": "L35",
+  "ch": 4,
+  "tp": "Hợp đồng lao động",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Công ty X ký hợp đồng lao động xác định thời hạn 24 tháng với chị H. Hết hạn hợp đồng, hai bên ký tiếp một hợp đồng lao động xác định thời hạn 12 tháng (lần gia hạn thứ nhất). Khi hợp đồng gia hạn này lại hết hạn mà chị H vẫn tiếp tục làm việc, theo quy định tại điểm c khoản 2 Điều 20 Bộ luật Lao động 2019, công ty X có được tiếp tục ký thêm một hợp đồng xác định thời hạn nữa với chị H hay không?",
+  "o": [
+   "Không, vì hợp đồng xác định thời hạn chỉ được ký thêm 01 lần; sau đó nếu người lao động vẫn tiếp tục làm việc thì hai bên phải ký hợp đồng lao động không xác định thời hạn (trừ các trường hợp ngoại lệ luật định).",
+   "Có, vì pháp luật không giới hạn số lần được ký hợp đồng lao động xác định thời hạn liên tiếp.",
+   "Có, nhưng chỉ khi được sự đồng ý của tổ chức đại diện người lao động tại cơ sở.",
+   "Không, vì ngay từ hợp đồng gia hạn lần đầu đã phải là hợp đồng không xác định thời hạn."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Điểm c khoản 2 Điều 20 BLLĐ 2019: \"Trường hợp hai bên ký kết hợp đồng lao động mới là hợp đồng lao động xác định thời hạn thì cũng chỉ được ký thêm 01 lần, sau đó nếu người lao động vẫn tiếp tục làm việc thì phải ký kết hợp đồng lao động không xác định thời hạn, trừ hợp đồng lao động đối với người được thuê làm giám đốc trong doanh nghiệp có vốn nhà nước và trường hợp quy định tại khoản 1 Điều 149, khoản 2 Điều 151 và khoản 4 Điều 177.\" Trong tình huống, công ty X đã dùng hết \"01 lần\" ký thêm hợp đồng xác định thời hạn (hợp đồng 12 tháng); nên lần tiếp theo bắt buộc phải là hợp đồng không xác định thời hạn.",
+  "w": [
+   "Đúng: điểm c khoản 2 Điều 20 BLLĐ 2019 quy định rõ: trường hợp ký hợp đồng lao động mới là hợp đồng xác định thời hạn thì cũng chỉ được ký thêm 01 lần, sau đó nếu NLĐ vẫn tiếp tục làm việc thì phải ký HĐLĐ không xác định thời hạn (trừ một số trường hợp đặc thù như giám đốc doanh nghiệp có vốn nhà nước...).",
+   "Sai: pháp luật GIỚI HẠN rõ ràng: hợp đồng xác định thời hạn chỉ được ký gia hạn thêm 01 lần; đây là quy định nhằm hạn chế việc lạm dụng hợp đồng ngắn hạn liên tiếp gây bất lợi cho người lao động.",
+   "Sai: việc ký thêm hợp đồng xác định thời hạn lần thứ hai (quá giới hạn 01 lần gia hạn) không được phép dù có sự đồng ý của tổ chức đại diện người lao động; đây là giới hạn do luật đặt ra, không phải vấn đề thuộc quyền thỏa thuận của các bên.",
+   "Sai: pháp luật cho phép ký GIA HẠN một hợp đồng xác định thời hạn thêm 01 lần (như công ty X đã làm với hợp đồng 12 tháng); chỉ đến lần hết hạn của hợp đồng gia hạn (lần thứ hai) nếu NLĐ tiếp tục làm việc thì mới bắt buộc chuyển sang không xác định thời hạn."
+  ],
+  "k": "HĐLĐ xác định thời hạn chỉ được GIA HẠN (ký thêm) đúng 01 lần; hết hạn lần gia hạn mà NLĐ tiếp tục làm thì bắt buộc chuyển hợp đồng không xác định thời hạn.",
+  "law": "Điểm c khoản 2 Điều 20 Bộ luật Lao động 2019.",
+  "ref": [
+   [
+    "LD",
+    32
+   ],
+   [
+    "LD",
+    33
+   ]
+  ]
+ },
+ {
+  "id": "L36",
+  "ch": 4,
+  "tp": "Hợp đồng lao động",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo Điều 32 Bộ luật Lao động năm 2019, người lao động làm việc không trọn thời gian có quyền và nghĩa vụ như thế nào so với người lao động làm việc trọn thời gian?",
+  "o": [
+   "Được hưởng lương; bình đẳng trong thực hiện quyền và nghĩa vụ với người lao động làm việc trọn thời gian.",
+   "Không được hưởng bất kỳ chế độ bảo hiểm xã hội nào.",
+   "Chỉ được hưởng một nửa các quyền lợi so với người lao động làm việc trọn thời gian.",
+   "Phải chịu kỷ luật lao động nghiêm khắc hơn do thời gian làm việc ngắn hơn."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Khoản 1, 3 Điều 32 BLLĐ 2019: \"1. Người lao động làm việc không trọn thời gian là người lao động có thời gian làm việc ngắn hơn so với thời gian làm việc bình thường theo ngày hoặc theo tuần hoặc theo tháng... 3. Người lao động làm việc không trọn thời gian được hưởng lương; bình đẳng trong thực hiện quyền và nghĩa vụ với người lao động làm việc trọn thời gian...\"",
+  "w": [
+   "Đúng: khoản 3 Điều 32 BLLĐ 2019 quy định người lao động làm việc không trọn thời gian được hưởng lương, bình đẳng về quyền và nghĩa vụ với người lao động làm việc trọn thời gian.",
+   "Sai: pháp luật không tước bỏ quyền tham gia bảo hiểm xã hội của người làm việc không trọn thời gian; nguyên tắc bình đẳng về quyền, nghĩa vụ vẫn được áp dụng, bao gồm cả các chế độ bảo hiểm theo quy định.",
+   "Sai: luật quy định nguyên tắc \"bình đẳng trong thực hiện quyền và nghĩa vụ\", không phải \"chỉ hưởng một nửa\" quyền lợi so với người làm việc trọn thời gian.",
+   "Sai: không có quy định nào cho rằng người làm việc không trọn thời gian phải chịu kỷ luật lao động nghiêm khắc hơn; việc áp dụng kỷ luật lao động tuân theo các nguyên tắc chung, không phân biệt theo thời gian làm việc."
+  ],
+  "k": "NLĐ làm việc không trọn thời gian: vẫn hưởng lương + bình đẳng về quyền, nghĩa vụ với NLĐ làm việc trọn thời gian (không bị phân biệt đối xử).",
+  "law": "Điều 32 Bộ luật Lao động 2019.",
+  "ref": [
+   [
+    "LD",
+    28
+   ]
+  ]
+ },
+ {
+  "id": "L37",
+  "ch": 4,
+  "tp": "Giao kết hợp đồng lao động",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo khoản 1 Điều 18 Bộ luật Lao động năm 2019, nguyên tắc chung về chủ thể giao kết hợp đồng lao động phía người lao động là gì?",
+  "o": [
+   "Người lao động trực tiếp giao kết hợp đồng lao động, trừ trường hợp pháp luật có quy định khác (ví dụ nhóm người lao động ủy quyền cho một người đại diện).",
+   "Người lao động luôn phải thông qua tổ chức đại diện người lao động tại cơ sở để giao kết hợp đồng lao động.",
+   "Chỉ người từ đủ 18 tuổi trở lên mới được trực tiếp giao kết hợp đồng lao động.",
+   "Người sử dụng lao động có quyền tự ý chỉ định người đại diện ký thay cho người lao động mà không cần ủy quyền."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Khoản 1 Điều 18 BLLĐ 2019: \"Người lao động trực tiếp giao kết hợp đồng lao động, trừ trường hợp quy định tại khoản 2 Điều này.\" (khoản 2: nhóm NLĐ làm việc mùa vụ/công việc nhất định dưới 12 tháng có thể ủy quyền cho 01 người đại diện giao kết bằng văn bản).",
+  "w": [
+   "Đúng: khoản 1 Điều 18 BLLĐ 2019 quy định nguyên tắc người lao động trực tiếp giao kết hợp đồng, với ngoại lệ về ủy quyền nhóm NLĐ thời vụ dưới 12 tháng tại khoản 2.",
+   "Sai: việc giao kết HĐLĐ là quan hệ trực tiếp giữa cá nhân NLĐ và NSDLĐ, không bắt buộc phải thông qua tổ chức đại diện NLĐ tại cơ sở (vốn có vai trò trong thương lượng tập thể, đối thoại, không phải giao kết HĐLĐ cá nhân).",
+   "Sai: người lao động có thể trực tiếp giao kết HĐLĐ từ đủ 15 tuổi trở lên theo các quy định phù hợp (có thể cần thêm điều kiện đồng ý của người đại diện với một số độ tuổi), không bắt buộc đủ 18 tuổi mới được trực tiếp giao kết.",
+   "Sai: việc một người đại diện ký hợp đồng lao động thay cho nhóm người lao động chỉ hợp pháp khi có SỰ ỦY QUYỀN của chính những người lao động đó (theo khoản 2 Điều 18), NSDLĐ không được tự ý chỉ định mà không có ủy quyền."
+  ],
+  "k": "Nguyên tắc: NLĐ trực tiếp giao kết HĐLĐ; ngoại lệ - nhóm NLĐ (công việc mùa vụ/dưới 12 tháng, từ đủ 18 tuổi) có thể ủy quyền 01 người đại diện giao kết bằng văn bản, kèm danh sách đầy đủ thông tin từng người.",
+  "law": "Khoản 1, 2 Điều 18 Bộ luật Lao động 2019.",
+  "ref": [
+   [
+    "LD",
+    36
+   ],
+   [
+    "LD",
+    37
+   ]
+  ]
+ },
+ {
+  "id": "L38",
+  "ch": 4,
+  "tp": "Giao kết hợp đồng lao động",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo khoản 3 Điều 18 Bộ luật Lao động năm 2019, người giao kết hợp đồng lao động bên phía người sử dụng lao động là doanh nghiệp phải là ai?",
+  "o": [
+   "Người đại diện theo pháp luật của doanh nghiệp hoặc người được ủy quyền theo quy định của pháp luật.",
+   "Bất kỳ nhân viên nào của doanh nghiệp, không cần tư cách đại diện hay ủy quyền.",
+   "Chỉ Chủ tịch Hội đồng quản trị của doanh nghiệp, không ai khác có thể thay thế.",
+   "Chỉ Kế toán trưởng của doanh nghiệp, vì liên quan đến việc trả lương."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Khoản 3 Điều 18 BLLĐ 2019: \"Người giao kết hợp đồng lao động bên phía người sử dụng lao động là người thuộc một trong các trường hợp sau đây: a) Người đại diện theo pháp luật của doanh nghiệp hoặc người được ủy quyền theo quy định của pháp luật; b) Người đứng đầu cơ quan, tổ chức có tư cách pháp nhân...; c) Người đại diện của hộ gia đình, tổ hợp tác...; d) Cá nhân trực tiếp sử dụng lao động.\"",
+  "w": [
+   "Đúng: điểm a khoản 3 Điều 18 BLLĐ 2019 quy định người giao kết HĐLĐ phía doanh nghiệp là người đại diện theo pháp luật hoặc người được ủy quyền hợp pháp.",
+   "Sai: để hợp đồng lao động có giá trị ràng buộc đúng pháp luật, người ký kết phía NSDLĐ phải có tư cách đại diện theo pháp luật hoặc được ủy quyền hợp lệ, không phải bất kỳ nhân viên nào.",
+   "Sai: luật không giới hạn chỉ Chủ tịch Hội đồng quản trị mới được ký; người đại diện theo pháp luật của doanh nghiệp (có thể là Giám đốc/Tổng giám đốc tùy điều lệ) hoặc người được ủy quyền hợp pháp đều có thể ký kết.",
+   "Sai: Kế toán trưởng không đương nhiên có thẩm quyền đại diện doanh nghiệp giao kết hợp đồng lao động trừ khi được ủy quyền hợp pháp theo quy định pháp luật."
+  ],
+  "k": "Chủ thể giao kết HĐLĐ phía NSDLĐ (doanh nghiệp): người đại diện theo pháp luật hoặc người được ủy quyền hợp pháp.",
+  "law": "Khoản 3 Điều 18 Bộ luật Lao động 2019.",
+  "ref": [
+   [
+    "LD",
+    37
+   ]
+  ]
+ },
+ {
+  "id": "L39",
+  "ch": 4,
+  "tp": "Giao kết hợp đồng lao động",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Nguyên tắc giao kết hợp đồng lao động theo bài giảng là gì?",
+  "o": [
+   "Tự nguyện, bình đẳng, thiện chí, hợp tác và trung thực; tự do giao kết hợp đồng lao động nhưng không được trái pháp luật, thỏa ước lao động tập thể và đạo đức xã hội.",
+   "Người sử dụng lao động có quyền áp đặt mọi điều khoản mà không cần sự đồng ý của người lao động.",
+   "Chỉ cần có chữ ký của người lao động, không cần sự tự nguyện.",
+   "Hợp đồng lao động có thể trái với thỏa ước lao động tập thể nếu có lợi hơn cho người sử dụng lao động."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"2.3.4.2. NGUYÊN TẮC GIAO KẾT HĐLĐ - Tự nguyện, bình đẳng, thiện chí, hợp tác và trung thực. - Tự do giao kết hợp đồng lao động nhưng không được trái pháp luật, thỏa ước lao động tập thể và đạo đức xã hội.\"",
+  "w": [
+   "Đúng: slide nêu đúng các nguyên tắc giao kết HĐLĐ theo khoản 1 Điều 15 BLLĐ 2019.",
+   "Sai: nguyên tắc giao kết đòi hỏi sự tự nguyện, bình đẳng giữa hai bên; NSDLĐ không được áp đặt đơn phương các điều khoản mà không có sự thỏa thuận, đồng ý của NLĐ.",
+   "Sai: chữ ký chỉ là hình thức xác nhận; bản chất giao kết hợp đồng phải dựa trên sự tự nguyện thực chất của cả hai bên, không chỉ là thủ tục ký tên.",
+   "Sai: nguyên tắc tự do giao kết hợp đồng lao động bị giới hạn bởi yêu cầu không được trái với thỏa ước lao động tập thể (TƯLĐTT) đã có hiệu lực, bất kể có lợi hơn cho bên nào."
+  ],
+  "k": "Nguyên tắc giao kết HĐLĐ: tự nguyện - bình đẳng - thiện chí - hợp tác - trung thực; tự do giao kết nhưng không trái pháp luật/TƯLĐTT/đạo đức xã hội.",
+  "law": "Khoản 1 Điều 15 Bộ luật Lao động 2019.",
+  "ref": [
+   [
+    "LD",
+    39
+   ]
+  ]
+ },
+ {
+  "id": "L40",
+  "ch": 4,
+  "tp": "Giao kết hợp đồng lao động",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo Điều 33 Bộ luật Lao động năm 2019, khi một bên muốn sửa đổi, bổ sung nội dung hợp đồng lao động trong quá trình thực hiện, trình tự thủ tục là gì?",
+  "o": [
+   "Phải báo cho bên kia biết trước ít nhất 03 ngày làm việc về nội dung cần sửa đổi, bổ sung; nếu hai bên thỏa thuận được thì ký phụ lục hợp đồng hoặc hợp đồng mới; nếu không thỏa thuận được thì tiếp tục thực hiện hợp đồng đã giao kết.",
+   "Bên có yêu cầu có quyền đơn phương sửa đổi ngay lập tức mà không cần báo trước cho bên kia.",
+   "Phải chấm dứt hợp đồng lao động cũ ngay khi có yêu cầu sửa đổi, bổ sung.",
+   "Chỉ người sử dụng lao động mới có quyền yêu cầu sửa đổi, bổ sung hợp đồng lao động; người lao động không có quyền này."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Điều 33 BLLĐ 2019: \"1. Trong quá trình thực hiện hợp đồng lao động, nếu bên nào có yêu cầu sửa đổi, bổ sung nội dung hợp đồng lao động thì phải báo cho bên kia biết trước ít nhất 03 ngày làm việc... 2. Trường hợp hai bên thỏa thuận được thì việc sửa đổi, bổ sung... được tiến hành bằng việc ký kết phụ lục hợp đồng lao động hoặc giao kết hợp đồng lao động mới. 3. Trường hợp hai bên không thỏa thuận được... thì tiếp tục thực hiện hợp đồng lao động đã giao kết.\"",
+  "w": [
+   "Đúng: Điều 33 BLLĐ 2019 quy định đúng trình tự: báo trước ít nhất 03 ngày làm việc; nếu thỏa thuận được thì ký phụ lục/hợp đồng mới; nếu không thỏa thuận được thì tiếp tục thực hiện hợp đồng cũ.",
+   "Sai: luật yêu cầu phải BÁO TRƯỚC ÍT NHẤT 03 NGÀY LÀM VIỆC cho bên kia biết về nội dung cần sửa đổi, không cho phép đơn phương sửa đổi ngay lập tức mà không thông báo.",
+   "Sai: việc có yêu cầu sửa đổi, bổ sung không đương nhiên dẫn đến chấm dứt hợp đồng cũ; nếu hai bên không thỏa thuận được việc sửa đổi thì hợp đồng đã giao kết VẪN TIẾP TỤC được thực hiện (khoản 3 Điều 33).",
+   "Sai: cả hai bên (NLĐ và NSDLĐ) đều có quyền yêu cầu sửa đổi, bổ sung nội dung hợp đồng lao động theo Điều 33, không giới hạn chỉ một bên."
+  ],
+  "k": "Sửa đổi, bổ sung HĐLĐ (Điều 33): báo trước ≥3 ngày làm việc → thỏa thuận được: ký phụ lục/HĐ mới; không thỏa thuận được: tiếp tục HĐ cũ.",
+  "law": "Điều 33 Bộ luật Lao động 2019.",
+  "ref": [
+   [
+    "LD",
+    40
+   ]
+  ]
+ },
+ {
+  "id": "L41",
+  "ch": 4,
+  "tp": "Giao kết hợp đồng lao động",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo Điều 22 Bộ luật Lao động năm 2019, phụ lục hợp đồng lao động có giá trị pháp lý như thế nào và có giới hạn gì?",
+  "o": [
+   "Phụ lục hợp đồng lao động là bộ phận của hợp đồng lao động và có hiệu lực như hợp đồng lao động, nhưng không được sửa đổi thời hạn của hợp đồng lao động.",
+   "Phụ lục hợp đồng lao động là một văn bản độc lập, hoàn toàn tách biệt và không có giá trị pháp lý ràng buộc như hợp đồng lao động gốc.",
+   "Phụ lục hợp đồng lao động có thể tùy ý thay đổi thời hạn của hợp đồng lao động mà không cần tuân theo giới hạn nào.",
+   "Phụ lục hợp đồng lao động chỉ có giá trị khi được cả hai bên công chứng tại cơ quan nhà nước có thẩm quyền."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Điều 22 BLLĐ 2019: \"1. Phụ lục hợp đồng lao động là bộ phận của hợp đồng lao động và có hiệu lực như hợp đồng lao động. 2. Phụ lục hợp đồng lao động quy định chi tiết, sửa đổi, bổ sung một số điều, khoản của hợp đồng lao động nhưng không được sửa đổi thời hạn của hợp đồng lao động.\"",
+  "w": [
+   "Đúng: khoản 1, 2 Điều 22 BLLĐ 2019 quy định đúng giá trị pháp lý (là bộ phận của HĐLĐ, có hiệu lực như HĐLĐ) và giới hạn (không được sửa đổi thời hạn hợp đồng) của phụ lục hợp đồng lao động.",
+   "Sai: phụ lục hợp đồng lao động không phải văn bản độc lập, tách biệt mà là BỘ PHẬN của hợp đồng lao động, có hiệu lực pháp lý như chính hợp đồng lao động đó.",
+   "Sai: luật quy định rõ ràng phụ lục hợp đồng lao động \"không được sửa đổi thời hạn của hợp đồng lao động\" - đây là giới hạn bắt buộc, không được tùy ý thay đổi.",
+   "Sai: pháp luật không yêu cầu phụ lục hợp đồng lao động phải được công chứng tại cơ quan nhà nước mới có giá trị; phụ lục có hiệu lực như hợp đồng lao động ngay khi được hai bên ký kết hợp lệ."
+  ],
+  "k": "Phụ lục HĐLĐ = bộ phận của HĐLĐ, hiệu lực như HĐLĐ, dùng để quy định chi tiết/sửa đổi/bổ sung một số điều khoản - NHƯNG không được sửa đổi thời hạn hợp đồng.",
+  "law": "Điều 22 Bộ luật Lao động 2019.",
+  "ref": [
+   [
+    "LD",
+    41
+   ]
+  ]
+ },
+ {
+  "id": "L42",
+  "ch": 4,
+  "tp": "Thực hiện hợp đồng lao động",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo bài giảng, nguyên tắc thực hiện hợp đồng lao động bao gồm những nội dung nào?",
+  "o": [
+   "Do chính người lao động thực hiện; địa điểm làm việc theo thỏa thuận trong hợp đồng trừ trường hợp hai bên có thỏa thuận khác; trên cơ sở tự nguyện của người lao động; thực hiện đúng hợp đồng lao động trên cơ sở tuân theo pháp luật, thỏa ước lao động tập thể.",
+   "Người sử dụng lao động có quyền cử bất kỳ người khác thực hiện thay cho người lao động mà không cần sự đồng ý của người lao động đó.",
+   "Địa điểm làm việc có thể bị người sử dụng lao động thay đổi tùy ý mà không cần căn cứ vào thỏa thuận trong hợp đồng hoặc thỏa thuận khác.",
+   "Hợp đồng lao động không cần tuân theo thỏa ước lao động tập thể của doanh nghiệp."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"2.3.5. THỰC HIỆN HỢP ĐỒNG LAO ĐỘNG - Nguyên tắc thực hiện: Do chính NLĐ thực hiện; Địa điểm làm việc theo thỏa thuận trong hợp đồng trừ trường hợp hai bên có thoả thuận khác; Trên cơ sở tự nguyện của NLĐ; Thực hiện đúng HĐLĐ trên cơ sở tuân theo PL, TƯ. Tạm thời điều chuyển lao động: Đ.29. Tạm hoãn HĐLĐ: Đ.30, 31.\"",
+  "w": [
+   "Đúng: slide liệt kê đúng 4 nguyên tắc thực hiện hợp đồng lao động.",
+   "Sai: nguyên tắc cơ bản là hợp đồng lao động \"do chính NLĐ thực hiện\" - đây là quan hệ nhân thân gắn với chính người lao động, không thể để người khác thực hiện thay mà không có căn cứ pháp lý hợp lệ (như tạm thời điều chuyển theo Điều 29, một chế định riêng có điều kiện).",
+   "Sai: địa điểm làm việc phải theo thỏa thuận trong hợp đồng, trừ khi có thỏa thuận khác giữa hai bên; NSDLĐ không được tự ý thay đổi địa điểm làm việc mà không có căn cứ thỏa thuận.",
+   "Sai: nguyên tắc thực hiện hợp đồng lao động yêu cầu thực hiện đúng HĐLĐ \"trên cơ sở tuân theo pháp luật, thỏa ước lao động tập thể\" - tức TƯLĐTT vẫn là cơ sở ràng buộc việc thực hiện hợp đồng."
+  ],
+  "k": "Nguyên tắc thực hiện HĐLĐ: do chính NLĐ thực hiện + địa điểm theo thỏa thuận + tự nguyện + tuân theo pháp luật, TƯLĐTT (có ngoại lệ: tạm thời điều chuyển Điều 29, tạm hoãn Điều 30-31).",
+  "law": "Không có (lý luận chung, bài giảng).",
+  "ref": [
+   [
+    "LD",
+    43
+   ]
+  ]
+ },
+ {
+  "id": "L43",
+  "ch": 4,
+  "tp": "Chấm dứt hợp đồng lao động",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo Điều 37 Bộ luật Lao động năm 2019, trong trường hợp nào người sử dụng lao động KHÔNG được thực hiện quyền đơn phương chấm dứt hợp đồng lao động, dù có căn cứ theo Điều 36?",
+  "o": [
+   "Người lao động ốm đau hoặc bị tai nạn, bệnh nghề nghiệp đang điều trị theo chỉ định của cơ sở khám chữa bệnh có thẩm quyền; người lao động đang nghỉ hằng năm, nghỉ việc riêng được NSDLĐ đồng ý; lao động nữ mang thai, đang nghỉ thai sản hoặc nuôi con dưới 12 tháng tuổi.",
+   "Người lao động vừa mới ký hợp đồng lao động được 01 ngày.",
+   "Người lao động là thành viên Ban chấp hành công đoàn cơ sở, trong mọi trường hợp không phân biệt lý do.",
+   "Người lao động đang trong thời gian thử việc."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Điều 37 BLLĐ 2019: \"1. NLĐ ốm đau hoặc bị tai nạn, bệnh nghề nghiệp đang điều trị, điều dưỡng theo chỉ định của cơ sở khám bệnh, chữa bệnh có thẩm quyền... 2. NLĐ đang nghỉ hằng năm, nghỉ việc riêng và trường hợp nghỉ khác được NSDLĐ đồng ý. 3. NLĐ nữ mang thai; NLĐ đang nghỉ thai sản hoặc nuôi con dưới 12 tháng tuổi.\"",
+  "w": [
+   "Đúng: Điều 37 BLLĐ 2019 liệt kê đúng 3 nhóm trường hợp NSDLĐ không được đơn phương chấm dứt HĐLĐ, nhằm bảo vệ nhóm lao động yếu thế hoặc đang trong tình trạng đặc biệt.",
+   "Sai: thời gian mới ký hợp đồng (01 ngày) không phải là căn cứ pháp lý khiến NSDLĐ không được đơn phương chấm dứt HĐLĐ theo Điều 37; đây không phải một trong các trường hợp luật liệt kê.",
+   "Sai: việc là thành viên Ban chấp hành công đoàn cơ sở có thể kéo theo những thủ tục bảo vệ riêng (ví dụ cần trao đổi, thỏa thuận với công đoàn cấp trên trong một số trường hợp sa thải), nhưng đây không phải nội dung của Điều 37 BLLĐ về các trường hợp cấm tuyệt đối đơn phương chấm dứt.",
+   "Sai: Điều 37 BLLĐ áp dụng cho việc chấm dứt HỢP ĐỒNG LAO ĐỘNG đã giao kết chính thức; giai đoạn thử việc được điều chỉnh bởi quy định riêng (Điều 27 - mỗi bên có quyền hủy bỏ thỏa thuận thử việc mà không cần báo trước, không phải nội dung của Điều 37."
+  ],
+  "k": "Điều 37: 3 trường hợp NSDLĐ KHÔNG được đơn phương chấm dứt HĐLĐ dù có căn cứ Điều 36 - ốm đau/tai nạn đang điều trị, đang nghỉ hằng năm/việc riêng được đồng ý, lao động nữ mang thai/nghỉ thai sản/nuôi con nhỏ dưới 12 tháng.",
+  "law": "Điều 37 Bộ luật Lao động 2019.",
+  "ref": [
+   [
+    "LD",
+    55
+   ]
+  ]
+ },
+ {
+  "id": "L44",
+  "ch": 4,
+  "tp": "Chấm dứt hợp đồng lao động",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Nhận định: \"Đơn phương chấm dứt hợp đồng lao động trái pháp luật là trường hợp chấm dứt hợp đồng lao động không đúng quy định pháp luật, và hậu quả pháp lý là như nhau đối với cả người lao động và người sử dụng lao động.\" Nhận định này ĐÚNG hay SAI?",
+  "o": [
+   "Sai ở phần sau, vì Bộ luật Lao động quy định riêng biệt hai điều luật khác nhau về hậu quả: Điều 40 quy định nghĩa vụ của người lao động khi đơn phương chấm dứt trái pháp luật, còn Điều 41 quy định nghĩa vụ của người sử dụng lao động khi đơn phương chấm dứt trái pháp luật.",
+   "Đúng hoàn toàn, vì cả hai điều 40 và 41 có nội dung nghĩa vụ hoàn toàn giống nhau.",
+   "Sai ở phần đầu, vì đơn phương chấm dứt hợp đồng lao động trái pháp luật chỉ có thể do người sử dụng lao động thực hiện, người lao động không bao giờ bị coi là trái pháp luật.",
+   "Đúng, vì pháp luật lao động không phân biệt chủ thể chấm dứt hợp đồng khi xác định hậu quả pháp lý."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"Đơn phương chấm dứt HĐLĐ trái pháp luật - Là trường hợp chấm dứt hợp đồng lao động không đúng quy định pháp luật. Hậu quả pháp lý: + Nghĩa vụ của NLĐ khi đơn phương chấm dứt HĐLĐ trái pháp luật => Đ40 BLLĐ 2019. + Nghĩa vụ của NSDLĐ khi đơn phương chấm dứt HĐLĐ trái pháp luật => Đ41 BLLĐ 2019.\"",
+  "w": [
+   "Đúng: khái niệm \"đơn phương chấm dứt HĐLĐ trái pháp luật\" (là trường hợp chấm dứt không đúng quy định pháp luật) đúng, nhưng hậu quả pháp lý được quy định RIÊNG BIỆT tại hai điều luật khác nhau tùy theo chủ thể vi phạm (NLĐ - Điều 40; NSDLĐ - Điều 41), không phải \"như nhau\".",
+   "Sai: Điều 40 (nghĩa vụ của NLĐ) và Điều 41 (nghĩa vụ của NSDLĐ) là hai điều luật với nội dung nghĩa vụ khác nhau, phù hợp với vị thế, trách nhiệm khác nhau của mỗi bên trong quan hệ lao động, không giống nhau hoàn toàn.",
+   "Sai: người lao động cũng có thể đơn phương chấm dứt hợp đồng lao động trái pháp luật (ví dụ không tuân thủ thời hạn báo trước theo Điều 35 mà không thuộc trường hợp được miễn báo trước), và khi đó phải chịu nghĩa vụ theo Điều 40 BLHS - không phải chỉ NSDLĐ mới có thể vi phạm.",
+   "Sai: pháp luật lao động CÓ phân biệt rõ ràng hậu quả pháp lý theo chủ thể vi phạm (NLĐ theo Điều 40, NSDLĐ theo Điều 41), không áp dụng chung một hậu quả cho cả hai bên."
+  ],
+  "k": "Đơn phương chấm dứt HĐLĐ trái pháp luật: khái niệm chung, nhưng hậu quả (nghĩa vụ phải gánh chịu) được quy định RIÊNG theo chủ thể vi phạm - NLĐ (Điều 40) khác NSDLĐ (Điều 41).",
+  "law": "Điều 40, Điều 41 Bộ luật Lao động 2019.",
+  "ref": [
+   [
+    "LD",
+    56
+   ]
+  ]
+ },
+ {
+  "id": "L45",
+  "ch": 4,
+  "tp": "Hợp đồng lao động vô hiệu",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo bài giảng, hợp đồng lao động vô hiệu TOÀN BỘ trong trường hợp nào?",
+  "o": [
+   "Toàn bộ nội dung của hợp đồng lao động vi phạm pháp luật; hoặc người giao kết hợp đồng lao động không đúng thẩm quyền hoặc vi phạm nguyên tắc giao kết; hoặc công việc đã giao kết là công việc mà pháp luật cấm.",
+   "Chỉ một phần nhỏ nội dung của hợp đồng không phù hợp với thỏa ước lao động tập thể.",
+   "Người lao động không hài lòng với mức lương đã thỏa thuận trong hợp đồng.",
+   "Hợp đồng lao động được giao kết bằng lời nói thay vì văn bản trong mọi trường hợp."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"HĐLĐ vô hiệu toàn bộ trong trường hợp sau đây: a) Toàn bộ nội dung của HĐLĐ vi phạm pháp luật; b) Người giao kết HĐLĐ không đúng thẩm quyền hoặc vi phạm nguyên tắc Tự nguyện, bình đẳng, thiện chí, hợp tác và trung thực khi giao kết HĐLĐ. c) Công việc đã giao kết trong HĐLĐ là công việc mà pháp luật cấm. HĐLĐ vô hiệu từng phần khi nội dung của phần đó vi phạm pháp luật nhưng không ảnh hưởng đến các phần còn lại của hợp đồng.\"",
+  "w": [
+   "Đúng: bài giảng liệt kê đúng 3 trường hợp hợp đồng lao động vô hiệu toàn bộ.",
+   "Sai: nội dung của một phần hợp đồng vi phạm pháp luật nhưng không ảnh hưởng đến các phần còn lại thì chỉ dẫn đến hợp đồng vô hiệu TỪNG PHẦN, không phải vô hiệu toàn bộ.",
+   "Sai: việc không hài lòng về mức lương đã thỏa thuận không phải là căn cứ pháp lý làm hợp đồng lao động vô hiệu; đây chỉ là vấn đề về sự hài lòng chủ quan, không liên quan đến tính hợp pháp của hợp đồng.",
+   "Sai: việc giao kết bằng lời nói là hợp pháp đối với HĐLĐ dưới 01 tháng (trừ một số ngoại lệ); không phải cứ giao kết bằng lời nói là đương nhiên vô hiệu toàn bộ."
+  ],
+  "k": "HĐLĐ vô hiệu TOÀN BỘ: toàn bộ nội dung vi phạm PL / sai thẩm quyền hoặc vi phạm nguyên tắc giao kết / công việc bị pháp luật cấm. Vô hiệu TỪNG PHẦN: chỉ một phần vi phạm, không ảnh hưởng phần còn lại.",
+  "law": "Không có (lý luận chung, Điều 49 Bộ luật Lao động 2019).",
+  "ref": [
+   [
+    "LD",
+    60
+   ]
+  ]
+ },
+ {
+  "id": "L46",
+  "ch": 4,
+  "tp": "Hợp đồng lao động vô hiệu",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Khi hợp đồng lao động bị tuyên bố vô hiệu TỪNG PHẦN, quyền, nghĩa vụ và lợi ích của hai bên được xử lý như thế nào?",
+  "o": [
+   "Được giải quyết theo thỏa ước lao động tập thể đang áp dụng; nếu không có thỏa ước lao động tập thể thì thực hiện theo quy định của pháp luật; hai bên tiến hành sửa đổi, bổ sung phần bị tuyên vô hiệu cho phù hợp.",
+   "Toàn bộ hợp đồng lao động phải bị hủy bỏ ngay lập tức, không được sửa đổi.",
+   "Người lao động đương nhiên bị mất toàn bộ quyền lợi đã được hưởng trước khi hợp đồng bị tuyên vô hiệu từng phần.",
+   "Chỉ người sử dụng lao động mới có quyền quyết định cách xử lý, người lao động không được tham gia."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"1. Khi HĐLĐ bị tuyên bố vô hiệu từng phần xử lý như sau: a) Quyền, nghĩa vụ và lợi ích của hai bên được giải quyết theo TƯLĐTT đang áp dụng; trường hợp không có TƯLĐTT thì thực hiện theo quy định của pháp luật; b) Hai bên tiến hành sửa đổi, bổ sung phần của HĐLĐ bị tuyên bố vô hiệu để phù hợp với TƯLĐTT hoặc PL về LĐ.\"",
+  "w": [
+   "Đúng: slide (dựa theo khoản 1 Điều 51 BLLĐ 2019) quy định đúng cách xử lý khi HĐLĐ vô hiệu từng phần.",
+   "Sai: khi vô hiệu TỪNG PHẦN (chỉ một phần nội dung vi phạm, không ảnh hưởng các phần còn lại), hợp đồng không bị hủy bỏ toàn bộ mà hai bên tiến hành SỬA ĐỔI, BỔ SUNG phần vô hiệu đó cho phù hợp.",
+   "Sai: pháp luật không quy định việc NLĐ \"đương nhiên mất quyền lợi\"; quyền, nghĩa vụ và lợi ích của hai bên được giải quyết theo TƯLĐTT hoặc theo quy định pháp luật, bảo đảm quyền lợi hợp pháp của NLĐ trong phạm vi phần hợp đồng còn hiệu lực.",
+   "Sai: việc xử lý hậu quả HĐLĐ vô hiệu từng phần là việc của cả hai bên cùng tiến hành sửa đổi, bổ sung, không phải quyền quyết định đơn phương của riêng người sử dụng lao động."
+  ],
+  "k": "HĐLĐ vô hiệu từng phần: xử lý theo TƯLĐTT (hoặc pháp luật nếu không có TƯLĐTT) + hai bên sửa đổi, bổ sung phần vô hiệu cho phù hợp.",
+  "law": "Khoản 1 Điều 51 Bộ luật Lao động 2019.",
+  "ref": [
+   [
+    "LD",
+    61
+   ]
+  ]
+ },
+ {
+  "id": "L47",
+  "ch": 4,
+  "tp": "Đối thoại, thương lượng tập thể, TƯLĐTT",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Phân biệt \"đối thoại tại nơi làm việc\", \"thương lượng tập thể\" và \"thỏa ước lao động tập thể\" theo bài giảng như thế nào?",
+  "o": [
+   "Đối thoại tại nơi làm việc là trao đổi trực tiếp giữa NLĐ/đại diện tập thể lao động với NSDLĐ để bảo đảm quy chế dân chủ ở cơ sở; thương lượng tập thể là đàm phán giữa tổ chức đại diện NLĐ với NSDLĐ nhằm xác lập điều kiện lao động và xây dựng quan hệ lao động; thỏa ước lao động tập thể là văn bản thỏa thuận kết quả của thương lượng tập thể.",
+   "Ba khái niệm này hoàn toàn đồng nhất, có thể dùng thay thế cho nhau trong mọi văn bản pháp luật lao động.",
+   "Đối thoại tại nơi làm việc là văn bản pháp lý có giá trị cao nhất, cao hơn cả thỏa ước lao động tập thể.",
+   "Thương lượng tập thể chỉ diễn ra giữa hai cá nhân người lao động với nhau, không có sự tham gia của người sử dụng lao động."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide (bảng so sánh): \"Đối thoại tại nơi làm việc được thực hiện thông qua việc trao đổi trực tiếp giữa NLĐ và NSDLĐ hoặc giữa đại diện tập thể lao động với NSDLĐ bảo đảm việc thực hiện quy chế dân chủ ở cơ sở (Điều 63 BLLĐ).\" \"Thương lượng tập thể là việc đàm phán, thỏa thuận giữa một bên là một hoặc nhiều tổ chức đại diện người lao động với một bên là một hoặc nhiều người sử dụng lao động hoặc tổ chức đại diện người sử dụng lao động nhằm xác lập điều kiện lao động... và xây dựng quan hệ lao động tiến bộ, hài hòa và ổn định.\" \"Thoả ước lao động tập thể là văn bản thoả thuận giữa tập thể lao động và NSDLĐ về các điều kiện lao động mà hai bên đã đạt được thông qua thương lượng tập thể.\"",
+  "w": [
+   "Đúng: slide phân biệt rõ 3 khái niệm theo đúng trình tự logic: đối thoại (trao đổi thông tin, thực hiện dân chủ) → thương lượng tập thể (đàm phán để xác lập điều kiện lao động) → thỏa ước lao động tập thể (kết quả bằng văn bản của thương lượng).",
+   "Sai: đây là ba khái niệm riêng biệt, có nội dung, chủ thể, mục đích và giá trị pháp lý khác nhau theo đúng slide trình bày (cột so sánh ba khái niệm).",
+   "Sai: đối thoại tại nơi làm việc là một hoạt động trao đổi, không phải \"văn bản pháp lý\"; thỏa ước lao động tập thể mới là văn bản ghi nhận kết quả thỏa thuận, có giá trị pháp lý ràng buộc cụ thể.",
+   "Sai: thương lượng tập thể là đàm phán giữa MỘT BÊN là tổ chức đại diện người lao động với MỘT BÊN là người sử dụng lao động (hoặc tổ chức đại diện NSDLĐ), không phải giữa hai cá nhân người lao động với nhau."
+  ],
+  "k": "Đối thoại tại nơi làm việc (trao đổi, dân chủ cơ sở) → thương lượng tập thể (đàm phán xác lập điều kiện lao động) → thỏa ước lao động tập thể (văn bản kết quả của thương lượng).",
+  "law": "Điều 63 Bộ luật Lao động 2019.",
+  "ref": [
+   [
+    "LD",
+    62
+   ]
+  ]
+ },
+ {
+  "id": "L48",
+  "ch": 4,
+  "tp": "Tiền lương, tiền thưởng",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo bài giảng, \"tiền thưởng\" cho người lao động được xác định dựa trên căn cứ nào?",
+  "o": [
+   "Căn cứ vào kết quả sản xuất kinh doanh hằng năm và mức độ hoàn thành công việc của người lao động.",
+   "Là một khoản bắt buộc phải trả hằng tháng, có mức cố định như tiền lương chính.",
+   "Chỉ được trả cho người quản lý cấp cao trong doanh nghiệp, không áp dụng cho người lao động phổ thông.",
+   "Do cơ quan nhà nước ấn định mức cụ thể cho từng doanh nghiệp."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"Tiền thưởng: Căn cứ vào kết quả sản xuất kinh doanh hàng năm và mức độ hoàn thành công việc của NLĐ.\"",
+  "w": [
+   "Đúng: slide xác định đúng căn cứ xác định tiền thưởng - kết quả sản xuất kinh doanh hằng năm và mức độ hoàn thành công việc của người lao động.",
+   "Sai: tiền thưởng không phải là khoản lương bắt buộc, cố định hằng tháng; nó phụ thuộc vào kết quả sản xuất kinh doanh và mức độ hoàn thành công việc, có thể biến động theo từng năm, khác về bản chất với tiền lương (khoản trả cố định theo thỏa thuận cho công việc đã thực hiện).",
+   "Sai: tiền thưởng không bị giới hạn chỉ dành cho người quản lý cấp cao; đây là chế độ có thể áp dụng cho mọi người lao động tùy theo chính sách của doanh nghiệp và kết quả, mức độ hoàn thành công việc của từng người.",
+   "Sai: mức thưởng cụ thể là do người sử dụng lao động tự quyết định dựa trên kết quả sản xuất kinh doanh và quy chế thưởng của doanh nghiệp, không phải do cơ quan nhà nước ấn định."
+  ],
+  "k": "Tiền thưởng: căn cứ kết quả SXKD hằng năm + mức độ hoàn thành công việc của NLĐ (khác tiền lương - khoản trả cố định theo thỏa thuận cho công việc đã làm).",
+  "law": "Điều 104 Bộ luật Lao động 2019.",
+  "ref": [
+   [
+    "LD",
+    64
+   ]
+  ]
+ },
+ {
+  "id": "L49",
+  "ch": 4,
+  "tp": "Thời giờ làm việc, thời giờ nghỉ ngơi",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo bài giảng, thời giờ làm việc bình thường của người lao động không được quá bao nhiêu giờ trong 1 ngày và 1 tuần?",
+  "o": [
+   "Không quá 8 giờ trong 1 ngày và 48 giờ trong 1 tuần.",
+   "Không quá 10 giờ trong 1 ngày và 60 giờ trong 1 tuần.",
+   "Không quá 6 giờ trong 1 ngày và 36 giờ trong 1 tuần.",
+   "Không giới hạn số giờ làm việc trong ngày, chỉ giới hạn theo tuần."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"2.6. THỜI GIỜ LÀM VIỆC, THỜI GIỜ NGHỈ NGƠI - Không quá 8 giờ trong 1 ngày và 48 giờ trong 1 tuần.\"",
+  "w": [
+   "Đúng: slide xác định đúng giới hạn thời giờ làm việc bình thường - không quá 8 giờ/ngày và 48 giờ/tuần.",
+   "Sai: 10 giờ/ngày và 60 giờ/tuần vượt quá giới hạn luật định cho thời giờ làm việc bình thường; những con số này không phản ánh đúng quy định của Bộ luật Lao động.",
+   "Sai: 6 giờ/ngày và 36 giờ/tuần thấp hơn mức giới hạn luật định (8 giờ/ngày, 48 giờ/tuần), không phải mức chuẩn theo quy định chung.",
+   "Sai: pháp luật lao động giới hạn CẢ số giờ làm việc trong ngày (không quá 8 giờ) VÀ trong tuần (không quá 48 giờ), không chỉ giới hạn theo tuần mà bỏ qua giới hạn theo ngày."
+  ],
+  "k": "Thời giờ làm việc bình thường: tối đa 8 giờ/ngày và 48 giờ/tuần.",
+  "law": "Điều 105 Bộ luật Lao động 2019.",
+  "ref": [
+   [
+    "LD",
+    66
+   ]
+  ]
+ },
+ {
+  "id": "L50",
+  "ch": 4,
+  "tp": "Thời giờ làm việc, thời giờ nghỉ ngơi",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo bài giảng, \"giờ làm việc ban đêm\" được tính trong khung giờ nào, và thời gian nghỉ giữa giờ tối thiểu khi làm việc từ 06 giờ trở lên trong một ngày là bao lâu?",
+  "o": [
+   "Giờ làm việc ban đêm được tính từ 22 giờ đến 6 giờ sáng ngày hôm sau; nếu làm việc từ 06 giờ trở lên trong một ngày thì được nghỉ giữa giờ ít nhất 30 phút liên tục (45 phút nếu làm việc ban đêm).",
+   "Giờ làm việc ban đêm được tính từ 20 giờ đến 4 giờ sáng ngày hôm sau; không có quy định nghỉ giữa giờ.",
+   "Giờ làm việc ban đêm được tính từ 00 giờ đến 8 giờ sáng; thời gian nghỉ giữa giờ ít nhất 2 giờ.",
+   "Không có khái niệm \"giờ làm việc ban đêm\" trong pháp luật lao động Việt Nam."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"Giờ làm việc ban đêm: Được tính từ 22 giờ đến 6 giờ sáng ngày hôm sau.\" \"Thời gian nghỉ ngơi - 06 giờ trở lên trong một ngày thì nghỉ giữa giờ ít nhất 30 phút liên tục, làm việc ban đêm thì nghỉ giữa giờ ít nhất 45 phút liên tục.\"",
+  "w": [
+   "Đúng: slide xác định đúng khung giờ làm việc ban đêm (22h-6h) và thời gian nghỉ giữa giờ tối thiểu (30 phút, hoặc 45 phút nếu làm đêm).",
+   "Sai: khung giờ làm việc ban đêm theo luật được tính từ 22 giờ đến 6 giờ sáng hôm sau, không phải từ 20 giờ đến 4 giờ; đồng thời luật vẫn có quy định về nghỉ giữa giờ, không phải \"không có quy định\".",
+   "Sai: khung giờ ban đêm không phải từ 00 giờ đến 8 giờ; thời gian nghỉ giữa giờ tối thiểu là 30 phút (hoặc 45 phút nếu làm đêm), không phải 2 giờ - một con số không có cơ sở trong quy định.",
+   "Sai: pháp luật lao động Việt Nam có quy định rõ về \"giờ làm việc ban đêm\" (từ 22 giờ đến 6 giờ sáng hôm sau) với các chế độ riêng (như phụ cấp làm đêm), không phải khái niệm không tồn tại."
+  ],
+  "k": "Giờ làm việc ban đêm: 22h - 6h sáng hôm sau. Nghỉ giữa giờ: ≥30 phút (làm ≥6h/ngày) hoặc ≥45 phút (nếu làm ban đêm).",
+  "law": "Điều 105, Điều 109 Bộ luật Lao động 2019.",
+  "ref": [
+   [
+    "LD",
+    66
+   ],
+   [
+    "LD",
+    67
+   ]
+  ]
+ },
+ {
+  "id": "L51",
+  "ch": 4,
+  "tp": "Kỷ luật lao động",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Kỷ luật lao động, theo bài giảng, được định nghĩa là gì?",
+  "o": [
+   "Là những quy định về việc tuân theo thời gian, công nghệ và điều hành sản xuất, kinh doanh do người sử dụng lao động ban hành trong nội quy lao động và do pháp luật quy định.",
+   "Là hình phạt hình sự áp dụng đối với người lao động vi phạm hợp đồng lao động.",
+   "Là khoản tiền phạt mà người lao động phải nộp cho người sử dụng lao động khi vi phạm.",
+   "Là quyết định của Tòa án về việc chấm dứt hợp đồng lao động."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"Kỉ luật lao động: là những quy định về việc tuân theo thời gian, công nghệ và điều hành sản xuất, kinh doanh do người sử dụng lao động ban hành trong nội quy lao động và do pháp luật quy định.\"",
+  "w": [
+   "Đúng: slide định nghĩa đúng khái niệm kỷ luật lao động.",
+   "Sai: kỷ luật lao động là một loại trách nhiệm pháp lý riêng trong quan hệ lao động (do NSDLĐ áp dụng theo nội quy lao động và pháp luật lao động), hoàn toàn khác với trách nhiệm hình sự (do Nhà nước áp dụng qua hệ thống tư pháp hình sự đối với tội phạm).",
+   "Sai: pháp luật lao động CẤM việc phạt tiền, cắt lương thay cho việc xử lý kỷ luật lao động (một trong các hành vi bị nghiêm cấm khi xử lý kỷ luật); kỷ luật lao động không đồng nghĩa với khoản tiền phạt.",
+   "Sai: việc xử lý kỷ luật lao động (bao gồm cả sa thải) thuộc thẩm quyền của người sử dụng lao động theo trình tự, thủ tục luật lao động quy định, không phải là quyết định của Tòa án."
+  ],
+  "k": "Kỷ luật lao động = quy định về tuân thủ thời gian/công nghệ/điều hành sản xuất kinh doanh, do NSDLĐ ban hành trong nội quy lao động (và theo pháp luật).",
+  "law": "Điều 117 Bộ luật Lao động 2019.",
+  "ref": [
+   [
+    "LD",
+    68
+   ]
+  ]
+ },
+ {
+  "id": "L52",
+  "ch": 4,
+  "tp": "Kỷ luật lao động",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo bài giảng, nội quy lao động bằng văn bản là bắt buộc trong trường hợp nào?",
+  "o": [
+   "Nếu người sử dụng lao động sử dụng từ 10 người lao động trở lên; nếu sử dụng dưới 10 người lao động thì không bắt buộc ban hành nội quy lao động bằng văn bản nhưng phải thỏa thuận nội dung về kỷ luật lao động, trách nhiệm vật chất trong hợp đồng lao động.",
+   "Bắt buộc với mọi người sử dụng lao động, không phân biệt số lượng người lao động.",
+   "Chỉ bắt buộc đối với doanh nghiệp nhà nước, không áp dụng cho doanh nghiệp tư nhân.",
+   "Không bao giờ bắt buộc phải bằng văn bản, luôn có thể thỏa thuận bằng lời nói."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"B. Nội quy lao động: nếu sử dụng từ 10 người lao động trở lên thì nội quy lao động phải bằng văn bản, nếu sử dụng dưới 10 người lao động thì không bắt buộc ban hành nội quy lao động bằng văn bản nhưng phải thỏa thuận nội dung về kỷ luật lao động, trách nhiệm vật chất trong hợp đồng lao động.\"",
+  "w": [
+   "Đúng: slide xác định đúng ngưỡng 10 người lao động để phân biệt yêu cầu bắt buộc ban hành nội quy lao động bằng văn bản hay không.",
+   "Sai: luật chỉ bắt buộc ban hành nội quy lao động bằng văn bản khi NSDLĐ sử dụng từ 10 NLĐ trở lên; dưới 10 NLĐ thì không bắt buộc văn bản (nhưng vẫn phải thỏa thuận nội dung kỷ luật, trách nhiệm vật chất trong HĐLĐ).",
+   "Sai: quy định về ngưỡng 10 người lao động áp dụng chung cho MỌI loại hình người sử dụng lao động, không phân biệt doanh nghiệp nhà nước hay tư nhân.",
+   "Sai: khi sử dụng từ 10 NLĐ trở lên, nội quy lao động BẮT BUỘC phải bằng văn bản theo quy định của pháp luật, không phải \"không bao giờ bắt buộc\"."
+  ],
+  "k": "Nội quy lao động bằng văn bản: bắt buộc nếu sử dụng ≥10 NLĐ; dưới 10 NLĐ thì không bắt buộc văn bản, nhưng vẫn phải thỏa thuận nội dung kỷ luật/trách nhiệm vật chất trong HĐLĐ.",
+  "law": "Điều 118 Bộ luật Lao động 2019.",
+  "ref": [
+   [
+    "LD",
+    69
+   ]
+  ]
+ },
+ {
+  "id": "L53",
+  "ch": 4,
+  "tp": "Kỷ luật lao động",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo bài giảng, những điều kiện nào phải có để người sử dụng lao động được kỷ luật lao động hoặc áp dụng trách nhiệm vật chất đối với người lao động?",
+  "o": [
+   "NSDLĐ phải chứng minh được lỗi của NLĐ; phải có sự tham gia của tổ chức đại diện tập thể lao động; NLĐ phải có mặt và có quyền tự bào chữa; việc xử lý kỷ luật lao động phải được lập thành biên bản.",
+   "Chỉ cần NSDLĐ cho rằng người lao động có lỗi là đủ, không cần chứng minh cụ thể.",
+   "Không cần có mặt của người lao động trong quá trình xử lý kỷ luật, có thể xử lý vắng mặt trong mọi trường hợp.",
+   "Không cần lập biên bản, chỉ cần quyết định miệng của người quản lý trực tiếp là đủ hiệu lực."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"C. ĐIỀU KIỆN ĐỂ NSDLĐ KỈ LUẬT LAO ĐỘNG HOẶC ÁP DUNG TRÁCH NHIỆM VẬT CHẤT - NSDLĐ phải chứng minh được lỗi của NLĐ; Phải có sự tham gia của tổ chức đại diện tập thể lao động; NLĐ phải có mặt và có quyền tự bào chữa; Việc xử lí KLLĐ phải được lập thành biên bản.\"",
+  "w": [
+   "Đúng: slide liệt kê đúng 4 điều kiện bắt buộc để NSDLĐ được xử lý kỷ luật lao động hoặc áp dụng trách nhiệm vật chất.",
+   "Sai: luật yêu cầu NSDLĐ phải CHỨNG MINH được lỗi của NLĐ bằng chứng cứ cụ thể, không chỉ dựa trên nhận định chủ quan, cảm tính của NSDLĐ.",
+   "Sai: NLĐ phải có mặt và có quyền tự bào chữa trong quá trình xử lý kỷ luật (bảo đảm quyền được biết, được giải trình); việc xử lý vắng mặt chỉ được thực hiện trong một số trường hợp đặc biệt theo thủ tục luật định (như đã thông báo hợp lệ nhiều lần mà NLĐ vẫn vắng mặt không lý do), không phải \"mọi trường hợp\" tùy ý.",
+   "Sai: việc xử lý kỷ luật lao động bắt buộc phải được LẬP THÀNH BIÊN BẢN theo đúng trình tự thủ tục luật định, không được chỉ dựa vào quyết định miệng."
+  ],
+  "k": "4 điều kiện xử lý KLLĐ/trách nhiệm vật chất: NSDLĐ chứng minh lỗi + có tổ chức đại diện NLĐ tham gia + NLĐ có mặt/tự bào chữa + lập biên bản.",
+  "law": "Điều 122 Bộ luật Lao động 2019.",
+  "ref": [
+   [
+    "LD",
+    72
+   ]
+  ]
+ },
+ {
+  "id": "L54",
+  "ch": 4,
+  "tp": "Kỷ luật lao động",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo bài giảng, nguyên tắc xử lý kỷ luật lao động bao gồm những nội dung nào?",
+  "o": [
+   "Không được áp dụng nhiều hình thức xử lý kỷ luật lao động đối với một hành vi vi phạm; nếu có nhiều hành vi vi phạm thì chỉ áp dụng hình thức kỷ luật cao nhất tương ứng với hành vi vi phạm nặng nhất; không được xử lý kỷ luật lao động đối với một số đối tượng nhất định (bao gồm người mất năng lực hành vi dân sự).",
+   "Có thể áp dụng đồng thời nhiều hình thức kỷ luật lao động khác nhau cho cùng một hành vi vi phạm để tăng tính răn đe.",
+   "Khi người lao động có nhiều hành vi vi phạm thì phải cộng dồn tất cả các hình thức kỷ luật tương ứng với từng hành vi.",
+   "Có thể xử lý kỷ luật lao động đối với bất kỳ ai, kể cả người mất năng lực hành vi dân sự."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"D. NGUYÊN TẮC XỬ LÝ KỈ LUẬT LAO ĐỘNG - Không được áp dụng nhiều hình thức xử lí KLLĐ đối với một hành vi. Nhiều hành vi vi phạm thì chỉ áp dụng hình thức kĩ luật cao nhất. Không được xử lí KLLĐ đối với một số người. Không xử lí người MNLHVDS.\"",
+  "w": [
+   "Đúng: slide liệt kê đúng các nguyên tắc xử lý kỷ luật lao động.",
+   "Sai: nguyên tắc rõ ràng là KHÔNG được áp dụng nhiều hình thức xử lý kỷ luật lao động đối với MỘT hành vi vi phạm - đây là nguyên tắc bảo vệ NLĐ khỏi bị xử lý chồng chéo, quá mức cho cùng một hành vi.",
+   "Sai: khi có nhiều hành vi vi phạm, nguyên tắc là chỉ áp dụng HÌNH THỨC KỶ LUẬT CAO NHẤT (tương ứng hành vi nặng nhất), không phải cộng dồn tất cả các hình thức kỷ luật của từng hành vi riêng lẻ.",
+   "Sai: nguyên tắc rõ ràng là KHÔNG xử lý kỷ luật lao động đối với người mất năng lực hành vi dân sự (do không đủ khả năng nhận thức, điều khiển hành vi để chịu trách nhiệm về hành vi vi phạm kỷ luật)."
+  ],
+  "k": "Nguyên tắc xử lý KLLĐ: 1 hành vi - 1 hình thức kỷ luật (không chồng); nhiều hành vi - chỉ áp dụng hình thức cao nhất; không xử lý một số đối tượng đặc biệt, bao gồm người mất NLHVDS.",
+  "law": "Điều 122 Bộ luật Lao động 2019.",
+  "ref": [
+   [
+    "LD",
+    72
+   ],
+   [
+    "LD",
+    73
+   ]
+  ]
+ },
+ {
+  "id": "L55",
+  "ch": 4,
+  "tp": "Kỷ luật lao động",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo Điều 126 Bộ luật Lao động năm 2019, người lao động bị xử lý kỷ luật theo hình thức \"khiển trách\" được đương nhiên xóa kỷ luật khi nào?",
+  "o": [
+   "Sau 03 tháng kể từ ngày bị xử lý, nếu không tiếp tục vi phạm kỷ luật lao động.",
+   "Sau 01 năm kể từ ngày bị xử lý, không phân biệt có vi phạm tiếp hay không.",
+   "Ngay lập tức sau khi chấp hành xong quyết định kỷ luật, không cần điều kiện gì thêm.",
+   "Không bao giờ được xóa kỷ luật đối với hình thức khiển trách."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Điều 126 BLLĐ 2019: \"Người lao động bị khiển trách sau 03 tháng hoặc bị xử lý kỷ luật kéo dài thời hạn nâng lương sau 06 tháng hoặc bị xử lý kỷ luật cách chức sau 03 năm kể từ ngày bị xử lý, nếu không tiếp tục vi phạm kỷ luật lao động thì đương nhiên được xóa kỷ luật.\"",
+  "w": [
+   "Đúng: Điều 126 BLLĐ 2019 quy định người bị khiển trách sau 03 tháng (nếu không tiếp tục vi phạm) thì đương nhiên được xóa kỷ luật.",
+   "Sai: thời hạn xóa kỷ luật đối với hình thức khiển trách là 03 tháng, không phải 01 năm (01 năm là thời hạn áp dụng cho một số trường hợp khác như kéo dài thời hạn nâng lương - 06 tháng, hay cách chức - 03 năm).",
+   "Sai: việc xóa kỷ luật không diễn ra \"ngay lập tức\" mà phải trải qua một khoảng thời gian nhất định (03 tháng đối với khiển trách) VÀ với điều kiện không tiếp tục vi phạm kỷ luật lao động trong thời gian đó.",
+   "Sai: pháp luật có quy định rõ về việc đương nhiên xóa kỷ luật đối với hình thức khiển trách sau một thời hạn nhất định (03 tháng), không phải \"không bao giờ được xóa\"."
+  ],
+  "k": "Thời hạn đương nhiên xóa kỷ luật (nếu không tái phạm): khiển trách - 03 tháng; kéo dài thời hạn nâng lương - 06 tháng; cách chức - 03 năm.",
+  "law": "Điều 126 Bộ luật Lao động 2019.",
+  "ref": [
+   [
+    "LD",
+    75
+   ]
+  ]
+ }
+]

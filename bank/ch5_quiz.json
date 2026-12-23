@@ -1,0 +1,1282 @@
+[
+ {
+  "id": "H61",
+  "ch": 5,
+  "tp": "Khái niệm Luật hình sự",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo bài giảng, Luật Hình sự được định nghĩa như thế nào?",
+  "o": [
+   "Là một ngành luật độc lập trong hệ thống pháp luật Việt Nam, bao gồm hệ thống những quy phạm pháp luật do Nhà nước ban hành, xác định những hành vi nguy hiểm cho xã hội nào là tội phạm, đồng thời quy định hình phạt đối với những tội phạm ấy.",
+   "Là tập hợp các quy định về thủ tục điều tra, truy tố, xét xử các vụ án hình sự.",
+   "Là ngành luật chỉ điều chỉnh quan hệ giữa Nhà nước với người bị hại trong vụ án hình sự.",
+   "Là ngành luật quy định về tổ chức, hoạt động của cơ quan Công an, Viện kiểm sát, Tòa án."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Bài giảng: \"Luật Hình sự là một ngành luật độc lập trong hệ thống pháp luật Việt Nam, bao gồm hệ thống những quy phạm pháp luật do Nhà nước ban hành, xác định những hành vi nguy hiểm cho xã hội nào là tội phạm, đồng thời quy định hình phạt đối với những tội phạm ấy.\"",
+  "w": [
+   "Đúng: đây là định nghĩa nguyên văn trong bài giảng về khái niệm Luật Hình sự.",
+   "Sai: đây là đối tượng của Luật Tố tụng hình sự (thủ tục), không phải Luật Hình sự (nội dung: tội phạm và hình phạt).",
+   "Sai: Luật Hình sự điều chỉnh quan hệ giữa Nhà nước với người phạm tội, không phải với người bị hại.",
+   "Sai: tổ chức, hoạt động của các cơ quan tiến hành tố tụng thuộc phạm vi điều chỉnh của pháp luật về tổ chức bộ máy nhà nước/tố tụng, không phải nội dung của Luật Hình sự."
+  ],
+  "k": "Luật Hình sự = ngành luật độc lập xác định tội phạm + quy định hình phạt.",
+  "law": "Không có (khái niệm trong bài giảng).",
+  "ref": [
+   [
+    "HS",
+    3
+   ]
+  ]
+ },
+ {
+  "id": "H62",
+  "ch": 5,
+  "tp": "Khái niệm Luật hình sự",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Đối tượng điều chỉnh và phương pháp điều chỉnh của Luật Hình sự là gì?",
+  "o": [
+   "Đối tượng điều chỉnh là quan hệ xã hội phát sinh giữa Nhà nước với người phạm tội khi người này thực hiện hành vi mà Nhà nước quy định là tội phạm; phương pháp điều chỉnh là phương pháp quyền uy, sử dụng quyền lực nhà nước buộc người phạm tội chịu trách nhiệm hình sự.",
+   "Đối tượng điều chỉnh là quan hệ tài sản và quan hệ nhân thân giữa các cá nhân, pháp nhân; phương pháp điều chỉnh là bình đẳng, thỏa thuận.",
+   "Đối tượng điều chỉnh là quan hệ lao động giữa người lao động và người sử dụng lao động; phương pháp điều chỉnh là thỏa thuận và mệnh lệnh.",
+   "Đối tượng điều chỉnh là quan hệ giữa các cơ quan nhà nước với nhau; phương pháp điều chỉnh là phối hợp, hiệp thương."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"Đối tượng điều chỉnh: quan hệ xã hội phát sinh giữa nhà nước với người phạm tội khi người này thực hiện 1 hành vi mà nhà nước quy định là tội phạm. Phương pháp điều chỉnh: phương pháp quyền uy, sử dụng quyền lực nhà nước buộc người phạm tội chịu trách nhiệm hình sự.\"",
+  "w": [
+   "Đúng: slide nêu đúng cặp đối tượng điều chỉnh (quan hệ Nhà nước - người phạm tội) và phương pháp điều chỉnh (quyền uy) của Luật Hình sự.",
+   "Sai: đây là đối tượng/phương pháp điều chỉnh của Luật Dân sự, không phải Luật Hình sự.",
+   "Sai: đây là đối tượng/phương pháp điều chỉnh của Luật Lao động.",
+   "Sai: Luật Hình sự điều chỉnh quan hệ giữa Nhà nước với người phạm tội (cá nhân/pháp nhân phạm tội), không phải quan hệ giữa các cơ quan nhà nước với nhau."
+  ],
+  "k": "Luật Hình sự: đối tượng điều chỉnh = quan hệ Nhà nước - người phạm tội; phương pháp điều chỉnh = quyền uy (mệnh lệnh - phục tùng).",
+  "law": "Không có (khái niệm trong bài giảng).",
+  "ref": [
+   [
+    "HS",
+    4
+   ]
+  ]
+ },
+ {
+  "id": "H63",
+  "ch": 5,
+  "tp": "Tội phạm và dấu hiệu tội phạm",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo Điều 8 Bộ luật Hình sự 2015, tội phạm phải do chủ thể nào thực hiện?",
+  "o": [
+   "Người có năng lực trách nhiệm hình sự hoặc pháp nhân thương mại.",
+   "Chỉ cá nhân từ đủ 18 tuổi trở lên.",
+   "Chỉ pháp nhân thương mại, không bao gồm cá nhân.",
+   "Bất kỳ cá nhân hoặc tổ chức nào, không phân biệt năng lực trách nhiệm hình sự."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Điều 8 BLHS 2015: tội phạm là hành vi nguy hiểm cho xã hội được quy định trong Bộ luật Hình sự, do người có năng lực trách nhiệm hình sự hoặc pháp nhân thương mại thực hiện một cách cố ý hoặc vô ý.",
+  "w": [
+   "Đúng: Điều 8 BLHS 2015 quy định tội phạm là hành vi do người có năng lực trách nhiệm hình sự hoặc pháp nhân thương mại thực hiện.",
+   "Sai: người có năng lực TNHS có thể dưới 18 tuổi (ví dụ từ đủ 14 tuổi đến dưới 16 tuổi, chịu TNHS về tội rất nghiêm trọng/đặc biệt nghiêm trọng), không bắt buộc phải đủ 18 tuổi.",
+   "Sai: Điều 8 bao gồm cả cá nhân có năng lực TNHS và pháp nhân thương mại, không chỉ pháp nhân thương mại.",
+   "Sai: chủ thể tội phạm phải có năng lực trách nhiệm hình sự (đối với cá nhân) hoặc là pháp nhân thương mại, không phải \"bất kỳ\" chủ thể nào."
+  ],
+  "k": "Chủ thể của tội phạm theo Điều 8 BLHS: cá nhân có NLTNHS hoặc pháp nhân thương mại.",
+  "law": "Điều 8 Bộ luật Hình sự 2015.",
+  "ref": [
+   [
+    "HS",
+    7
+   ]
+  ]
+ },
+ {
+  "id": "H64",
+  "ch": 5,
+  "tp": "Tội phạm và dấu hiệu tội phạm",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Dấu hiệu \"tính nguy hiểm đáng kể cho xã hội\" của tội phạm được thể hiện qua nội dung nào của khoản 2 Điều 8 Bộ luật Hình sự?",
+  "o": [
+   "\"Những hành vi tuy có dấu hiệu của tội phạm nhưng tính chất nguy hiểm cho xã hội không đáng kể thì không phải là tội phạm và được xử lý bằng các biện pháp khác.\"",
+   "\"Người thực hiện hành vi nguy hiểm cho xã hội trong khi đang mắc bệnh tâm thần... thì không phải chịu trách nhiệm hình sự.\"",
+   "\"Tội phạm ít nghiêm trọng là tội phạm có mức cao nhất của khung hình phạt là phạt tù đến 03 năm.\"",
+   "\"Người phạm tội được miễn trách nhiệm hình sự khi có quyết định đại xá.\""
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Khoản 2 Điều 8 BLHS: hành vi tuy có dấu hiệu tội phạm nhưng tính chất nguy hiểm cho xã hội không đáng kể thì không phải là tội phạm, được xử lý bằng biện pháp khác (ví dụ xử phạt vi phạm hành chính) - cho thấy dấu hiệu \"nguy hiểm đáng kể\" là dấu hiệu định lượng, loại trừ các vi phạm nhỏ.",
+  "w": [
+   "Đúng: khoản 2 Điều 8 BLHS quy định chính xác nội dung này, cho thấy tính nguy hiểm phải \"đáng kể\" mới cấu thành tội phạm.",
+   "Sai: đây là nội dung Điều 21 về tình trạng không có năng lực trách nhiệm hình sự, không liên quan đến dấu hiệu \"tính nguy hiểm đáng kể\".",
+   "Sai: đây là nội dung phân loại tội phạm theo khung hình phạt, không phải dấu hiệu tính nguy hiểm đáng kể.",
+   "Sai: đây là căn cứ miễn trách nhiệm hình sự theo Điều 29, không phải nội dung khoản 2 Điều 8."
+  ],
+  "k": "Dấu hiệu 1 của tội phạm: tính nguy hiểm đáng kể cho xã hội (khoản 2 Điều 8: nguy hiểm không đáng kể → không phải tội phạm).",
+  "law": "Khoản 2 Điều 8 Bộ luật Hình sự 2015.",
+  "ref": [
+   [
+    "SL5",
+    8
+   ]
+  ]
+ },
+ {
+  "id": "H65",
+  "ch": 5,
+  "tp": "Tội phạm và dấu hiệu tội phạm",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo bài giảng, tội phạm có mấy dấu hiệu cơ bản và đó là những dấu hiệu nào?",
+  "o": [
+   "Bốn dấu hiệu: tính nguy hiểm đáng kể cho xã hội; tính có lỗi; tính trái pháp luật hình sự; tính phải chịu hình phạt.",
+   "Ba dấu hiệu: tính nguy hiểm, tính trái đạo đức, tính phải bồi thường.",
+   "Hai dấu hiệu: tính trái pháp luật và tính phải chịu hình phạt.",
+   "Năm dấu hiệu: nguy hiểm, có lỗi, trái pháp luật, phải chịu hình phạt và phải có đồng phạm."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Bài giảng trình bày tội phạm có 4 dấu hiệu cơ bản: Dấu hiệu 1 - tính nguy hiểm đáng kể cho xã hội; dấu hiệu \"LỖI\" (cố ý/vô ý); Dấu hiệu 3 - tính trái pháp luật hình sự; Dấu hiệu 4 - tính phải chịu hình phạt.",
+  "w": [
+   "Đúng: bài giảng trình bày 4 dấu hiệu cơ bản của tội phạm theo đúng thứ tự: (1) nguy hiểm đáng kể, (2) có lỗi, (3) trái pháp luật hình sự, (4) phải chịu hình phạt.",
+   "Sai: \"trái đạo đức\" và \"phải bồi thường\" không phải là các dấu hiệu pháp lý của tội phạm theo Điều 8 BLHS.",
+   "Sai: bài giảng nêu 4 dấu hiệu, không phải 2 (thiếu dấu hiệu nguy hiểm đáng kể và tính có lỗi).",
+   "Sai: \"phải có đồng phạm\" không phải là dấu hiệu bắt buộc của mọi tội phạm; đồng phạm chỉ là một hình thức thực hiện tội phạm, có thể có hoặc không."
+  ],
+  "k": "4 dấu hiệu tội phạm: nguy hiểm đáng kể - có lỗi - trái pháp luật hình sự - phải chịu hình phạt.",
+  "law": "Điều 8 Bộ luật Hình sự 2015.",
+  "ref": [
+   [
+    "SL5",
+    8
+   ],
+   [
+    "SL5",
+    27
+   ],
+   [
+    "SL5",
+    28
+   ]
+  ]
+ },
+ {
+  "id": "H66",
+  "ch": 5,
+  "tp": "Tội phạm và dấu hiệu tội phạm",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Dấu hiệu \"tính trái pháp luật hình sự\" của tội phạm thể hiện nguyên tắc nào?",
+  "o": [
+   "Một hành vi nguy hiểm cho xã hội chỉ được coi là tội phạm nếu nó được quy định trong Bộ luật Hình sự; Bộ luật Hình sự là căn cứ pháp lý duy nhất để truy cứu trách nhiệm hình sự.",
+   "Một hành vi chỉ bị coi là tội phạm nếu gây ra hậu quả chết người.",
+   "Một hành vi bị coi là tội phạm nếu bị dư luận xã hội lên án mạnh mẽ, dù chưa được luật quy định.",
+   "Một hành vi chỉ bị coi là tội phạm nếu người thực hiện đã từng bị xử phạt vi phạm hành chính trước đó."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: Dấu hiệu thứ 3 - tính trái pháp luật hình sự: \"Hành vi nguy hiểm cho xã hội chỉ được coi là tội phạm nếu nó được quy định trong Luật Hình sự. Bộ luật Hình sự là căn cứ pháp lý để truy cứu trách nhiệm hình sự đối với người phạm tội.\"",
+  "w": [
+   "Đúng: slide nêu rõ dấu hiệu 3 (tính trái pháp luật hình sự): hành vi nguy hiểm cho xã hội chỉ là tội phạm nếu được quy định trong Luật Hình sự; BLHS là căn cứ pháp lý để truy cứu TNHS.",
+   "Sai: không phải mọi tội phạm đều gây hậu quả chết người (ví dụ tội phạm ít nghiêm trọng về tài sản); đây không phải nội dung của dấu hiệu \"trái pháp luật hình sự\".",
+   "Sai: dư luận xã hội không phải căn cứ pháp lý để xác định tội phạm; phải được quy định trong luật thành văn (BLHS) mới là tội phạm - đây chính là điểm then chốt của dấu hiệu trái pháp luật hình sự.",
+   "Sai: việc đã bị xử phạt hành chính trước đó chỉ là một tình tiết định khung ở một số tội cụ thể (ví dụ tội trộm cắp), không phải điều kiện chung để một hành vi được coi là tội phạm."
+  ],
+  "k": "Tính trái pháp luật hình sự = nguyên tắc pháp chế trong luật hình sự: không có luật thì không có tội (nullum crimen sine lege).",
+  "law": "Không có (lý luận chung, nguyên tắc pháp chế hình sự).",
+  "ref": [
+   [
+    "SL5",
+    27
+   ]
+  ]
+ },
+ {
+  "id": "H67",
+  "ch": 5,
+  "tp": "Lỗi",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo khoản 1 Điều 10 Bộ luật Hình sự 2015, lỗi cố ý trực tiếp là gì?",
+  "o": [
+   "Là lỗi của người nhận thức rõ hành vi của mình là nguy hiểm cho xã hội, thấy trước hậu quả của hành vi đó và mong muốn hậu quả xảy ra.",
+   "Là lỗi của người nhận thức rõ hành vi của mình là nguy hiểm cho xã hội, thấy trước hậu quả có thể xảy ra nhưng không mong muốn mà có ý thức để mặc cho hậu quả xảy ra.",
+   "Là lỗi của người tuy thấy trước hành vi của mình có thể gây hậu quả nguy hại nhưng cho rằng hậu quả đó sẽ không xảy ra hoặc có thể ngăn ngừa được.",
+   "Là lỗi của người không thấy trước hành vi của mình có thể gây hậu quả nguy hại cho xã hội, mặc dù phải thấy trước và có thể thấy trước."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Khoản 1 Điều 10 BLHS 2015: \"Lỗi cố ý trực tiếp là lỗi của người nhận thức rõ hành vi của mình là nguy hiểm cho xã hội, thấy trước hậu quả của hành vi đó và mong muốn hậu quả xảy ra.\"",
+  "w": [
+   "Đúng: đây là định nghĩa chính xác của lỗi cố ý trực tiếp theo khoản 1 Điều 10 BLHS 2015.",
+   "Sai: đây là định nghĩa của lỗi cố ý gián tiếp (khoản 2 Điều 10) - điểm khác biệt là \"không mong muốn nhưng để mặc\" thay vì \"mong muốn\".",
+   "Sai: đây là định nghĩa của lỗi vô ý vì quá tự tin (khoản 1 Điều 11).",
+   "Sai: đây là định nghĩa của lỗi vô ý vì cẩu thả (khoản 2 Điều 11)."
+  ],
+  "k": "Cố ý trực tiếp: nhận thức rõ nguy hiểm + thấy trước hậu quả + MONG MUỐN hậu quả xảy ra (ý chí: mong muốn).",
+  "law": "Khoản 1 Điều 10 Bộ luật Hình sự 2015.",
+  "ref": [
+   [
+    "SL5",
+    15
+   ]
+  ]
+ },
+ {
+  "id": "H68",
+  "ch": 5,
+  "tp": "Lỗi",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Điểm khác biệt mấu chốt giữa lỗi cố ý trực tiếp và lỗi cố ý gián tiếp nằm ở yếu tố nào?",
+  "o": [
+   "Yếu tố ý chí đối với hậu quả: cố ý trực tiếp là mong muốn hậu quả xảy ra, còn cố ý gián tiếp là không mong muốn nhưng có ý thức để mặc (bỏ mặc) cho hậu quả xảy ra.",
+   "Yếu tố lý trí: cố ý trực tiếp không nhận thức được hành vi nguy hiểm, còn cố ý gián tiếp nhận thức được.",
+   "Yếu tố hậu quả thực tế: cố ý trực tiếp luôn gây hậu quả chết người, còn cố ý gián tiếp chỉ gây thiệt hại tài sản.",
+   "Yếu tố độ tuổi: cố ý trực tiếp chỉ áp dụng cho người từ đủ 18 tuổi, cố ý gián tiếp áp dụng cho mọi độ tuổi."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "So sánh bảng trong slide: cả cố ý trực tiếp và cố ý gián tiếp đều \"nhận thức rõ tính chất nguy hiểm cho xã hội của hành vi\" (lý trí giống nhau cơ bản); khác biệt nằm ở ý chí đối với hậu quả: cố ý trực tiếp \"mong muốn hậu quả xảy ra\", cố ý gián tiếp \"có ý thức bỏ mặc hậu quả xảy ra\" (không mong muốn nhưng chấp nhận).",
+  "w": [
+   "Đúng: cả hai loại lỗi đều có chung yếu tố lý trí (nhận thức rõ tính nguy hiểm), chỉ khác nhau ở yếu tố ý chí đối với hậu quả - mong muốn (trực tiếp) hay bỏ mặc (gián tiếp).",
+   "Sai: cả cố ý trực tiếp và cố ý gián tiếp đều có chung đặc điểm \"nhận thức rõ tính chất nguy hiểm cho xã hội của hành vi\" ở mặt lý trí; khác biệt không nằm ở việc có nhận thức hay không.",
+   "Sai: loại tội phạm/hậu quả cụ thể không phải là tiêu chí phân biệt lỗi cố ý trực tiếp với cố ý gián tiếp; cả hai loại lỗi đều có thể xuất hiện ở nhiều loại tội khác nhau.",
+   "Sai: độ tuổi chịu trách nhiệm hình sự là vấn đề thuộc về chủ thể của tội phạm, không liên quan đến việc phân biệt các hình thức lỗi."
+  ],
+  "k": "Cố ý trực tiếp vs gián tiếp: giống ở lý trí (nhận thức nguy hiểm), khác ở ý chí (mong muốn vs bỏ mặc).",
+  "law": "Điều 10 Bộ luật Hình sự 2015.",
+  "ref": [
+   [
+    "SL5",
+    23
+   ]
+  ]
+ },
+ {
+  "id": "H69",
+  "ch": 5,
+  "tp": "Lỗi",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo khoản 1 Điều 11 Bộ luật Hình sự 2015, lỗi vô ý vì quá tự tin được hiểu như thế nào?",
+  "o": [
+   "Là lỗi của người tuy thấy trước hành vi của mình có thể gây ra hậu quả nguy hại cho xã hội nhưng cho rằng hậu quả đó sẽ không xảy ra hoặc có thể ngăn ngừa được.",
+   "Là lỗi của người không thấy trước hành vi của mình có thể gây ra hậu quả nguy hại cho xã hội, mặc dù phải thấy trước và có thể thấy trước hậu quả đó.",
+   "Là lỗi của người nhận thức rõ hành vi của mình nguy hiểm và mong muốn hậu quả xảy ra.",
+   "Là lỗi của người hoàn toàn không có khả năng nhận thức do mắc bệnh tâm thần."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Khoản 1 Điều 11 BLHS 2015: \"Lỗi vô ý vì quá tự tin là lỗi của người tuy thấy trước hành vi của mình có thể gây ra hậu quả nguy hại cho xã hội nhưng cho rằng hậu quả đó sẽ không xảy ra hoặc có thể ngăn ngừa được.\"",
+  "w": [
+   "Đúng: đây là định nghĩa chính xác lỗi vô ý vì quá tự tin theo khoản 1 Điều 11 BLHS 2015.",
+   "Sai: đây là định nghĩa lỗi vô ý vì cẩu thả (khoản 2 Điều 11) - khác biệt mấu chốt là \"không thấy trước\" (cẩu thả) so với \"thấy trước nhưng tin sẽ không xảy ra\" (quá tự tin).",
+   "Sai: đây là định nghĩa lỗi cố ý trực tiếp (khoản 1 Điều 10).",
+   "Sai: đây là trường hợp \"không có năng lực trách nhiệm hình sự\" theo Điều 21, không phải một loại lỗi; người này không phải chịu TNHS chứ không phải chịu TNHS theo lỗi vô ý."
+  ],
+  "k": "Vô ý vì quá tự tin: THẤY TRƯỚC hậu quả có thể xảy ra nhưng tin sẽ không xảy ra/ngăn ngừa được (tin vào khả năng, kinh nghiệm của bản thân).",
+  "law": "Khoản 1 Điều 11 Bộ luật Hình sự 2015.",
+  "ref": [
+   [
+    "SL5",
+    17
+   ]
+  ]
+ },
+ {
+  "id": "H70",
+  "ch": 5,
+  "tp": "Lỗi",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Điểm khác biệt cốt lõi giữa lỗi vô ý vì quá tự tin và lỗi vô ý vì cẩu thả là gì?",
+  "o": [
+   "Ở lỗi vô ý vì quá tự tin, người phạm tội đã thấy trước khả năng hậu quả xảy ra nhưng tin sẽ không xảy ra; còn ở lỗi vô ý vì cẩu thả, người phạm tội hoàn toàn không thấy trước hậu quả dù phải thấy trước và có thể thấy trước.",
+   "Lỗi vô ý vì quá tự tin chỉ áp dụng cho pháp nhân thương mại, còn lỗi vô ý vì cẩu thả chỉ áp dụng cho cá nhân.",
+   "Lỗi vô ý vì quá tự tin là mong muốn hậu quả xảy ra, còn lỗi vô ý vì cẩu thả là bỏ mặc hậu quả xảy ra.",
+   "Cả hai loại lỗi này đều giống hệt lỗi cố ý gián tiếp về bản chất pháp lý."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide tổng hợp: vô ý vì quá tự tin - \"đối với hậu quả: thấy trước hậu quả nguy hiểm... mà mình có thể gây ra\"; vô ý vì cẩu thả - \"do cẩu thả nên không thấy trước hành vi của mình có thể gây ra hậu quả... mặc dù phải thấy trước và có thể thấy trước hậu quả này\".",
+  "w": [
+   "Đúng: đây chính là ranh giới phân biệt theo slide - \"đã thấy trước nhưng tin không xảy ra\" (quá tự tin) khác với \"hoàn toàn không thấy trước dù phải và có thể thấy trước\" (cẩu thả).",
+   "Sai: cả hai loại lỗi vô ý đều áp dụng cho cá nhân người phạm tội (và về nguyên tắc pháp nhân thương mại chịu TNHS theo yếu tố lỗi của người đại diện/chỉ đạo), không có sự phân chia theo chủ thể như phương án nêu.",
+   "Sai: \"mong muốn\" là ý chí của lỗi cố ý trực tiếp, \"bỏ mặc\" là ý chí của lỗi cố ý gián tiếp; cả hai đều không phải đặc điểm của lỗi vô ý (ý chí của lỗi vô ý là \"không mong muốn hậu quả xảy ra\").",
+   "Sai: lỗi vô ý (dù quá tự tin hay cẩu thả) khác bản chất với lỗi cố ý gián tiếp - ở lỗi vô ý, chủ thể không mong muốn và không chấp nhận hậu quả xảy ra, trong khi ở cố ý gián tiếp chủ thể có ý thức để mặc hậu quả xảy ra."
+  ],
+  "k": "Quá tự tin: thấy trước nhưng tin không xảy ra. Cẩu thả: hoàn toàn không thấy trước (dù đáng lẽ phải thấy trước).",
+  "law": "Điều 11 Bộ luật Hình sự 2015.",
+  "ref": [
+   [
+    "SL5",
+    24
+   ]
+  ]
+ },
+ {
+  "id": "H71",
+  "ch": 5,
+  "tp": "Lỗi",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Một bác sĩ phẫu thuật, dựa vào kinh nghiệm chuyên môn dày dạn của mình, nhận định rằng dù có một biến chứng hiếm gặp có thể xảy ra nhưng với tay nghề của mình sẽ không để xảy ra, nên vẫn tiến hành ca mổ mà không thực hiện thêm biện pháp phòng ngừa cần thiết theo quy trình, dẫn đến bệnh nhân tử vong do đúng biến chứng đó. Nếu phải xác định hình thức lỗi theo lý thuyết hỗn hợp lỗi nêu trong bài giảng, trường hợp này gần nhất với đặc điểm của loại lỗi nào?",
+  "o": [
+   "Lỗi vô ý vì quá tự tin, vì bác sĩ đã thấy trước khả năng xảy ra biến chứng nhưng tin rằng với kinh nghiệm, trình độ chuyên môn của mình thì hậu quả sẽ không xảy ra.",
+   "Lỗi cố ý gián tiếp, vì bác sĩ có ý thức bỏ mặc cho bệnh nhân tử vong.",
+   "Lỗi vô ý vì cẩu thả, vì bác sĩ hoàn toàn không nghĩ đến khả năng xảy ra biến chứng.",
+   "Sự kiện bất ngờ, vì bác sĩ không buộc phải thấy trước hậu quả này."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Dấu hiệu nhận biết lỗi vô ý vì quá tự tin theo slide: nhận thức được tính nguy hiểm, thấy trước hậu quả có thể xảy ra, nhưng tin vào sự khéo léo, hiểu biết, kinh nghiệm nghề nghiệp, trình độ chuyên môn của mình hoặc tin vào tình tiết khách quan khác mà hậu quả sẽ không xảy ra hoặc ngăn ngừa được - khớp hoàn toàn với dữ kiện \"tin vào tay nghề/kinh nghiệm chuyên môn\" trong tình huống.",
+  "w": [
+   "Đúng: tình tiết \"thấy trước khả năng biến chứng (thấy trước hậu quả có thể xảy ra) nhưng tin vào trình độ chuyên môn, kinh nghiệm của mình để cho rằng hậu quả sẽ không xảy ra\" khớp chính xác với định nghĩa và dấu hiệu nhận biết của lỗi vô ý vì quá tự tin theo khoản 1 Điều 11 BLHS.",
+   "Sai: lỗi cố ý gián tiếp đòi hỏi chủ thể KHÔNG MONG MUỐN nhưng vẫn CÓ Ý THỨC ĐỂ MẶC cho hậu quả xảy ra (chấp nhận hậu quả); trong khi đó bác sĩ ở đây tin rằng hậu quả SẼ KHÔNG xảy ra (không chấp nhận hậu quả), đây là điểm phân biệt rõ với cố ý gián tiếp.",
+   "Sai: lỗi vô ý vì cẩu thả đòi hỏi chủ thể HOÀN TOÀN KHÔNG THẤY TRƯỚC khả năng xảy ra hậu quả; trong tình huống này bác sĩ đã thấy trước (biết rõ) khả năng biến chứng có thể xảy ra, nên không phải cẩu thả.",
+   "Sai: sự kiện bất ngờ (Điều 20) chỉ áp dụng khi người thực hiện hành vi không thể thấy trước hoặc không buộc phải thấy trước hậu quả; ở đây bác sĩ với chuyên môn của mình hoàn toàn có khả năng và buộc phải thấy trước biến chứng hiếm gặp đó, nên không thể coi là sự kiện bất ngờ."
+  ],
+  "k": "Vô ý vì quá tự tin: tin vào khả năng, kinh nghiệm, chuyên môn của bản thân (hoặc tình tiết khách quan khác) để cho rằng hậu quả đã thấy trước sẽ không xảy ra.",
+  "law": "Khoản 1 Điều 11 Bộ luật Hình sự 2015.",
+  "ref": [
+   [
+    "SL5",
+    18
+   ]
+  ]
+ },
+ {
+  "id": "H72",
+  "ch": 5,
+  "tp": "Lỗi",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo Điều 20 Bộ luật Hình sự 2015, \"sự kiện bất ngờ\" được quy định như thế nào?",
+  "o": [
+   "Người thực hiện hành vi gây hậu quả nguy hại cho xã hội trong trường hợp không thể thấy trước hoặc không buộc phải thấy trước hậu quả của hành vi đó, thì không phải chịu trách nhiệm hình sự.",
+   "Người thực hiện hành vi nguy hiểm cho xã hội trong khi đang mắc bệnh tâm thần thì không phải chịu trách nhiệm hình sự.",
+   "Người phạm tội do dùng rượu, bia hoặc chất kích thích mạnh khác vẫn phải chịu trách nhiệm hình sự.",
+   "Người phạm tội được miễn trách nhiệm hình sự khi có quyết định đại xá."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Điều 20 BLHS 2015: \"Người thực hiện hành vi gây hậu quả nguy hại cho xã hội trong trường hợp không thể thấy trước hoặc không buộc phải thấy trước hậu quả của hành vi đó, thì không phải chịu trách nhiệm hình sự.\"",
+  "w": [
+   "Đúng: Điều 20 BLHS 2015 quy định đúng nguyên văn về sự kiện bất ngờ.",
+   "Sai: đây là nội dung Điều 21 về tình trạng không có năng lực trách nhiệm hình sự, một trường hợp khác (liên quan đến khả năng nhận thức/điều khiển hành vi) chứ không phải sự kiện bất ngờ (liên quan đến khả năng thấy trước hậu quả).",
+   "Sai: đây là nội dung Điều 13 về phạm tội do dùng rượu, bia, không liên quan đến sự kiện bất ngờ.",
+   "Sai: đây là một căn cứ miễn trách nhiệm hình sự theo Điều 29, khác hẳn về bản chất với sự kiện bất ngờ (loại trừ tính có lỗi ngay từ đầu, không phải miễn sau khi đã có tội)."
+  ],
+  "k": "Sự kiện bất ngờ (Điều 20): không thể/không buộc phải thấy trước hậu quả → không có lỗi → không phải chịu TNHS. Phân biệt với vô ý vì cẩu thả (phải thấy trước và có thể thấy trước nhưng không thấy trước).",
+  "law": "Điều 20 Bộ luật Hình sự 2015.",
+  "ref": [
+   [
+    "SL5",
+    26
+   ]
+  ]
+ },
+ {
+  "id": "H73",
+  "ch": 5,
+  "tp": "Phân loại tội phạm",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Căn cứ để phân loại tội phạm thành 4 loại (ít nghiêm trọng, nghiêm trọng, rất nghiêm trọng, đặc biệt nghiêm trọng) là gì?",
+  "o": [
+   "Tính chất và mức độ nguy hiểm cho xã hội của hành vi phạm tội, thể hiện qua mức cao nhất của khung hình phạt do Bộ luật Hình sự quy định đối với tội ấy.",
+   "Số lượng bị hại trong vụ án.",
+   "Độ tuổi của người phạm tội tại thời điểm thực hiện hành vi.",
+   "Việc người phạm tội có đồng phạm hay không."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"Căn cứ vào tính chất và mức độ nguy hiểm cho xã hội của hành vi phạm tội\" để phân chia tội phạm thành 4 loại, với ranh giới xác định theo mức cao nhất của khung hình phạt BLHS quy định cho tội đó (đến 3 năm / trên 3-7 năm / trên 7-15 năm / trên 15-20 năm, chung thân, tử hình).",
+  "w": [
+   "Đúng: slide xác định căn cứ phân loại tội phạm là tính chất, mức độ nguy hiểm cho xã hội của hành vi, biểu hiện qua mức cao nhất của khung hình phạt quy định cho tội đó.",
+   "Sai: số lượng bị hại có thể là một tình tiết định khung tăng nặng trong một số tội cụ thể, nhưng không phải là căn cứ chung để phân loại 4 loại tội phạm.",
+   "Sai: độ tuổi người phạm tội liên quan đến vấn đề năng lực trách nhiệm hình sự (chủ thể), không phải căn cứ phân loại tội phạm.",
+   "Sai: có đồng phạm hay không là vấn đề về hình thức thực hiện tội phạm (số lượng người tham gia), không phải căn cứ phân loại 4 loại tội phạm theo mức độ nguy hiểm."
+  ],
+  "k": "Căn cứ phân loại tội phạm = tính chất, mức độ nguy hiểm cho xã hội, thể hiện qua mức cao nhất của khung hình phạt luật định.",
+  "law": "Điều 9 Bộ luật Hình sự 2015 (phân loại tội phạm).",
+  "ref": [
+   [
+    "SL5",
+    29
+   ],
+   [
+    "SL5",
+    30
+   ]
+  ]
+ },
+ {
+  "id": "H74",
+  "ch": 5,
+  "tp": "Phân loại tội phạm",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Nhận định: \"Một điều luật trong Bộ luật Hình sự chỉ có thể quy định đúng một tội danh và tương ứng với đúng một loại tội phạm duy nhất.\" Nhận định này ĐÚNG hay SAI?",
+  "o": [
+   "Sai, vì theo bài giảng có trường hợp một điều luật quy định một tội danh nhưng được xếp vào nhiều loại tội phạm khác nhau (tùy khung/khoản áp dụng), hoặc quy định nhiều tội danh.",
+   "Đúng, vì đây là nguyên tắc bắt buộc trong kỹ thuật lập pháp hình sự Việt Nam.",
+   "Đúng, vì mỗi điều luật chỉ tương ứng với một loại tội phạm để bảo đảm tính minh bạch.",
+   "Sai, vì mỗi điều luật chỉ được quy định một loại hình phạt chính duy nhất."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide \"LƯU Ý\" liệt kê 4 khả năng: (1) một điều luật - một tội danh - một loại tội phạm; (2) một điều luật - nhiều tội danh - một loại tội phạm; (3) một điều luật - một tội danh - nhiều loại tội phạm; (4) một điều luật - nhiều tội danh - nhiều loại tội phạm. Ví dụ Điều 110 (Tội gián điệp): khoản 1 có khung hình phạt đến tử hình (đặc biệt nghiêm trọng), khoản 2 \"phạm tội ít nghiêm trọng\" có khung thấp hơn (nghiêm trọng) - cùng một tội danh nhưng ứng với 2 loại tội phạm khác nhau tùy khoản áp dụng.",
+  "w": [
+   "Đúng: slide lưu ý rõ 4 khả năng, trong đó có trường hợp \"một điều luật quy định một tội danh mà được xếp vào nhiều loại tội phạm\" (ví dụ Điều 110 Tội gián điệp: khoản 1 là đặc biệt nghiêm trọng, khoản 2 \"phạm tội ít nghiêm trọng\" lại nhẹ hơn) - nên nhận định đề bài là sai.",
+   "Sai: thực tế không có nguyên tắc \"một điều luật - một loại tội phạm\" như nhận định; slide chỉ rõ có nhiều khả năng khác nhau.",
+   "Sai: slide minh họa bằng chính ví dụ Điều 110 cho thấy một điều luật/một tội danh vẫn có thể ứng với nhiều loại tội phạm tùy khung hình phạt tại từng khoản.",
+   "Sai: nhận định gốc nói về \"tội danh\" và \"loại tội phạm\", không phải về số lượng loại hình phạt chính; đây là một lý do không phù hợp với nội dung câu hỏi."
+  ],
+  "k": "Một tội danh (một điều luật) vẫn có thể ứng với nhiều loại tội phạm khác nhau tùy khung/khoản cụ thể được áp dụng.",
+  "law": "Ví dụ: Điều 110 Bộ luật Hình sự 2015.",
+  "ref": [
+   [
+    "SL5",
+    37
+   ],
+   [
+    "SL5",
+    36
+   ]
+  ]
+ },
+ {
+  "id": "H75",
+  "ch": 5,
+  "tp": "Cấu thành tội phạm",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Cấu thành tội phạm được định nghĩa là gì và có bao nhiêu yếu tố cấu thành?",
+  "o": [
+   "Là tổng thể những dấu hiệu chung có tính đặc trưng cho một loại tội phạm cụ thể được quy định trong luật hình sự, gồm 4 yếu tố: khách thể, mặt khách quan, chủ thể, mặt chủ quan.",
+   "Là bản án kết tội của Tòa án, gồm 3 phần: mở đầu, nội dung, kết luận.",
+   "Là hồ sơ vụ án hình sự do Cơ quan điều tra lập, gồm 2 phần: chứng cứ buộc tội và chứng cứ gỡ tội.",
+   "Là toàn bộ hệ thống hình phạt áp dụng cho một loại tội phạm, gồm hình phạt chính và hình phạt bổ sung."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"Cấu thành tội phạm là tổng thể những dấu hiệu chung có tính đặc trưng cho 1 loại tội phạm cụ thể được quy định trong luật hình sự. Cấu thành tội phạm là cơ sở pháp lý của trách nhiệm hình sự và là căn cứ pháp lý để định tội danh. Có 4 yếu tố: khách thể, mặt khách quan, chủ thể, mặt chủ quan.\"",
+  "w": [
+   "Đúng: slide định nghĩa đúng khái niệm và liệt kê đủ 4 yếu tố cấu thành tội phạm.",
+   "Sai: đây là cấu trúc của một bản án, một văn bản tố tụng cụ thể, không phải khái niệm lý luận \"cấu thành tội phạm\".",
+   "Sai: đây là khái niệm liên quan đến hồ sơ vụ án trong tố tụng hình sự, không phải cấu thành tội phạm (một phạm trù lý luận về nội dung luật hình sự).",
+   "Sai: hệ thống hình phạt là hậu quả pháp lý áp dụng sau khi đã xác định có tội phạm (dựa trên cấu thành tội phạm), không phải bản thân khái niệm cấu thành tội phạm."
+  ],
+  "k": "Cấu thành tội phạm = cơ sở pháp lý của TNHS + căn cứ định tội danh; gồm 4 yếu tố: khách thể - mặt khách quan - chủ thể - mặt chủ quan.",
+  "law": "Không có (lý luận chung, Điều 2 BLHS về cơ sở của TNHS).",
+  "ref": [
+   [
+    "SL5",
+    38
+   ]
+  ]
+ },
+ {
+  "id": "H76",
+  "ch": 5,
+  "tp": "Cấu thành tội phạm",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Trong 4 yếu tố cấu thành tội phạm, \"khách thể\" và \"mặt khách quan\" được phân biệt với nhau như thế nào?",
+  "o": [
+   "Khách thể là các quan hệ xã hội được Luật Hình sự bảo vệ và bị tội phạm xâm hại; mặt khách quan là những biểu hiện của tội phạm diễn ra, tồn tại bên ngoài thế giới khách quan (hành vi, hậu quả, mối quan hệ nhân quả...).",
+   "Khách thể là người thực hiện hành vi phạm tội; mặt khách quan là động cơ, mục đích của người đó.",
+   "Khách thể là hậu quả thiệt hại cụ thể; mặt khách quan là quan hệ xã hội bị xâm hại.",
+   "Khách thể và mặt khách quan là hai tên gọi khác nhau của cùng một yếu tố, không có sự phân biệt."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"Khách thể: là các quan hệ xã hội được Luật Hình sự bảo vệ và bị tội phạm xâm hại.\" \"Mặt khách quan: là những biểu hiện của tội phạm diễn ra và tồn tại bên ngoài thế giới khách quan. Hành vi nguy hiểm cho xã hội; tính trái pháp luật của hành vi, hậu quả nguy hiểm cho xã hội; mối quan hệ nhân quả giữa hành vi và hậu quả... Trong mọi tội phạm thì hành vi là dấu hiệu bắt buộc.\"",
+  "w": [
+   "Đúng: slide định nghĩa rõ khách thể là quan hệ xã hội được luật bảo vệ, bị xâm hại; còn mặt khách quan là các biểu hiện bên ngoài của tội phạm (hành vi, hậu quả, quan hệ nhân quả, công cụ, phương tiện, thời gian, địa điểm...).",
+   "Sai: người thực hiện hành vi phạm tội thuộc về yếu tố \"chủ thể\" của tội phạm, không phải \"khách thể\".",
+   "Sai: định nghĩa bị đảo ngược - hậu quả thiệt hại là một nội dung của mặt khách quan, còn quan hệ xã hội bị xâm hại chính là khách thể.",
+   "Sai: đây là hai yếu tố khác nhau trong 4 yếu tố cấu thành tội phạm, không phải cùng một yếu tố."
+  ],
+  "k": "Khách thể = quan hệ xã hội bị xâm hại (cái bị xâm phạm). Mặt khách quan = biểu hiện bên ngoài của tội phạm (hành vi là dấu hiệu bắt buộc, cùng hậu quả, quan hệ nhân quả, công cụ, phương tiện...).",
+  "law": "Không có (lý luận chung).",
+  "ref": [
+   [
+    "SL5",
+    39
+   ]
+  ]
+ },
+ {
+  "id": "H77",
+  "ch": 5,
+  "tp": "Chủ thể của tội phạm",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Năng lực trách nhiệm hình sự (NLTNHS) được bài giảng định nghĩa là gì?",
+  "o": [
+   "Là khả năng một người tại thời điểm thực hiện hành vi nguy hiểm cho xã hội, nhận thức được tính nguy hiểm cho xã hội của hành vi và điều khiển được hành vi đó.",
+   "Là khả năng một người đã đủ 18 tuổi và có quốc tịch Việt Nam.",
+   "Là khả năng một người có trình độ học vấn từ trung học phổ thông trở lên.",
+   "Là khả năng một pháp nhân thương mại được cấp giấy chứng nhận đăng ký kinh doanh hợp lệ."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"NLTNHS: Là khả năng một người tại thời điểm thực hiện hành vi nguy hiểm cho xã hội, nhận thức được tính nguy hiểm cho xã hội của hành vi và điều khiển được hành vi đó. Người có năng lực trách nhiệm hình sự là người đạt độ tuổi luật định và không rơi vào trường hợp không có năng lực trách nhiệm hình sự theo điều 21 BLHS.\"",
+  "w": [
+   "Đúng: slide định nghĩa đúng khái niệm năng lực trách nhiệm hình sự.",
+   "Sai: tuổi và quốc tịch không phải là nội dung định nghĩa NLTNHS; độ tuổi chỉ là một điều kiện riêng (người đạt độ tuổi luật định) đi kèm với việc không rơi vào tình trạng không có NLTNHS.",
+   "Sai: trình độ học vấn không phải là yếu tố cấu thành năng lực trách nhiệm hình sự.",
+   "Sai: đây là điều kiện hình thức để một tổ chức được coi là có tư cách pháp nhân kinh doanh hợp pháp, không phải định nghĩa năng lực trách nhiệm hình sự của cá nhân."
+  ],
+  "k": "NLTNHS = khả năng nhận thức + khả năng điều khiển hành vi, gắn với điều kiện đạt độ tuổi luật định và không thuộc trường hợp Điều 21.",
+  "law": "Không có (lý luận chung, Điều 21 Bộ luật Hình sự 2015).",
+  "ref": [
+   [
+    "SL5",
+    41
+   ]
+  ]
+ },
+ {
+  "id": "H78",
+  "ch": 5,
+  "tp": "Chủ thể của tội phạm",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo Điều 21 Bộ luật Hình sự 2015, người thực hiện hành vi nguy hiểm cho xã hội trong tình trạng nào thì không phải chịu trách nhiệm hình sự?",
+  "o": [
+   "Khi đang mắc bệnh tâm thần hoặc một bệnh khác làm mất khả năng nhận thức hoặc khả năng điều khiển hành vi của mình.",
+   "Khi đang trong tình trạng say rượu, bia do tự nguyện sử dụng.",
+   "Khi đang bị kích động mạnh về tinh thần do hành vi trái pháp luật của nạn nhân.",
+   "Khi là người dưới 14 tuổi thực hiện bất kỳ hành vi nguy hiểm nào, dù cố ý hay vô ý."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Điều 21 BLHS 2015: \"Người thực hiện hành vi nguy hiểm cho xã hội trong khi đang mắc bệnh tâm thần, một bệnh khác làm mất khả năng nhận thức hoặc khả năng điều khiển hành vi của mình, thì không phải chịu trách nhiệm hình sự.\"",
+  "w": [
+   "Đúng: Điều 21 BLHS quy định chính xác tình trạng không có năng lực trách nhiệm hình sự là mắc bệnh tâm thần/bệnh khác làm mất khả năng nhận thức hoặc điều khiển hành vi.",
+   "Sai: theo Điều 13 BLHS, người phạm tội trong tình trạng mất khả năng nhận thức/điều khiển hành vi do tự ý dùng rượu, bia, chất kích thích vẫn phải chịu trách nhiệm hình sự, không được loại trừ TNHS như trường hợp bệnh tâm thần.",
+   "Sai: bị kích động mạnh về tinh thần do lỗi của nạn nhân chỉ là một tình tiết giảm nhẹ trách nhiệm hình sự (Điều 51), hoặc trong một số trường hợp đặc biệt cấu thành tội riêng (ví dụ giết người trong trạng thái tinh thần bị kích động mạnh), không phải căn cứ loại trừ hoàn toàn trách nhiệm hình sự như Điều 21.",
+   "Sai: người dưới 14 tuổi không phải chịu TNHS là do chưa đạt độ tuổi luật định (vấn đề độ tuổi), khác với cơ sở pháp lý của Điều 21 (tình trạng bệnh lý làm mất khả năng nhận thức/điều khiển hành vi bất kể tuổi tác)."
+  ],
+  "k": "Tình trạng không có NLTNHS (Điều 21): bệnh tâm thần/bệnh khác làm mất khả năng nhận thức HOẶC khả năng điều khiển hành vi → không phải chịu TNHS.",
+  "law": "Điều 21 Bộ luật Hình sự 2015.",
+  "ref": [
+   [
+    "SL5",
+    42
+   ]
+  ]
+ },
+ {
+  "id": "H79",
+  "ch": 5,
+  "tp": "Chủ thể của tội phạm",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo Điều 13 Bộ luật Hình sự 2015, người phạm tội trong tình trạng mất khả năng nhận thức do tự ý dùng rượu, bia có được loại trừ trách nhiệm hình sự như trường hợp mắc bệnh tâm thần (Điều 21) hay không?",
+  "o": [
+   "Không; Điều 13 BLHS quy định người phạm tội trong tình trạng mất khả năng nhận thức hoặc điều khiển hành vi do dùng rượu, bia hoặc chất kích thích mạnh khác thì vẫn phải chịu trách nhiệm hình sự.",
+   "Có; vì về bản chất, người say rượu cũng mất khả năng nhận thức giống như người mắc bệnh tâm thần nên được áp dụng Điều 21.",
+   "Có, nhưng chỉ khi người đó say rượu lần đầu tiên trong đời.",
+   "Không áp dụng cả Điều 13 lẫn Điều 21 trong trường hợp này mà coi là sự kiện bất ngờ theo Điều 20."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Điều 13 BLHS 2015: \"Người phạm tội trong tình trạng mất khả năng nhận thức hoặc khả năng điều khiển hành vi của mình do dùng rượu, bia hoặc chất kích thích mạnh khác, thì vẫn phải chịu trách nhiệm hình sự.\" - đây là ngoại lệ có chủ đích so với Điều 21, nhằm không để người phạm tội lợi dụng việc tự gây say để trốn tránh trách nhiệm hình sự.",
+  "w": [
+   "Đúng: Điều 13 BLHS quy định rõ: người phạm tội trong tình trạng mất khả năng nhận thức/điều khiển hành vi do dùng rượu, bia, chất kích thích mạnh khác vẫn phải chịu TNHS - không được loại trừ trách nhiệm như trường hợp bệnh tâm thần.",
+   "Sai: mặc dù về biểu hiện có nét tương đồng (mất khả năng nhận thức), nhưng pháp luật phân biệt rạch ròi: tình trạng say do tự ý sử dụng là có thể lường trước và kiểm soát được (lỗi ở chỗ tự đặt mình vào tình trạng đó), nên không được áp dụng Điều 21 để loại trừ TNHS.",
+   "Sai: Điều 13 không có ngoại lệ về \"say lần đầu\"; người phạm tội do dùng rượu, bia hoặc chất kích thích mạnh khác vẫn phải chịu TNHS trong mọi trường hợp theo quy định này.",
+   "Sai: sự kiện bất ngờ (Điều 20) áp dụng khi người thực hiện hành vi không thể/không buộc phải thấy trước hậu quả; việc tự ý uống rượu, bia dẫn đến mất kiểm soát là điều người đó có thể lường trước, nên không coi là sự kiện bất ngờ mà vẫn phải chịu TNHS theo Điều 13."
+  ],
+  "k": "Say rượu, bia, chất kích thích do TỰ Ý sử dụng (Điều 13) ≠ bệnh tâm thần (Điều 21): say rượu vẫn phải chịu TNHS, không được loại trừ trách nhiệm.",
+  "law": "Điều 13 Bộ luật Hình sự 2015.",
+  "ref": [
+   [
+    "SL5",
+    43
+   ]
+  ]
+ },
+ {
+  "id": "H80",
+  "ch": 5,
+  "tp": "Chủ thể của tội phạm",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo bài giảng, độ tuổi chịu trách nhiệm hình sự của cá nhân được quy định như thế nào?",
+  "o": [
+   "Người từ đủ 16 tuổi trở lên phải chịu trách nhiệm hình sự về mọi loại tội phạm (trừ trường hợp BLHS quy định khác); người từ đủ 14 tuổi đến dưới 16 tuổi chỉ phải chịu trách nhiệm hình sự về tội phạm rất nghiêm trọng, tội đặc biệt nghiêm trọng được liệt kê cụ thể.",
+   "Mọi cá nhân từ đủ 14 tuổi trở lên đều phải chịu trách nhiệm hình sự về mọi loại tội phạm như nhau, không phân biệt.",
+   "Chỉ người từ đủ 18 tuổi trở lên mới phải chịu trách nhiệm hình sự; người dưới 18 tuổi hoàn toàn không phải chịu TNHS.",
+   "Người từ đủ 12 tuổi trở lên đã phải chịu trách nhiệm hình sự về mọi tội phạm ít nghiêm trọng."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"Người từ đủ 16 tuổi trở lên phải chịu trách nhiệm hình sự về mọi loại tội phạm, trừ những tội phạm mà Bộ luật Hình sự có quy định khác. Người từ đủ 14 tuổi đến dưới 16 tuổi phải chịu trách nhiệm hình sự về tội phạm rất nghiêm trọng, tội đặc biệt nghiêm trọng quy định tại một trong các điều.\"",
+  "w": [
+   "Đúng: slide nêu đúng hai mức tuổi: từ đủ 16 tuổi - chịu TNHS về mọi loại tội; từ đủ 14 đến dưới 16 tuổi - chỉ chịu TNHS về tội rất nghiêm trọng, đặc biệt nghiêm trọng được liệt kê cụ thể trong luật.",
+   "Sai: người từ đủ 14 đến dưới 16 tuổi KHÔNG phải chịu TNHS về mọi loại tội phạm như người từ đủ 16 tuổi trở lên, mà chỉ về một số tội rất nghiêm trọng/đặc biệt nghiêm trọng được liệt kê.",
+   "Sai: người từ đủ 14 tuổi đến dưới 18 tuổi vẫn có thể phải chịu TNHS (với phạm vi hẹp hơn và theo nguyên tắc xử lý nhân đạo hơn như Điều 69), không phải \"hoàn toàn không chịu TNHS\".",
+   "Sai: pháp luật hình sự Việt Nam không quy định độ tuổi chịu TNHS từ đủ 12 tuổi; mức tuổi thấp nhất có thể chịu TNHS theo BLHS hiện hành là từ đủ 14 tuổi (và chỉ với phạm vi tội danh hạn chế)."
+  ],
+  "k": "Độ tuổi chịu TNHS: từ đủ 16 tuổi - mọi tội; từ đủ 14 đến dưới 16 tuổi - chỉ tội rất nghiêm trọng/đặc biệt nghiêm trọng được liệt kê cụ thể.",
+  "law": "Điều 12 Bộ luật Hình sự 2015.",
+  "ref": [
+   [
+    "SL5",
+    44
+   ]
+  ]
+ },
+ {
+  "id": "H81",
+  "ch": 5,
+  "tp": "Pháp nhân thương mại phạm tội",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo bài giảng, một pháp nhân thương mại chỉ phải chịu trách nhiệm hình sự khi hành vi phạm tội thỏa mãn những điều kiện nào?",
+  "o": [
+   "Hành vi phạm tội được thực hiện nhân danh pháp nhân thương mại; vì lợi ích của pháp nhân thương mại; có sự chỉ đạo, điều hành hoặc chấp thuận của pháp nhân thương mại; và chưa hết thời hiệu truy cứu trách nhiệm hình sự.",
+   "Chỉ cần pháp nhân thương mại đó có quy mô vốn điều lệ từ 100 tỷ đồng trở lên.",
+   "Chỉ cần người đại diện theo pháp luật của pháp nhân thương mại bị khởi tố, bất kể hành vi đó có liên quan gì đến pháp nhân hay không.",
+   "Chỉ cần pháp nhân thương mại đó đã từng bị xử phạt vi phạm hành chính một lần trước đó."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide liệt kê 4 điều kiện để pháp nhân thương mại phạm tội: (1) hành vi phạm tội được thực hiện nhân danh pháp nhân thương mại; (2) vì lợi ích của pháp nhân thương mại; (3) có sự chỉ đạo, điều hành hoặc chấp thuận của pháp nhân thương mại; (4) chưa hết thời hiệu truy cứu trách nhiệm hình sự theo quy định của Bộ luật Hình sự.",
+  "w": [
+   "Đúng: slide liệt kê đúng 4 điều kiện: nhân danh pháp nhân; vì lợi ích pháp nhân; có sự chỉ đạo/điều hành/chấp thuận của pháp nhân; chưa hết thời hiệu truy cứu TNHS.",
+   "Sai: quy mô vốn điều lệ không phải là điều kiện để pháp nhân thương mại chịu trách nhiệm hình sự theo quy định của Bộ luật Hình sự.",
+   "Sai: trách nhiệm hình sự của pháp nhân gắn với hành vi được thực hiện nhân danh, vì lợi ích và có sự chỉ đạo/chấp thuận của chính pháp nhân đó, không phải chỉ dựa vào việc cá nhân đại diện bị khởi tố mà không xét đến mối liên hệ với pháp nhân.",
+   "Sai: việc đã từng bị xử phạt vi phạm hành chính không phải là điều kiện chung để pháp nhân thương mại chịu trách nhiệm hình sự theo 4 điều kiện mà bài giảng nêu."
+  ],
+  "k": "4 điều kiện pháp nhân thương mại chịu TNHS: nhân danh + vì lợi ích + có chỉ đạo/điều hành/chấp thuận + còn thời hiệu truy cứu.",
+  "law": "Không có (lý luận chung, Điều 75 Bộ luật Hình sự 2015).",
+  "ref": [
+   [
+    "SL5",
+    46
+   ]
+  ]
+ },
+ {
+  "id": "H82",
+  "ch": 5,
+  "tp": "Pháp nhân thương mại phạm tội",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Nhận định: \"Pháp nhân thương mại phải chịu trách nhiệm hình sự về mọi loại tội phạm được quy định trong Bộ luật Hình sự, giống như cá nhân.\" Nhận định này ĐÚNG hay SAI?",
+  "o": [
+   "Sai, vì theo Điều 76 BLHS, pháp nhân thương mại chỉ phải chịu trách nhiệm hình sự về những tội phạm được liệt kê cụ thể tại các điều luật nêu trong Điều 76, không phải mọi tội phạm.",
+   "Đúng, vì Bộ luật Hình sự không phân biệt phạm vi chịu trách nhiệm hình sự giữa cá nhân và pháp nhân thương mại.",
+   "Sai, vì pháp nhân thương mại hoàn toàn không bao giờ phải chịu trách nhiệm hình sự theo pháp luật Việt Nam.",
+   "Đúng, nhưng chỉ áp dụng từ sau năm 2015 trở về trước."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Điều 76 BLHS 2015 quy định: \"Pháp nhân thương mại phải chịu trách nhiệm hình sự về tội phạm quy định tại một trong các điều 188, 189... và 324 của Bộ luật này\" - tức chỉ một danh sách giới hạn các tội danh cụ thể (chủ yếu về kinh tế, môi trường...), không phải \"mọi loại tội phạm\" như cá nhân.",
+  "w": [
+   "Đúng: Điều 76 BLHS 2015 liệt kê cụ thể các điều luật mà pháp nhân thương mại phải chịu TNHS (các tội về kinh tế, môi trường, một số tội khác được liệt kê), không bao trùm toàn bộ các tội danh trong BLHS như đối với cá nhân.",
+   "Sai: ngược lại, phạm vi chịu TNHS của pháp nhân thương mại hẹp hơn nhiều so với cá nhân, chỉ giới hạn ở các tội danh được liệt kê cụ thể tại Điều 76.",
+   "Sai: kể từ Bộ luật Hình sự 2015, pháp nhân thương mại là một trong hai loại chủ thể của tội phạm (bên cạnh cá nhân) và có thể phải chịu trách nhiệm hình sự khi thỏa mãn các điều kiện luật định.",
+   "Sai: chế định trách nhiệm hình sự của pháp nhân thương mại là điểm mới được ghi nhận lần đầu trong BLHS 2015 (có hiệu lực từ 2018), không tồn tại \"trước năm 2015\"."
+  ],
+  "k": "Phạm vi chịu TNHS của pháp nhân thương mại hẹp hơn cá nhân: chỉ các tội được liệt kê cụ thể tại Điều 76 BLHS 2015.",
+  "law": "Điều 76 Bộ luật Hình sự 2015.",
+  "ref": [
+   [
+    "SL5",
+    45
+   ]
+  ]
+ },
+ {
+  "id": "H83",
+  "ch": 5,
+  "tp": "Trách nhiệm hình sự",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Trách nhiệm hình sự, theo bài giảng, được hiểu là gì?",
+  "o": [
+   "Là sự phản ứng của nhà nước đối với người thực hiện tội phạm, thể hiện tập trung ở sự áp dụng hình phạt đối với chủ thể đó; người phạm tội phải gánh chịu những hậu quả pháp lý bất lợi.",
+   "Là nghĩa vụ dân sự bồi thường thiệt hại mà người phạm tội phải thực hiện cho người bị hại.",
+   "Là trách nhiệm đạo đức, xã hội mà người phạm tội phải tự nhận thức, không mang tính cưỡng chế của Nhà nước.",
+   "Là trách nhiệm kỷ luật do cơ quan, tổ chức nơi người phạm tội làm việc áp dụng."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"Là sự phản ứng của nhà nước đối với người thực hiện tội phạm, thể hiện tập trung ở sự áp dụng hình phạt đối với chủ thể đó. Người phạm tội phải gánh chịu những hậu quả pháp lý bất lợi.\"",
+  "w": [
+   "Đúng: slide định nghĩa đúng khái niệm trách nhiệm hình sự.",
+   "Sai: nghĩa vụ bồi thường thiệt hại dân sự là một chế định của pháp luật dân sự, có thể phát sinh song song nhưng khác về bản chất với trách nhiệm hình sự (vốn là sự phản ứng của Nhà nước qua hình phạt).",
+   "Sai: trách nhiệm hình sự mang tính cưỡng chế nhà nước rõ rệt (thông qua hình phạt do Tòa án tuyên), khác hẳn trách nhiệm đạo đức (không có tính cưỡng chế pháp lý).",
+   "Sai: trách nhiệm kỷ luật là một loại trách nhiệm pháp lý khác (do cơ quan, tổ chức áp dụng theo quan hệ lao động/công vụ), không phải là trách nhiệm hình sự (do Nhà nước áp dụng thông qua hệ thống tư pháp hình sự)."
+  ],
+  "k": "Trách nhiệm hình sự = phản ứng của Nhà nước (qua hình phạt) đối với người/pháp nhân thực hiện tội phạm; hậu quả pháp lý bất lợi mà họ phải gánh chịu.",
+  "law": "Điều 2 Bộ luật Hình sự 2015 (cơ sở của trách nhiệm hình sự).",
+  "ref": [
+   [
+    "SL5",
+    47
+   ]
+  ]
+ },
+ {
+  "id": "H84",
+  "ch": 5,
+  "tp": "Thời hiệu truy cứu TNHS",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Thời hiệu truy cứu trách nhiệm hình sự, theo Điều 27 Bộ luật Hình sự 2015, được hiểu là gì?",
+  "o": [
+   "Là thời hạn do Bộ luật Hình sự quy định mà khi hết thời hạn đó thì người phạm tội không bị truy cứu trách nhiệm hình sự.",
+   "Là khoảng thời gian người bị kết án phải chấp hành xong hình phạt tù.",
+   "Là khoảng thời gian thử thách khi được hưởng án treo.",
+   "Là khoảng thời gian tối đa mà một vụ án hình sự phải được điều tra, truy tố, xét xử xong."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Khoản 1 Điều 27 BLHS 2015: \"Thời hiệu truy cứu trách nhiệm hình sự là thời hạn do Bộ luật này quy định mà khi hết thời hạn đó thì người phạm tội không bị truy cứu trách nhiệm hình sự.\"",
+  "w": [
+   "Đúng: khoản 1 Điều 27 BLHS 2015 định nghĩa đúng khái niệm thời hiệu truy cứu trách nhiệm hình sự.",
+   "Sai: đây là khái niệm liên quan đến thời hạn chấp hành hình phạt tù, khác với thời hiệu truy cứu TNHS (vốn là thời hạn mà hết thời hạn đó thì KHÔNG CÒN bị truy cứu TNHS nữa, tức là trước khi có bản án).",
+   "Sai: thời gian thử thách của án treo (Điều 65) là một chế định khác, áp dụng SAU khi đã có bản án kết tội và cho hưởng án treo.",
+   "Sai: thời hạn tố tụng (điều tra, truy tố, xét xử) được quy định trong Bộ luật Tố tụng hình sự, khác với thời hiệu truy cứu TNHS - một giới hạn về mặt nội dung (sau khoảng thời gian luật định thì không truy cứu nữa, bất kể vụ án đã bắt đầu tố tụng hay chưa)."
+  ],
+  "k": "Thời hiệu truy cứu TNHS: hết thời hạn luật định → không còn bị truy cứu TNHS nữa (dù trước đó có phạm tội).",
+  "law": "Khoản 1 Điều 27 Bộ luật Hình sự 2015.",
+  "ref": [
+   [
+    "HS",
+    48
+   ]
+  ]
+ },
+ {
+  "id": "H85",
+  "ch": 5,
+  "tp": "Thời hiệu truy cứu TNHS",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo khoản 2 Điều 27 Bộ luật Hình sự 2015, thời hiệu truy cứu trách nhiệm hình sự đối với tội phạm ít nghiêm trọng là bao lâu?",
+  "o": [
+   "05 năm.",
+   "10 năm.",
+   "15 năm.",
+   "20 năm."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Khoản 2 Điều 27 BLHS 2015 quy định 4 mức thời hiệu tương ứng 4 loại tội phạm: 05 năm (ít nghiêm trọng), 10 năm (nghiêm trọng), 15 năm (rất nghiêm trọng), 20 năm (đặc biệt nghiêm trọng).",
+  "w": [
+   "Đúng: khoản 2 Điều 27 BLHS quy định thời hiệu 05 năm đối với tội phạm ít nghiêm trọng.",
+   "Sai: 10 năm là thời hiệu áp dụng đối với tội phạm nghiêm trọng, không phải tội ít nghiêm trọng.",
+   "Sai: 15 năm là thời hiệu áp dụng đối với tội phạm rất nghiêm trọng.",
+   "Sai: 20 năm là thời hiệu áp dụng đối với tội phạm đặc biệt nghiêm trọng."
+  ],
+  "k": "Thời hiệu truy cứu TNHS: 5/10/15/20 năm tương ứng 4 loại tội phạm từ ít nghiêm trọng đến đặc biệt nghiêm trọng.",
+  "law": "Khoản 2 Điều 27 Bộ luật Hình sự 2015.",
+  "ref": [
+   [
+    "HS",
+    48
+   ]
+  ]
+ },
+ {
+  "id": "H86",
+  "ch": 5,
+  "tp": "Thời hiệu truy cứu TNHS",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo Điều 28 Bộ luật Hình sự 2015, nhóm tội phạm nào sau đây KHÔNG áp dụng thời hiệu truy cứu trách nhiệm hình sự?",
+  "o": [
+   "Các tội xâm phạm an ninh quốc gia; các tội phá hoại hòa bình, chống loài người và tội phạm chiến tranh; tội tham ô tài sản và tội nhận hối lộ thuộc trường hợp đặc biệt nghiêm trọng quy định tại khoản 3, khoản 4 của các điều luật tương ứng.",
+   "Mọi tội phạm ít nghiêm trọng, bất kể loại tội gì.",
+   "Mọi tội phạm do pháp nhân thương mại thực hiện.",
+   "Các tội phạm mà người phạm tội đã trên 70 tuổi tại thời điểm bị phát hiện."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Điều 28 BLHS 2015: không áp dụng thời hiệu truy cứu TNHS đối với: (1) các tội xâm phạm an ninh quốc gia; (2) các tội phá hoại hòa bình, chống loài người và tội phạm chiến tranh; (3) tội tham ô tài sản thuộc trường hợp khoản 3, khoản 4 Điều 353 và tội nhận hối lộ thuộc trường hợp khoản 3, khoản 4 Điều 354.",
+  "w": [
+   "Đúng: Điều 28 BLHS liệt kê đúng 3 nhóm tội không áp dụng thời hiệu truy cứu TNHS.",
+   "Sai: ngược lại, tội phạm ít nghiêm trọng có thời hiệu truy cứu TNHS ngắn nhất (05 năm theo Điều 27), hoàn toàn không thuộc diện \"không áp dụng thời hiệu\" theo Điều 28.",
+   "Sai: Điều 28 không loại trừ thời hiệu dựa trên tiêu chí chủ thể là pháp nhân thương mại; việc không áp dụng thời hiệu được xác định theo loại tội phạm cụ thể được liệt kê, không phân biệt chủ thể thực hiện.",
+   "Sai: độ tuổi của người phạm tội tại thời điểm bị phát hiện không phải là căn cứ để loại trừ việc áp dụng thời hiệu truy cứu TNHS theo Điều 28."
+  ],
+  "k": "Không áp dụng thời hiệu truy cứu TNHS: tội xâm phạm an ninh quốc gia + tội phá hoại hòa bình/chống loài người/chiến tranh + tham ô, nhận hối lộ đặc biệt nghiêm trọng (khoản 3, 4).",
+  "law": "Điều 28 Bộ luật Hình sự 2015.",
+  "ref": [
+   [
+    "HS",
+    50
+   ]
+  ]
+ },
+ {
+  "id": "H87",
+  "ch": 5,
+  "tp": "Miễn, giảm hình phạt",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo khoản 1 Điều 29 Bộ luật Hình sự 2015, trường hợp nào người phạm tội ĐƯƠNG NHIÊN \"được miễn\" trách nhiệm hình sự (không phụ thuộc vào sự cân nhắc thêm của cơ quan tiến hành tố tụng)?",
+  "o": [
+   "Khi tiến hành điều tra, truy tố hoặc xét xử, do có sự thay đổi chính sách, pháp luật làm cho hành vi phạm tội không còn nguy hiểm cho xã hội nữa; hoặc khi có quyết định đại xá.",
+   "Khi người phạm tội tự nguyện sửa chữa, bồi thường thiệt hại và được bị hại đồng ý hòa giải.",
+   "Khi người phạm tội mắc bệnh hiểm nghèo dẫn đến không còn khả năng gây nguy hiểm cho xã hội.",
+   "Khi người phạm tội tự thú trước khi hành vi phạm tội bị phát giác và có nhiều tình tiết giảm nhẹ khác."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Điều 29 BLHS 2015 phân biệt rõ hai cấp độ: khoản 1 dùng \"được miễn trách nhiệm hình sự\" (miễn bắt buộc/đương nhiên) chỉ với 2 căn cứ: (a) thay đổi chính sách, pháp luật làm hành vi không còn nguy hiểm cho xã hội; (b) có quyết định đại xá. Khoản 2 và khoản 3 dùng \"có thể được miễn\" (miễn tùy nghi, do cơ quan tiến hành tố tụng xem xét, cân nhắc) với các căn cứ khác như chuyển biến tình hình, bệnh hiểm nghèo, tự thú lập công, hoặc tự nguyện bồi thường và được hòa giải.",
+  "w": [
+   "Đúng: khoản 1 Điều 29 BLHS dùng từ \"được miễn\" (miễn bắt buộc, đương nhiên) cho 2 căn cứ: thay đổi chính sách/pháp luật làm hành vi không còn nguy hiểm; và có quyết định đại xá.",
+   "Sai: đây là căn cứ tại khoản 3 Điều 29, dùng từ \"có thể được miễn\" (miễn tùy nghi, do cơ quan tố tụng cân nhắc, không đương nhiên).",
+   "Sai: đây là một trong các căn cứ tại khoản 2 Điều 29, cũng dùng từ \"có thể được miễn\" (miễn tùy nghi).",
+   "Sai: đây cũng là căn cứ tại khoản 2 Điều 29 (\"có thể được miễn\"), không phải miễn đương nhiên như khoản 1."
+  ],
+  "k": "Điều 29 BLHS: khoản 1 = miễn TNHS BẮT BUỘC (đương nhiên); khoản 2, 3 = miễn TNHS TÙY NGHI (cơ quan tố tụng cân nhắc).",
+  "law": "Khoản 1 Điều 29 Bộ luật Hình sự 2015.",
+  "ref": [
+   [
+    "SL5",
+    51
+   ],
+   [
+    "SL5",
+    55
+   ]
+  ]
+ },
+ {
+  "id": "H88",
+  "ch": 5,
+  "tp": "Các giai đoạn thực hiện tội phạm",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo Điều 14 Bộ luật Hình sự 2015, \"chuẩn bị phạm tội\" được hiểu là gì?",
+  "o": [
+   "Là tìm kiếm, sửa soạn công cụ, phương tiện hoặc tạo ra những điều kiện khác để thực hiện tội phạm hoặc thành lập, tham gia nhóm tội phạm (trừ một số trường hợp luật loại trừ).",
+   "Là việc cố ý thực hiện tội phạm nhưng không thực hiện được đến cùng vì nguyên nhân ngoài ý muốn.",
+   "Là việc tự mình không thực hiện tội phạm đến cùng dù không có gì ngăn cản.",
+   "Là việc hai người trở lên cố ý cùng thực hiện một tội phạm."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Khoản 1 Điều 14 BLHS 2015: \"Chuẩn bị phạm tội là tìm kiếm, sửa soạn công cụ, phương tiện hoặc tạo ra những điều kiện khác để thực hiện tội phạm hoặc thành lập, tham gia nhóm tội phạm, trừ trường hợp thành lập hoặc tham gia nhóm tội phạm quy định tại Điều 109, điểm a khoản 2 Điều 113 hoặc điểm a khoản 2 Điều 299 của Bộ luật này.\"",
+  "w": [
+   "Đúng: Điều 14 BLHS 2015 định nghĩa đúng khái niệm chuẩn bị phạm tội.",
+   "Sai: đây là định nghĩa của \"phạm tội chưa đạt\" theo Điều 15 BLHS - một giai đoạn khác (đã bắt tay vào thực hiện tội phạm), không phải chuẩn bị phạm tội (mới ở giai đoạn sửa soạn điều kiện).",
+   "Sai: đây là định nghĩa của \"tự ý nửa chừng chấm dứt việc phạm tội\" theo Điều 16 BLHS.",
+   "Sai: đây là định nghĩa của \"đồng phạm\" theo Điều 17 BLHS, một khái niệm hoàn toàn khác (về số lượng người tham gia), không phải một giai đoạn thực hiện tội phạm."
+  ],
+  "k": "Chuẩn bị phạm tội (Điều 14): giai đoạn sớm nhất - tìm kiếm, sửa soạn công cụ/phương tiện/điều kiện, hoặc thành lập/tham gia nhóm tội phạm.",
+  "law": "Điều 14 Bộ luật Hình sự 2015.",
+  "ref": [
+   [
+    "SL5",
+    59
+   ]
+  ]
+ },
+ {
+  "id": "H89",
+  "ch": 5,
+  "tp": "Các giai đoạn thực hiện tội phạm",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo Điều 15 Bộ luật Hình sự 2015, \"phạm tội chưa đạt\" khác với \"chuẩn bị phạm tội\" ở điểm cốt lõi nào?",
+  "o": [
+   "Ở phạm tội chưa đạt, người phạm tội đã cố ý bắt tay vào thực hiện tội phạm nhưng không thực hiện được đến cùng vì nguyên nhân ngoài ý muốn; còn ở chuẩn bị phạm tội, người đó mới dừng lại ở việc sửa soạn công cụ, phương tiện hoặc điều kiện, chưa bắt tay thực hiện hành vi phạm tội.",
+   "Phạm tội chưa đạt chỉ áp dụng cho pháp nhân thương mại, còn chuẩn bị phạm tội chỉ áp dụng cho cá nhân.",
+   "Phạm tội chưa đạt là trường hợp người phạm tội tự nguyện dừng lại, còn chuẩn bị phạm tội là trường hợp bị ngăn cản bởi người khác.",
+   "Phạm tội chưa đạt không phải chịu trách nhiệm hình sự, còn chuẩn bị phạm tội luôn luôn phải chịu trách nhiệm hình sự về mọi tội."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Điều 15 BLHS 2015: \"Phạm tội chưa đạt là cố ý thực hiện tội phạm nhưng không thực hiện được đến cùng vì những nguyên nhân ngoài ý muốn của người phạm tội. Người phạm tội chưa đạt phải chịu trách nhiệm hình sự về tội phạm chưa đạt.\" - khác với chuẩn bị phạm tội (Điều 14) ở chỗ người phạm tội đã bắt tay thực hiện hành vi khách quan của tội phạm nhưng bị gián đoạn do nguyên nhân khách quan.",
+  "w": [
+   "Đúng: Điều 15 BLHS định nghĩa phạm tội chưa đạt là \"cố ý thực hiện tội phạm nhưng không thực hiện được đến cùng vì nguyên nhân ngoài ý muốn\", khác với chuẩn bị phạm tội (Điều 14, chưa bắt tay thực hiện hành vi, mới sửa soạn điều kiện).",
+   "Sai: cả hai giai đoạn này đều có thể áp dụng cho cá nhân người phạm tội (cấu trúc giai đoạn thực hiện tội phạm gắn với hành vi của cá nhân), không có sự phân chia chủ thể như phương án nêu.",
+   "Sai: định nghĩa phạm tội chưa đạt là \"không thực hiện được đến cùng vì nguyên nhân NGOÀI Ý MUỐN\" (bị ngăn cản khách quan), ngược lại với việc \"tự nguyện dừng lại\" (đó là đặc điểm của tự ý nửa chừng chấm dứt việc phạm tội theo Điều 16).",
+   "Sai: người phạm tội chưa đạt VẪN PHẢI chịu trách nhiệm hình sự về tội phạm chưa đạt (Điều 15); còn người chuẩn bị phạm tội chỉ phải chịu TNHS đối với một số tội danh được liệt kê cụ thể tại khoản 2 Điều 14, không phải \"luôn luôn mọi tội\"."
+  ],
+  "k": "Chuẩn bị phạm tội: chưa bắt tay thực hiện, chỉ sửa soạn điều kiện. Phạm tội chưa đạt: đã bắt tay thực hiện nhưng không xong do nguyên nhân khách quan (ngoài ý muốn).",
+  "law": "Điều 14, Điều 15 Bộ luật Hình sự 2015.",
+  "ref": [
+   [
+    "SL5",
+    59
+   ],
+   [
+    "SL5",
+    60
+   ]
+  ]
+ },
+ {
+  "id": "H90",
+  "ch": 5,
+  "tp": "Các giai đoạn thực hiện tội phạm",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo Điều 16 Bộ luật Hình sự 2015, hậu quả pháp lý của việc \"tự ý nửa chừng chấm dứt việc phạm tội\" là gì?",
+  "o": [
+   "Người tự ý nửa chừng chấm dứt việc phạm tội được miễn trách nhiệm hình sự về tội định phạm; nếu hành vi thực tế đã thực hiện có đủ yếu tố cấu thành của một tội khác thì vẫn phải chịu trách nhiệm hình sự về tội đó.",
+   "Người tự ý nửa chừng chấm dứt việc phạm tội luôn được miễn hoàn toàn mọi trách nhiệm hình sự, kể cả khi hành vi đã thực hiện cấu thành một tội khác.",
+   "Người tự ý nửa chừng chấm dứt việc phạm tội vẫn phải chịu trách nhiệm hình sự đầy đủ như trường hợp phạm tội chưa đạt.",
+   "Người tự ý nửa chừng chấm dứt việc phạm tội chỉ được xem xét là một tình tiết giảm nhẹ trách nhiệm hình sự, không được miễn trách nhiệm hình sự."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Điều 16 BLHS 2015: \"Tự ý nửa chừng chấm dứt việc phạm tội là tự mình không thực hiện tội phạm đến cùng, tuy không có gì ngăn cản. Người tự ý nửa chừng chấm dứt việc phạm tội được miễn trách nhiệm hình sự về tội định phạm; nếu hành vi thực tế đã thực hiện có đủ yếu tố cấu thành của một tội khác, thì người đó phải chịu trách nhiệm hình sự về tội này.\"",
+  "w": [
+   "Đúng: Điều 16 BLHS quy định chính xác hệ quả hai vế: miễn TNHS về tội định phạm + vẫn chịu TNHS về tội khác nếu hành vi đã thực hiện đủ yếu tố cấu thành tội đó.",
+   "Sai: nếu hành vi thực tế đã thực hiện (trước khi dừng lại) có đủ yếu tố cấu thành của một tội phạm khác thì người đó vẫn phải chịu TNHS về tội khác đó, không phải được miễn hoàn toàn trong mọi trường hợp.",
+   "Sai: đây chính là điểm khác biệt quan trọng - tự ý nửa chừng chấm dứt việc phạm tội được miễn TNHS về tội định phạm (không giống phạm tội chưa đạt - vẫn phải chịu TNHS về tội chưa đạt).",
+   "Sai: Điều 16 không chỉ coi đây là tình tiết giảm nhẹ mà là căn cứ MIỄN trách nhiệm hình sự hẳn về tội định phạm ban đầu - mức độ khoan hồng cao hơn một tình tiết giảm nhẹ thông thường."
+  ],
+  "k": "Tự ý nửa chừng chấm dứt (Điều 16): tự mình dừng lại dù KHÔNG BỊ NGĂN CẢN → miễn TNHS về tội định phạm, nhưng vẫn chịu TNHS về tội khác nếu hành vi đã làm đủ cấu thành tội đó.",
+  "law": "Điều 16 Bộ luật Hình sự 2015.",
+  "ref": [
+   [
+    "SL5",
+    61
+   ]
+  ]
+ },
+ {
+  "id": "H91",
+  "ch": 5,
+  "tp": "Các giai đoạn thực hiện tội phạm",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Anh T có ý định trộm cắp tài sản nên đã chuẩn bị sẵn dụng cụ cạy khóa và đột nhập vào nhà anh K vào ban đêm. Khi đang lục soát tìm tài sản, dù không có ai phát hiện hay ngăn cản, anh T bỗng cảm thấy ăn năn, tự mình rời khỏi nhà anh K mà không lấy bất kỳ tài sản gì. Theo các giai đoạn thực hiện tội phạm, hành vi của anh T được xác định như thế nào?",
+  "o": [
+   "Tự ý nửa chừng chấm dứt việc phạm tội (Điều 16 BLHS), vì anh T tự mình không thực hiện tội phạm đến cùng dù không có gì ngăn cản; anh T được miễn trách nhiệm hình sự về tội trộm cắp tài sản định phạm, nhưng nếu việc đột nhập, cạy khóa đã đủ yếu tố cấu thành một tội khác (ví dụ xâm phạm chỗ ở) thì vẫn phải chịu trách nhiệm hình sự về tội đó.",
+   "Phạm tội chưa đạt (Điều 15 BLHS), vì anh T đã thực hiện hành vi đột nhập nhưng không lấy được tài sản.",
+   "Chuẩn bị phạm tội (Điều 14 BLHS), vì anh T mới chỉ chuẩn bị dụng cụ cạy khóa.",
+   "Sự kiện bất ngờ (Điều 20 BLHS), vì anh T không thể thấy trước hậu quả hành vi của mình."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Dấu hiệu quyết định để phân biệt với \"phạm tội chưa đạt\" là tính TỰ NGUYỆN, KHÔNG BỊ NGĂN CẢN của việc dừng lại - khớp đúng với Điều 16 BLHS 2015 về tự ý nửa chừng chấm dứt việc phạm tội.",
+  "w": [
+   "Đúng: yếu tố quyết định là anh T \"tự mình\" dừng lại dù \"không có ai ngăn cản\" (không có nguyên nhân khách quan) - đúng dấu hiệu nhận biết của tự ý nửa chừng chấm dứt việc phạm tội theo Điều 16, dẫn đến hệ quả miễn TNHS về tội định phạm (trộm cắp) nhưng vẫn có thể chịu TNHS về tội khác nếu hành vi đã thực hiện (đột nhập, cạy khóa) đủ yếu tố cấu thành.",
+   "Sai: phạm tội chưa đạt đòi hỏi việc không thực hiện được đến cùng là do NGUYÊN NHÂN NGOÀI Ý MUỐN (khách quan, như bị phát hiện, bị ngăn cản); ở đây đề bài nêu rõ \"không có ai phát hiện hay ngăn cản\" và anh T \"tự mình\" rời đi, nên không phải phạm tội chưa đạt.",
+   "Sai: anh T đã vượt qua giai đoạn chuẩn bị (đã đột nhập vào nhà, đã bắt tay thực hiện hành vi khách quan của tội trộm cắp là lục soát tìm tài sản), không còn dừng ở giai đoạn chỉ sửa soạn công cụ, phương tiện.",
+   "Sai: sự kiện bất ngờ áp dụng cho trường hợp không thể/không buộc phải thấy trước hậu quả của hành vi, hoàn toàn không phù hợp với tình huống anh T chủ động, có ý thức dừng hành vi phạm tội của mình."
+  ],
+  "k": "Dấu hiệu nhận biết tự ý nửa chừng chấm dứt việc phạm tội: TỰ MÌNH dừng lại + KHÔNG CÓ GÌ NGĂN CẢN (khác với phạm tội chưa đạt: dừng lại do nguyên nhân khách quan/ngoài ý muốn).",
+  "law": "Điều 16 Bộ luật Hình sự 2015.",
+  "ref": [
+   [
+    "SL5",
+    61
+   ]
+  ]
+ },
+ {
+  "id": "H92",
+  "ch": 5,
+  "tp": "Đồng phạm",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo Điều 17 Bộ luật Hình sự 2015, đồng phạm được định nghĩa là gì và gồm mấy loại người?",
+  "o": [
+   "Đồng phạm là trường hợp có hai người trở lên cố ý cùng thực hiện một tội phạm; trong đồng phạm có 4 loại người: người tổ chức, người thực hành, người xúi giục, người giúp sức.",
+   "Đồng phạm là trường hợp một người thực hiện nhiều tội phạm khác nhau trong cùng một thời điểm; không phân loại người.",
+   "Đồng phạm là trường hợp hai người trở lên vô ý cùng gây ra một hậu quả; gồm 2 loại: người gây thiệt hại trực tiếp và người gây thiệt hại gián tiếp.",
+   "Đồng phạm là trường hợp một pháp nhân thương mại và người đại diện theo pháp luật của pháp nhân đó cùng bị truy cứu trách nhiệm hình sự về một tội."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Điều 17 BLHS 2015: \"Đồng phạm là trường hợp có hai người trở lên cố ý cùng thực hiện một tội phạm. Trong đồng phạm có 4 loại người bao gồm: người tổ chức, người thực hành, người xúi giục, người giúp sức.\"",
+  "w": [
+   "Đúng: Điều 17 BLHS định nghĩa đúng khái niệm đồng phạm (từ 2 người trở lên, cố ý cùng thực hiện một tội phạm) và đúng 4 loại người: tổ chức, thực hành, xúi giục, giúp sức.",
+   "Sai: đây là khái niệm \"phạm nhiều tội\" (một người thực hiện nhiều tội phạm khác nhau), hoàn toàn khác với đồng phạm (nhiều người cùng thực hiện MỘT tội phạm).",
+   "Sai: đồng phạm đòi hỏi yếu tố \"cố ý cùng thực hiện\", không áp dụng cho trường hợp vô ý; pháp luật hình sự Việt Nam không có khái niệm \"đồng phạm vô ý\".",
+   "Sai: đây không phải là khái niệm đồng phạm theo Điều 17; việc pháp nhân thương mại và cá nhân liên quan cùng bị xử lý về một hành vi là vấn đề riêng về chủ thể của tội phạm, không phải đồng phạm theo nghĩa nhiều người cùng cố ý thực hiện tội phạm."
+  ],
+  "k": "Đồng phạm (Điều 17): ≥2 người + cố ý + cùng thực hiện MỘT tội phạm; 4 loại người: tổ chức - thực hành - xúi giục - giúp sức.",
+  "law": "Điều 17 Bộ luật Hình sự 2015.",
+  "ref": [
+   [
+    "SL5",
+    62
+   ]
+  ]
+ },
+ {
+  "id": "H93",
+  "ch": 5,
+  "tp": "Đồng phạm",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Phân biệt \"người tổ chức\" và \"người xúi giục\" trong đồng phạm theo bài giảng như thế nào?",
+  "o": [
+   "Người tổ chức là người chủ mưu, cầm đầu, chỉ huy việc thực hiện tội phạm; còn người xúi giục là người kích động, dụ dỗ, thúc đẩy người khác thực hiện tội phạm (không trực tiếp chỉ huy việc thực hiện).",
+   "Người tổ chức là người trực tiếp thực hiện hành vi phạm tội, còn người xúi giục là người tạo điều kiện vật chất cho việc thực hiện tội phạm.",
+   "Người tổ chức và người xúi giục là một, không có sự phân biệt trong luật hình sự Việt Nam.",
+   "Người tổ chức chỉ áp dụng cho pháp nhân thương mại, người xúi giục chỉ áp dụng cho cá nhân."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"Người tổ chức là người chủ mưu, cầm đầu, chỉ huy việc thực hiện tội phạm. Người xúi giục là người kích động, dụ dỗ, thúc đẩy người khác thực hiện tội phạm.\"",
+  "w": [
+   "Đúng: slide định nghĩa rõ người tổ chức là chủ mưu, cầm đầu, chỉ huy việc thực hiện tội phạm; người xúi giục là người kích động, dụ dỗ, thúc đẩy người khác thực hiện tội phạm - khác nhau ở vai trò chỉ huy/điều hành so với vai trò tác động tâm lý để người khác tự quyết định phạm tội.",
+   "Sai: \"người trực tiếp thực hiện hành vi phạm tội\" là định nghĩa của người thực hành, không phải người tổ chức; \"tạo điều kiện vật chất\" là định nghĩa của người giúp sức, không phải người xúi giục.",
+   "Sai: Điều 17 BLHS phân biệt rõ ràng 4 loại người khác nhau trong đồng phạm, trong đó người tổ chức và người xúi giục là hai vai trò hoàn toàn khác nhau.",
+   "Sai: cả 4 loại người trong đồng phạm (tổ chức, thực hành, xúi giục, giúp sức) đều được xác định dựa trên vai trò của CÁ NHÂN trong việc thực hiện tội phạm, không có sự phân chia theo chủ thể cá nhân/pháp nhân như phương án nêu."
+  ],
+  "k": "Người tổ chức = chủ mưu/cầm đầu/chỉ huy (vai trò điều hành). Người xúi giục = kích động/dụ dỗ/thúc đẩy (tác động để người khác tự quyết định phạm tội).",
+  "law": "Điều 17 Bộ luật Hình sự 2015.",
+  "ref": [
+   [
+    "SL5",
+    63
+   ]
+  ]
+ },
+ {
+  "id": "H94",
+  "ch": 5,
+  "tp": "Biện pháp tư pháp",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo bài giảng, đối với cá nhân phạm tội, biện pháp tư pháp nào sau đây có thể được áp dụng?",
+  "o": [
+   "Tịch thu vật, tiền trực tiếp liên quan đến tội phạm; trả lại tài sản, sửa chữa hoặc bồi thường thiệt hại, buộc công khai xin lỗi; bắt buộc chữa bệnh.",
+   "Tử hình.",
+   "Tù chung thân.",
+   "Cải tạo không giam giữ."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"CÁC BIỆN PHÁP TƯ PHÁP - Đối với cá nhân phạm tội: Tịch thu vật, tiền trực tiếp liên quan đến tội phạm; Trả lại tài sản, sửa chữa hoặc bồi thường thiệt hại; buộc công khai xin lỗi; Bắt buộc chữa bệnh.\" Đây là điểm khác biệt quan trọng với hình phạt: biện pháp tư pháp không mang tính trừng trị mà chủ yếu nhằm khắc phục hậu quả, phòng ngừa.",
+  "w": [
+   "Đúng: slide liệt kê đúng các biện pháp tư pháp áp dụng với cá nhân phạm tội: tịch thu vật/tiền liên quan tội phạm; trả lại tài sản/sửa chữa/bồi thường/xin lỗi; bắt buộc chữa bệnh.",
+   "Sai: tử hình là một loại HÌNH PHẠT CHÍNH, không phải biện pháp tư pháp.",
+   "Sai: tù chung thân là hình phạt chính, không phải biện pháp tư pháp.",
+   "Sai: cải tạo không giam giữ là hình phạt chính áp dụng cho cá nhân, không phải biện pháp tư pháp."
+  ],
+  "k": "Biện pháp tư pháp (cá nhân): tịch thu vật/tiền liên quan tội phạm + khắc phục hậu quả (trả lại tài sản, bồi thường, xin lỗi) + bắt buộc chữa bệnh - khác bản chất với hình phạt (trừng trị).",
+  "law": "Không có (lý luận chung, các điều luật về biện pháp tư pháp trong BLHS 2015).",
+  "ref": [
+   [
+    "SL5",
+    65
+   ]
+  ]
+ },
+ {
+  "id": "H95",
+  "ch": 5,
+  "tp": "Hình phạt",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Hình phạt chính và hình phạt bổ sung được phân biệt với nhau như thế nào?",
+  "o": [
+   "Hình phạt chính là hình phạt cơ bản, được tuyên độc lập (mỗi tội phạm Tòa án chỉ tuyên 01 hình phạt chính); hình phạt bổ sung không được tuyên độc lập mà chỉ có thể tuyên kèm theo hình phạt chính (có thể tuyên một hoặc nhiều hình phạt bổ sung nếu điều luật quy định).",
+   "Hình phạt chính chỉ áp dụng cho cá nhân, hình phạt bổ sung chỉ áp dụng cho pháp nhân thương mại.",
+   "Hình phạt chính và hình phạt bổ sung có thể được tuyên thay thế lẫn nhau tùy ý theo quyết định của Tòa án.",
+   "Hình phạt chính luôn nhẹ hơn hình phạt bổ sung về mức độ nghiêm khắc."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"Hình phạt chính: Là hình phạt cơ bản được áp dụng cho một tội phạm và được tuyên độc lập; đối với mỗi tội phạm Tòa án chỉ có thể tuyên độc lập 01 hình phạt chính. Hình phạt bổ sung: Là hình phạt không được tuyên độc lập mà chỉ có thể tuyên kèm theo hình phạt chính. Đối với mỗi tội phạm, Tòa án có thể tuyên một hoặc nhiều hình phạt bổ sung nếu điều luật có quy định các hình phạt này.\"",
+  "w": [
+   "Đúng: slide định nghĩa chính xác: hình phạt chính tuyên độc lập (chỉ 01 cho mỗi tội), hình phạt bổ sung không tuyên độc lập mà kèm theo hình phạt chính (có thể 1 hoặc nhiều).",
+   "Sai: cả hình phạt chính và hình phạt bổ sung đều có hệ thống áp dụng riêng cho CẢ cá nhân VÀ pháp nhân thương mại (mỗi loại chủ thể có danh mục hình phạt chính/bổ sung riêng), không phải phân chia theo kiểu \"chính cho cá nhân, bổ sung cho pháp nhân\".",
+   "Sai: hình phạt bổ sung không thể tuyên độc lập thay cho hình phạt chính; nó chỉ có thể đi kèm hình phạt chính đã được tuyên, không phải lựa chọn thay thế tùy ý.",
+   "Sai: mức độ nghiêm khắc không phải là tiêu chí phân biệt hình phạt chính - bổ sung; sự phân biệt nằm ở TÍNH ĐỘC LẬP khi tuyên án (được tuyên riêng hay phải đi kèm)."
+  ],
+  "k": "Hình phạt chính: tuyên độc lập, chỉ 01 cho mỗi tội. Hình phạt bổ sung: không tuyên độc lập, có thể tuyên 1 hoặc nhiều, đi kèm hình phạt chính.",
+  "law": "Không có (lý luận chung, hệ thống hình phạt BLHS 2015).",
+  "ref": [
+   [
+    "SL5",
+    66
+   ]
+  ]
+ },
+ {
+  "id": "H96",
+  "ch": 5,
+  "tp": "Hình phạt",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Hệ thống hình phạt áp dụng đối với pháp nhân thương mại phạm tội gồm những loại nào?",
+  "o": [
+   "Hình phạt chính gồm 3 loại: phạt tiền, đình chỉ hoạt động có thời hạn, đình chỉ hoạt động vĩnh viễn; hình phạt bổ sung gồm 3 loại: cấm kinh doanh/cấm hoạt động trong một số lĩnh vực nhất định, cấm huy động vốn, phạt tiền (khi không là hình phạt chính).",
+   "Hình phạt chính gồm: cảnh cáo, cải tạo không giam giữ, tù có thời hạn - giống hệt như đối với cá nhân.",
+   "Chỉ có duy nhất một loại hình phạt là phạt tiền, không có hình phạt bổ sung nào khác.",
+   "Pháp nhân thương mại chỉ có thể bị áp dụng biện pháp tư pháp, không bao giờ bị áp dụng hình phạt."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"ĐỐI VỚI PHÁP NHÂN THƯƠNG MẠI - Hình phạt chính bao gồm 3 loại: Phạt tiền, Đình chỉ hoạt động có thời hạn, Đình chỉ hoạt động vĩnh viễn. Hình phạt bổ sung bao gồm 3 loại: Cấm kinh doanh, cấm hoạt động trong một số lĩnh vực nhất định; Cấm huy động vốn; Phạt tiền, khi không áp dụng là hình phạt chính.\"",
+  "w": [
+   "Đúng: slide liệt kê đúng hệ thống hình phạt riêng cho pháp nhân thương mại: 3 hình phạt chính (phạt tiền, đình chỉ hoạt động có thời hạn, đình chỉ hoạt động vĩnh viễn) và 3 hình phạt bổ sung (cấm kinh doanh/cấm hoạt động một số lĩnh vực, cấm huy động vốn, phạt tiền khi không là hình phạt chính).",
+   "Sai: cảnh cáo, cải tạo không giam giữ, tù có thời hạn là các hình phạt chính áp dụng cho CÁ NHÂN, không áp dụng cho pháp nhân thương mại (một tổ chức không thể bị \"bỏ tù\").",
+   "Sai: ngoài phạt tiền (có thể là hình phạt chính hoặc bổ sung), pháp nhân thương mại còn có thể bị áp dụng đình chỉ hoạt động có thời hạn, đình chỉ hoạt động vĩnh viễn (hình phạt chính) và cấm kinh doanh, cấm huy động vốn (hình phạt bổ sung).",
+   "Sai: Bộ luật Hình sự 2015 quy định rõ hệ thống hình phạt riêng áp dụng cho pháp nhân thương mại (Điều 77-79...), nên pháp nhân thương mại hoàn toàn có thể bị áp dụng hình phạt, không chỉ biện pháp tư pháp."
+  ],
+  "k": "Hình phạt với pháp nhân thương mại: 3 chính (phạt tiền, đình chỉ có thời hạn, đình chỉ vĩnh viễn) + 3 bổ sung (cấm kinh doanh/hoạt động, cấm huy động vốn, phạt tiền nếu không là chính).",
+  "law": "Điều 77, 78, 79 Bộ luật Hình sự 2015.",
+  "ref": [
+   [
+    "SL5",
+    68
+   ]
+  ]
+ },
+ {
+  "id": "H97",
+  "ch": 5,
+  "tp": "Hình phạt",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo Điều 79 Bộ luật Hình sự 2015, \"đình chỉ hoạt động vĩnh viễn\" được áp dụng khi nào, và có điểm gì đặc biệt đối với pháp nhân thương mại được thành lập chỉ để phạm tội?",
+  "o": [
+   "Áp dụng khi pháp nhân thương mại gây thiệt hại hoặc có khả năng thực tế gây thiệt hại đến tính mạng nhiều người, gây sự cố môi trường hoặc ảnh hưởng xấu đến an ninh, trật tự, an toàn xã hội và không có khả năng khắc phục hậu quả; riêng pháp nhân thương mại được thành lập chỉ để thực hiện tội phạm thì bị đình chỉ vĩnh viễn toàn bộ hoạt động.",
+   "Áp dụng cho mọi pháp nhân thương mại phạm bất kỳ tội gì, không phân biệt mức độ hậu quả.",
+   "Chỉ áp dụng như một biện pháp tư pháp, không phải hình phạt.",
+   "Chỉ tạm dừng hoạt động của pháp nhân thương mại trong thời hạn tối đa 3 năm, sau đó đương nhiên được hoạt động trở lại."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Điều 79 BLHS 2015: đình chỉ hoạt động vĩnh viễn là chấm dứt hoạt động của pháp nhân thương mại trong lĩnh vực gây thiệt hại hoặc có khả năng gây thiệt hại đến tính mạng nhiều người, sự cố môi trường hoặc an ninh, trật tự, an toàn xã hội và không có khả năng khắc phục hậu quả; pháp nhân thương mại được thành lập chỉ để thực hiện tội phạm thì bị đình chỉ vĩnh viễn TOÀN BỘ hoạt động.",
+  "w": [
+   "Đúng: Điều 79 BLHS quy định đúng điều kiện áp dụng (thiệt hại/khả năng thiệt hại nghiêm trọng, không khắc phục được) và quy định đặc biệt cho pháp nhân lập ra chỉ để phạm tội.",
+   "Sai: đình chỉ hoạt động vĩnh viễn chỉ áp dụng khi hậu quả đặc biệt nghiêm trọng và không có khả năng khắc phục, không áp dụng tràn lan cho \"mọi\" trường hợp phạm tội của pháp nhân thương mại bất kể mức độ.",
+   "Sai: đình chỉ hoạt động vĩnh viễn là một loại HÌNH PHẠT CHÍNH áp dụng cho pháp nhân thương mại theo hệ thống hình phạt tại Điều 79 BLHS, không phải biện pháp tư pháp.",
+   "Sai: đây là đặc điểm của \"đình chỉ hoạt động CÓ THỜI HẠN\" (Điều 78: 6 tháng đến 3 năm), khác hẳn với đình chỉnh hoạt động VĨNH VIỄN (Điều 79: chấm dứt hoạt động, không có thời hạn để hoạt động trở lại)."
+  ],
+  "k": "Đình chỉ hoạt động vĩnh viễn (Điều 79): hậu quả đặc biệt nghiêm trọng, không khắc phục được → chấm dứt hoạt động; pháp nhân lập ra chỉ để phạm tội → đình chỉ vĩnh viễn toàn bộ.",
+  "law": "Điều 79 Bộ luật Hình sự 2015.",
+  "ref": [
+   [
+    "SL5",
+    86
+   ]
+  ]
+ },
+ {
+  "id": "H98",
+  "ch": 5,
+  "tp": "Miễn, giảm hình phạt",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Trong số các khái niệm sau, khái niệm nào có nội dung là \"không phải chịu hình phạt, biện pháp tư pháp và án tích về tội mà người đó đã phạm\" (phạm vi \"miễn\" rộng nhất, xóa bỏ toàn bộ hậu quả pháp lý hình sự của tội đã phạm)?",
+  "o": [
+   "Miễn trách nhiệm hình sự (Điều 29 Bộ luật Hình sự).",
+   "Miễn hình phạt (Điều 59 Bộ luật Hình sự).",
+   "Miễn chấp hành hình phạt (Điều 62 Bộ luật Hình sự).",
+   "Hoãn chấp hành hình phạt tù (Điều 67 Bộ luật Hình sự)."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide so sánh rõ 5 khái niệm: Miễn TNHS (Điều 29) - \"không phải chịu hình phạt, biện pháp tư pháp và án tích về tội đã phạm\"; Miễn hình phạt (Điều 59) - \"không phải chịu hình phạt chính và hình phạt bổ sung\"; Miễn chấp hành hình phạt (Điều 62) - \"không buộc chấp hành một phần/toàn bộ hình phạt đã tuyên\"; Hoãn chấp hành hình phạt tù (Điều 67) - \"chuyển thời điểm bắt chấp hành sang thời điểm muộn hơn\"; Tạm đình chỉ chấp hành hình phạt (Điều 68) - \"tạm ngừng việc chấp hành trong một khoảng thời gian nhất định\".",
+  "w": [
+   "Đúng: slide định nghĩa miễn trách nhiệm hình sự là \"không phải chịu hình phạt, biện pháp tư pháp và án tích về tội mà họ đã phạm\" - phạm vi rộng nhất, loại trừ ngay từ gốc mọi hậu quả pháp lý hình sự.",
+   "Sai: miễn hình phạt (Điều 59) chỉ có nghĩa \"không phải chịu hình phạt chính và hình phạt bổ sung\" - người này vẫn coi là đã bị kết án (có án tích, trừ khi được xóa theo thủ tục riêng), phạm vi hẹp hơn miễn trách nhiệm hình sự.",
+   "Sai: miễn chấp hành hình phạt (Điều 62) chỉ là việc không buộc chấp hành một phần/toàn bộ hình phạt ĐÃ TUYÊN trong bản án - tức là đã có bản án kết tội và hình phạt cụ thể, khác hẳn mức độ miễn trách nhiệm hình sự (loại trừ TNHS từ đầu).",
+   "Sai: hoãn chấp hành hình phạt tù (Điều 67) chỉ là chuyển thời điểm bắt đầu chấp hành hình phạt sang thời điểm muộn hơn, không phải miễn bất kỳ hậu quả pháp lý nào, mức độ \"khoan hồng\" thấp nhất trong các khái niệm được liệt kê."
+  ],
+  "k": "Thang mức độ \"miễn/hoãn\" từ rộng đến hẹp: Miễn TNHS (rộng nhất, loại cả hình phạt+biện pháp tư pháp+án tích) > Miễn hình phạt (chỉ hình phạt) > Miễn chấp hành HP > Tạm đình chỉ chấp hành HP > Hoãn chấp hành HP tù (hẹp nhất, chỉ lùi thời điểm).",
+  "law": "Điều 29, 59, 62, 67, 68 Bộ luật Hình sự 2015.",
+  "ref": [
+   [
+    "SL5",
+    140
+   ],
+   [
+    "SL5",
+    141
+   ],
+   [
+    "SL5",
+    142
+   ],
+   [
+    "SL5",
+    143
+   ]
+  ]
+ },
+ {
+  "id": "H99",
+  "ch": 5,
+  "tp": "Miễn, giảm hình phạt",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Phân biệt \"hoãn chấp hành hình phạt tù\" (Điều 67 BLHS) và \"tạm đình chỉ chấp hành hình phạt\" (Điều 68 BLHS) như thế nào?",
+  "o": [
+   "Hoãn chấp hành hình phạt tù là việc Tòa án quyết định chuyển thời điểm BẮT ĐẦU chấp hành hình phạt sang một thời điểm khác muộn hơn (áp dụng trước khi người bị kết án bắt đầu thi hành án); còn tạm đình chỉ chấp hành hình phạt là việc cho một người ĐANG chấp hành hình phạt tù được tạm ngừng việc chấp hành trong một khoảng thời gian nhất định (áp dụng khi đã đang thi hành án).",
+   "Hai khái niệm này hoàn toàn đồng nhất với nhau, không có sự khác biệt về bản chất hay thời điểm áp dụng.",
+   "Hoãn chấp hành hình phạt tù là biện pháp áp dụng cho pháp nhân thương mại, còn tạm đình chỉ chấp hành hình phạt chỉ áp dụng cho cá nhân.",
+   "Hoãn chấp hành hình phạt tù có nghĩa là xóa bỏ hoàn toàn nghĩa vụ chấp hành hình phạt, còn tạm đình chỉ chỉ là giảm nhẹ mức hình phạt."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"Hoãn chấp hành hình phạt tù (Điều 67 BLHS 2015) là việc Tòa án quyết định chuyển thời điểm bắt chấp hành hình phạt sang một thời điểm khác muộn hơn.\" \"Tạm đình chỉ chấp hành hình phạt (Điều 68 BLHS 2015) là việc Tòa án quyết định cho một người đang chấp hành hình phạt tù được tạm ngừng việc chấp hành hình phạt trong một khoảng thời gian nhất định.\"",
+  "w": [
+   "Đúng: điểm khác biệt mấu chốt nằm ở THỜI ĐIỂM áp dụng - hoãn áp dụng TRƯỚC khi bắt đầu thi hành án (dời thời điểm bắt đầu), tạm đình chỉ áp dụng khi ĐANG thi hành án (tạm ngừng giữa chừng).",
+   "Sai: đây là hai chế định khác nhau, được quy định tại hai điều luật riêng biệt (Điều 67 và Điều 68) với nội dung, điều kiện và thời điểm áp dụng khác nhau như đã phân tích.",
+   "Sai: cả hai chế định này đều là các biện pháp liên quan đến việc chấp hành HÌNH PHẠT TÙ của cá nhân, không áp dụng cho pháp nhân thương mại (một tổ chức không \"chấp hành hình phạt tù\").",
+   "Sai: cả hai chế định đều KHÔNG xóa bỏ nghĩa vụ chấp hành hình phạt hay giảm mức hình phạt đã tuyên - chúng chỉ thay đổi về THỜI ĐIỂM/TIẾN ĐỘ chấp hành (dời lại hoặc tạm ngừng), hình phạt đã tuyên vẫn phải được chấp hành đầy đủ sau đó (trừ khi có căn cứ miễn chấp hành riêng theo Điều 62)."
+  ],
+  "k": "Hoãn chấp hành HP tù: dời thời điểm BẮT ĐẦU thi hành án (chưa thi hành). Tạm đình chỉ chấp hành HP: tạm ngừng khi ĐANG thi hành án (đã bắt đầu).",
+  "law": "Điều 67, Điều 68 Bộ luật Hình sự 2015.",
+  "ref": [
+   [
+    "SL5",
+    143
+   ],
+   [
+    "SL5",
+    144
+   ]
+  ]
+ },
+ {
+  "id": "H100",
+  "ch": 5,
+  "tp": "Án tích",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo các Điều 69 đến Điều 73 Bộ luật Hình sự 2015, \"xóa án tích\" được hiểu là gì?",
+  "o": [
+   "Là việc công nhận một người sau khi đã chấp hành xong bản án một khoảng thời gian nhất định, nếu không phạm tội mới thì được coi như người chưa từng bị kết án.",
+   "Là việc Tòa án ra quyết định miễn toàn bộ hình phạt ngay sau khi tuyên án, không cần chấp hành hình phạt.",
+   "Là việc cơ quan thi hành án cho phép người bị kết án không phải chấp hành phần hình phạt còn lại khi mới bắt đầu thi hành án.",
+   "Là việc Chủ tịch nước ký quyết định đặc xá hàng loạt cho các phạm nhân nhân dịp lễ lớn."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"Là việc công nhận một người sau khi đã chấp hành xong bản án một khoảng thời gian nhất định. Không phạm tội mới thì được coi như người chưa từng bị kết án.\" (CSPL: Điều 69 đến Điều 73 BLHS 2015).",
+  "w": [
+   "Đúng: slide định nghĩa đúng khái niệm xóa án tích theo các Điều 69-73 BLHS 2015.",
+   "Sai: đây là khái niệm \"miễn hình phạt\" (Điều 59), áp dụng trước/tại thời điểm xét xử, khác với xóa án tích (áp dụng SAU khi đã chấp hành xong bản án một thời gian và không tái phạm).",
+   "Sai: đây gần với khái niệm \"miễn chấp hành hình phạt\" (Điều 62), áp dụng khi đang/mới bắt đầu thi hành án, khác với xóa án tích (chỉ đặt ra sau khi đã CHẤP HÀNH XONG bản án).",
+   "Sai: đặc xá là một chế định riêng do Chủ tịch nước quyết định theo Luật Đặc xá, khác với xóa án tích (một chế định đương nhiên hoặc theo quyết định của Tòa án, dựa trên điều kiện thời gian không tái phạm sau khi đã chấp hành xong bản án)."
+  ],
+  "k": "Xóa án tích: áp dụng SAU KHI đã chấp hành xong bản án + qua một thời gian nhất định + không phạm tội mới → được coi như CHƯA TỪNG bị kết án.",
+  "law": "Điều 69 đến Điều 73 Bộ luật Hình sự 2015.",
+  "ref": [
+   [
+    "SL5",
+    145
+   ]
+  ]
+ }
+]

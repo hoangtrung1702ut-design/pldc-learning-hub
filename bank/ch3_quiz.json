@@ -1,0 +1,1278 @@
+[
+ {
+  "id": "D86",
+  "ch": 3,
+  "tp": "Giao dịch dân sự",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo khoản 1 Điều 117 Bộ luật Dân sự 2015, giao dịch dân sự có hiệu lực khi có đủ các điều kiện nào?",
+  "o": [
+   "Chủ thể có năng lực pháp luật dân sự, năng lực hành vi dân sự phù hợp với giao dịch được xác lập; chủ thể tham gia hoàn toàn tự nguyện; mục đích và nội dung không vi phạm điều cấm của luật, không trái đạo đức xã hội.",
+   "Chỉ cần giao dịch được lập thành văn bản có chữ ký của các bên.",
+   "Chỉ cần giao dịch được công chứng hoặc chứng thực tại cơ quan có thẩm quyền.",
+   "Chỉ cần các bên đã trao đổi tài sản hoặc tiền bạc trên thực tế."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Khoản 1 Điều 117 BLDS 2015: \"Giao dịch dân sự có hiệu lực khi có đủ các điều kiện sau đây: a) Chủ thể có năng lực pháp luật dân sự, năng lực hành vi dân sự phù hợp với giao dịch dân sự được xác lập; b) Chủ thể tham gia giao dịch dân sự hoàn toàn tự nguyện; c) Mục đích và nội dung của giao dịch dân sự không vi phạm điều cấm của luật, không trái đạo đức xã hội.\"",
+  "w": [
+   "Đúng: khoản 1 Điều 117 BLDS 2015 quy định đủ 3 điều kiện có hiệu lực của giao dịch dân sự.",
+   "Sai: hình thức văn bản chỉ là điều kiện có hiệu lực trong trường hợp luật có quy định riêng (khoản 2 Điều 117), không phải là điều kiện chung bắt buộc cho mọi giao dịch dân sự.",
+   "Sai: công chứng, chứng thực chỉ là yêu cầu bắt buộc đối với một số loại giao dịch mà luật có quy định cụ thể, không phải điều kiện có hiệu lực chung của mọi giao dịch dân sự.",
+   "Sai: việc đã trao đổi tài sản/tiền bạc trên thực tế không phải là điều kiện pháp lý quyết định hiệu lực của giao dịch; một giao dịch có thể có hiệu lực pháp lý ngay cả khi các bên chưa thực hiện xong nghĩa vụ trao đổi."
+  ],
+  "k": "3 điều kiện có hiệu lực của GDDS: (1) chủ thể có NLPLDS/NLHVDS phù hợp, (2) tự nguyện, (3) mục đích/nội dung không vi phạm điều cấm, không trái đạo đức xã hội. Hình thức chỉ là điều kiện khi luật quy định riêng (khoản 2).",
+  "law": "Khoản 1 Điều 117 Bộ luật Dân sự 2015.",
+  "ref": [
+   [
+    "DS1",
+    48
+   ]
+  ]
+ },
+ {
+  "id": "D87",
+  "ch": 3,
+  "tp": "Giao dịch dân sự",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo Điều 119 Bộ luật Dân sự 2015, giao dịch dân sự có thể được thể hiện dưới những hình thức nào?",
+  "o": [
+   "Bằng lời nói, bằng văn bản hoặc bằng hành vi cụ thể; giao dịch qua phương tiện điện tử dưới hình thức thông điệp dữ liệu được coi là giao dịch bằng văn bản.",
+   "Chỉ được thể hiện bằng văn bản có công chứng, không có hình thức nào khác.",
+   "Chỉ được thể hiện bằng lời nói, pháp luật dân sự không chấp nhận hình thức văn bản.",
+   "Chỉ được thể hiện thông qua người đại diện, không được tự mình xác lập."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Điều 119 BLDS 2015: \"1. Giao dịch dân sự được thể hiện bằng lời nói, bằng văn bản hoặc bằng hành vi cụ thể. Giao dịch dân sự thông qua phương tiện điện tử dưới hình thức thông điệp dữ liệu theo quy định của pháp luật về giao dịch điện tử được coi là giao dịch bằng văn bản.\"",
+  "w": [
+   "Đúng: Điều 119 BLDS 2015 quy định đúng 3 hình thức thể hiện giao dịch dân sự, bao gồm cả hình thức qua phương tiện điện tử.",
+   "Sai: công chứng chỉ là yêu cầu bắt buộc đối với một số giao dịch cụ thể theo luật định (khoản 2 Điều 119), không phải hình thức duy nhất cho mọi giao dịch dân sự.",
+   "Sai: pháp luật dân sự thừa nhận cả 3 hình thức (lời nói, văn bản, hành vi cụ thể), không chỉ giới hạn ở lời nói.",
+   "Sai: giao dịch dân sự có thể do chính chủ thể trực tiếp xác lập hoặc thông qua người đại diện; không bắt buộc phải luôn thông qua người đại diện."
+  ],
+  "k": "3 hình thức GDDS: lời nói - văn bản - hành vi cụ thể (giao dịch điện tử dạng thông điệp dữ liệu = giao dịch bằng văn bản).",
+  "law": "Điều 119 Bộ luật Dân sự 2015.",
+  "ref": [
+   [
+    "DS1",
+    49
+   ]
+  ]
+ },
+ {
+  "id": "D88",
+  "ch": 3,
+  "tp": "Giao dịch dân sự",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Hệ quả pháp lý của việc giao dịch dân sự không tuân thủ điều kiện có hiệu lực (giao dịch dân sự vô hiệu) theo bài giảng là gì?",
+  "o": [
+   "Không làm phát sinh, thay đổi, chấm dứt quyền, nghĩa vụ dân sự của các bên kể từ thời điểm xác lập.",
+   "Giao dịch vẫn có hiệu lực đầy đủ như bình thường cho đến khi có bản án của Tòa án tuyên hủy.",
+   "Chỉ bên vi phạm điều kiện có hiệu lực phải gánh chịu hậu quả, bên còn lại không bị ảnh hưởng gì.",
+   "Giao dịch đương nhiên được coi là hợp đồng dân sự mới có nội dung do Tòa án ấn định."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"GIAO DỊCH DÂN SỰ VÔ HIỆU - Không tuân thủ điều kiện có hiệu lực → Hệ quả: không làm phát sinh, thay đổi, chấm dứt quyền, nghĩa vụ dân sự.\"",
+  "w": [
+   "Đúng: slide nêu rõ hệ quả của giao dịch dân sự vô hiệu là \"không làm phát sinh, thay đổi, chấm dứt quyền, nghĩa vụ dân sự\" của các bên.",
+   "Sai: giao dịch dân sự vô hiệu (do vi phạm điều kiện có hiệu lực) không làm phát sinh quyền, nghĩa vụ ngay từ đầu, không phải \"vẫn có hiệu lực\" cho đến khi có bản án; bản án/quyết định của Tòa án (nếu có) chỉ là xác nhận giao dịch vô hiệu, mang tính tuyên bố.",
+   "Sai: hậu quả của giao dịch dân sự vô hiệu (ví dụ hoàn trả cho nhau những gì đã nhận) áp dụng chung cho các bên tham gia giao dịch, không chỉ riêng bên có lỗi vi phạm điều kiện có hiệu lực.",
+   "Sai: giao dịch dân sự vô hiệu không tự động \"biến thành\" một hợp đồng mới do Tòa án ấn định nội dung; hệ quả pháp lý cơ bản là không làm phát sinh hiệu lực pháp lý của giao dịch đã xác lập."
+  ],
+  "k": "Giao dịch dân sự vô hiệu: không tuân thủ điều kiện có hiệu lực (Điều 117) → không làm phát sinh/thay đổi/chấm dứt quyền, nghĩa vụ dân sự.",
+  "law": "Không có (lý luận chung, Điều 122 Bộ luật Dân sự 2015).",
+  "ref": [
+   [
+    "DS1",
+    50
+   ]
+  ]
+ },
+ {
+  "id": "D89",
+  "ch": 3,
+  "tp": "Đại diện",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo bài giảng, \"đại diện\" trong quan hệ pháp luật dân sự được hiểu là gì?",
+  "o": [
+   "Là việc cá nhân, pháp nhân (người đại diện) nhân danh và vì lợi ích của cá nhân hoặc pháp nhân khác (người được đại diện) xác lập, thực hiện giao dịch dân sự.",
+   "Là việc một cá nhân tự mình xác lập, thực hiện giao dịch dân sự nhân danh chính bản thân mình.",
+   "Là việc Nhà nước cử cán bộ giám sát mọi giao dịch dân sự của công dân.",
+   "Là việc Tòa án chỉ định người quản lý tài sản tranh chấp trong một vụ án dân sự."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"2.5. CHẾ ĐỊNH ĐẠI DIỆN - Đại diện là việc cá nhân, pháp nhân (người đại diện) nhân danh và vì lợi ích của cá nhân hoặc pháp nhân khác (người được đại diện) xác lập, thực hiện giao dịch dân sự.\"",
+  "w": [
+   "Đúng: bài giảng định nghĩa đúng khái niệm đại diện - người đại diện nhân danh và vì lợi ích người được đại diện để xác lập, thực hiện giao dịch dân sự.",
+   "Sai: nếu một người tự mình xác lập giao dịch nhân danh chính mình thì đó không phải là quan hệ đại diện (không có \"người được đại diện\" khác); đại diện đòi hỏi có hai chủ thể khác nhau - người đại diện và người được đại diện.",
+   "Sai: đại diện là quan hệ dân sự giữa các chủ thể tư (cá nhân, pháp nhân), không phải là hoạt động giám sát của Nhà nước đối với giao dịch dân sự của công dân.",
+   "Sai: việc Tòa án chỉ định người quản lý tài sản tranh chấp là một biện pháp tố tụng cụ thể trong giải quyết tranh chấp, không đồng nhất với khái niệm đại diện theo pháp luật dân sự."
+  ],
+  "k": "Đại diện: người đại diện nhân danh + vì lợi ích của người được đại diện, để xác lập/thực hiện giao dịch dân sự.",
+  "law": "Điều 134 Bộ luật Dân sự 2015.",
+  "ref": [
+   [
+    "DS1",
+    51
+   ]
+  ]
+ },
+ {
+  "id": "D90",
+  "ch": 3,
+  "tp": "Đại diện",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo bài giảng, đại diện trong quan hệ dân sự gồm những loại nào?",
+  "o": [
+   "Đại diện theo pháp luật và đại diện theo ủy quyền.",
+   "Đại diện theo hợp đồng lao động và đại diện theo hợp đồng thương mại.",
+   "Chỉ có một loại đại diện duy nhất là đại diện theo ủy quyền.",
+   "Đại diện theo quyết định của Tòa án và đại diện theo quyết định của Viện kiểm sát."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"Gồm: đại diện theo pháp luật, đại diện theo ủy quyền.\"",
+  "w": [
+   "Đúng: slide xác định đúng hai loại đại diện trong quan hệ pháp luật dân sự.",
+   "Sai: đây không phải cách phân loại đại diện theo pháp luật dân sự được nêu trong bài giảng; \"đại diện theo hợp đồng lao động/thương mại\" không phải là thuật ngữ pháp lý chính thức của chế định đại diện trong BLDS.",
+   "Sai: bài giảng nêu có 2 loại đại diện (theo pháp luật và theo ủy quyền), không chỉ có một loại duy nhất.",
+   "Sai: đại diện theo quyết định của Tòa án/Viện kiểm sát không phải là cách phân loại đại diện theo bài giảng; chế định đại diện dân sự chỉ gồm đại diện theo pháp luật và đại diện theo ủy quyền."
+  ],
+  "k": "2 loại đại diện: theo pháp luật (do luật quy định, ví dụ cha mẹ đại diện cho con chưa thành niên) và theo ủy quyền (do các bên thỏa thuận).",
+  "law": "Điều 135, 136, 138 Bộ luật Dân sự 2015.",
+  "ref": [
+   [
+    "DS1",
+    51
+   ]
+  ]
+ },
+ {
+  "id": "D91",
+  "ch": 3,
+  "tp": "Thời hạn, thời hiệu",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Phân biệt \"thời hạn\" và \"thời hiệu\" theo bài giảng như thế nào?",
+  "o": [
+   "Thời hạn là một khoảng thời gian được xác định từ thời điểm này đến thời điểm khác; thời hiệu là thời hạn do luật quy định mà khi kết thúc thời hạn đó thì phát sinh hậu quả pháp lý đối với chủ thể theo điều kiện do luật quy định.",
+   "Thời hạn và thời hiệu là hai tên gọi khác nhau của cùng một khái niệm, không có sự phân biệt.",
+   "Thời hạn chỉ do luật quy định, còn thời hiệu hoàn toàn do các bên tự thỏa thuận.",
+   "Thời hạn chỉ áp dụng cho quan hệ thừa kế, còn thời hiệu chỉ áp dụng cho quan hệ hợp đồng."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"2.6. THỜI HẠN, THỜI HIỆU - Thời hạn là một khoảng thời gian được xác định từ thời điểm này đến thời điểm khác. Thời hiệu là thời hạn do luật quy định mà khi kết thúc thời hạn đó thì phát sinh hậu quả pháp lý đối với chủ thể theo điều kiện do luật quy định.\"",
+  "w": [
+   "Đúng: slide định nghĩa đúng và phân biệt rõ hai khái niệm thời hạn và thời hiệu.",
+   "Sai: đây là hai khái niệm khác nhau - thời hạn là khái niệm chung (khoảng thời gian xác định), còn thời hiệu là một loại thời hạn ĐẶC BIỆT gắn với hậu quả pháp lý do luật quy định khi kết thúc.",
+   "Sai: ngược lại, THỜI HIỆU mới là thời hạn DO LUẬT QUY ĐỊNH (không được các bên tự thỏa thuận thay đổi); còn THỜI HẠN nói chung có thể do luật định, do các bên thỏa thuận, hoặc do cơ quan có thẩm quyền xác định.",
+   "Sai: cả thời hạn và thời hiệu đều là khái niệm chung, được áp dụng trong nhiều loại quan hệ dân sự khác nhau (hợp đồng, thừa kế, sở hữu...), không giới hạn riêng cho một loại quan hệ cụ thể nào."
+  ],
+  "k": "Thời hạn: khoảng thời gian xác định (có thể do luật, do thỏa thuận, do cơ quan có thẩm quyền ấn định). Thời hiệu: một loại thời hạn ĐẶC BIỆT - chỉ do LUẬT quy định, kết thúc thì phát sinh hậu quả pháp lý.",
+  "law": "Điều 144, Điều 149 Bộ luật Dân sự 2015.",
+  "ref": [
+   [
+    "DS1",
+    52
+   ]
+  ]
+ },
+ {
+  "id": "D92",
+  "ch": 3,
+  "tp": "Thời hạn, thời hiệu",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Nhận định: \"Thời hiệu, cũng như thời hạn thông thường, có thể do các bên trong giao dịch dân sự tự do thỏa thuận, không bắt buộc phải theo luật định.\" Nhận định này ĐÚNG hay SAI?",
+  "o": [
+   "Sai, vì theo định nghĩa, thời hiệu PHẢI là thời hạn DO LUẬT QUY ĐỊNH, các bên không có quyền tự thỏa thuận thay đổi loại thời hạn mang bản chất thời hiệu.",
+   "Đúng, vì thời hiệu chỉ là một dạng thời hạn thông thường nên hoàn toàn có thể do các bên tự thỏa thuận như mọi thời hạn khác.",
+   "Đúng, vì pháp luật dân sự Việt Nam không có quy định nào về thời hiệu, chỉ có quy định về thời hạn.",
+   "Sai, nhưng chỉ vì thời hiệu luôn ngắn hơn thời hạn thông thường, không liên quan đến việc ai quy định."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Theo định nghĩa slide, thời hiệu là thời hạn DO LUẬT QUY ĐỊNH mà khi kết thúc thì phát sinh hậu quả pháp lý theo điều kiện luật định - khác với thời hạn nói chung (có thể do thỏa thuận của các bên, theo Điều 144 BLDS). Do đó các bên không có quyền tự do thỏa thuận thay đổi các thời hiệu luật định (như thời hiệu khởi kiện, thời hiệu thừa kế).",
+  "w": [
+   "Đúng: định nghĩa gốc xác định rõ thời hiệu là \"thời hạn DO LUẬT QUY ĐỊNH\" - đây là đặc trưng bắt buộc để phân biệt thời hiệu với thời hạn thông thường (vốn có thể do thỏa thuận); do đó nhận định cho rằng thời hiệu có thể tự do thỏa thuận là sai.",
+   "Sai: chính đặc điểm \"do luật quy định\" là điểm phân biệt thời hiệu với thời hạn thông thường; nếu thời hiệu có thể tự do thỏa thuận như thời hạn thông thường thì sẽ không còn ý nghĩa pháp lý đặc thù của nó (gắn với hậu quả pháp lý luật định).",
+   "Sai: Bộ luật Dân sự 2015 có hẳn một chương quy định về thời hiệu (ví dụ Điều 149 và các điều về thời hiệu khởi kiện, thời hiệu thừa kế tại Điều 623...), không phải \"không có quy định\".",
+   "Sai: lý do nhận định gốc sai không nằm ở độ dài ngắn của thời hiệu so với thời hạn, mà nằm ở chủ thể có quyền quy định (luật định, không phải thỏa thuận)."
+  ],
+  "k": "Thời hiệu luôn do LUẬT quy định (không thỏa thuận được); đây là điểm khác biệt cốt lõi với thời hạn thông thường.",
+  "law": "Điều 149 Bộ luật Dân sự 2015.",
+  "ref": [
+   [
+    "DS1",
+    52
+   ]
+  ]
+ },
+ {
+  "id": "D93",
+  "ch": 3,
+  "tp": "Tài sản",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo Điều 105 Bộ luật Dân sự 2015, tài sản bao gồm những loại nào?",
+  "o": [
+   "Vật, tiền, giấy tờ có giá và quyền tài sản.",
+   "Chỉ bao gồm vật hữu hình có thể cầm nắm được.",
+   "Chỉ bao gồm tiền và giấy tờ có giá, không bao gồm vật hay quyền tài sản.",
+   "Chỉ bao gồm bất động sản và động sản phải đăng ký quyền sở hữu."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Điều 105 BLDS 2015: \"1. Tài sản là vật, tiền, giấy tờ có giá và quyền tài sản.\"",
+  "w": [
+   "Đúng: Điều 105 BLDS 2015 quy định đúng 4 loại cấu thành khái niệm tài sản.",
+   "Sai: khái niệm tài sản theo luật không chỉ giới hạn ở vật hữu hình mà còn bao gồm tiền, giấy tờ có giá và quyền tài sản (có thể là tài sản vô hình).",
+   "Sai: khái niệm tài sản theo Điều 105 bao gồm cả vật và quyền tài sản, không chỉ giới hạn ở tiền và giấy tờ có giá.",
+   "Sai: khái niệm tài sản rộng hơn nhiều, bao gồm cả động sản không phải đăng ký quyền sở hữu, tiền, giấy tờ có giá và quyền tài sản, không chỉ giới hạn ở các tài sản phải đăng ký."
+  ],
+  "k": "Tài sản theo Điều 105 BLDS: vật + tiền + giấy tờ có giá + quyền tài sản.",
+  "law": "Điều 105 Bộ luật Dân sự 2015.",
+  "ref": [
+   [
+    "DS1",
+    43
+   ]
+  ]
+ },
+ {
+  "id": "D94",
+  "ch": 3,
+  "tp": "Tài sản",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Căn cứ để phân loại tài sản thành \"bất động sản\" và \"động sản\" theo bài giảng là gì?",
+  "o": [
+   "Bất động sản gồm đất đai, nhà và công trình xây dựng gắn liền với đất đai, tài sản khác gắn liền với nhà/công trình/đất đai, và tài sản khác do luật định; động sản là những tài sản không phải bất động sản.",
+   "Bất động sản là tài sản có giá trị trên 1 tỷ đồng, động sản là tài sản có giá trị dưới 1 tỷ đồng.",
+   "Bất động sản là tài sản thuộc sở hữu nhà nước, động sản là tài sản thuộc sở hữu tư nhân.",
+   "Bất động sản là tài sản hữu hình, động sản là tài sản vô hình, không có tài sản nào vừa hữu hình vừa thuộc nhóm còn lại."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"BẤT ĐỘNG SẢN: Đất đai; Nhà, công trình gắn liền với đất đai; Tài sản khác gắn liền với nhà, công trình xây dựng, đất đai; Tài sản khác.\" \"ĐỘNG SẢN: Là những tài sản không phải bất động sản.\"",
+  "w": [
+   "Đúng: slide xác định đúng tiêu chí phân loại - bất động sản gồm đất đai và các tài sản gắn liền với đất; động sản được định nghĩa bằng phương pháp loại trừ (không phải bất động sản).",
+   "Sai: giá trị bằng tiền không phải là căn cứ pháp lý để phân loại động sản/bất động sản; việc phân loại dựa trên tính chất gắn liền (hay không gắn liền) với đất đai.",
+   "Sai: hình thức sở hữu (nhà nước/tư nhân) không phải là căn cứ phân loại động sản/bất động sản; một tài sản có thể là bất động sản dù thuộc sở hữu tư nhân, hoặc là động sản dù thuộc sở hữu nhà nước.",
+   "Sai: cả bất động sản và động sản đều có thể là tài sản hữu hình (ví dụ nhà là bất động sản hữu hình, ô tô là động sản hữu hình); tiêu chí phân loại không dựa trên tính hữu hình/vô hình mà dựa trên việc có gắn liền với đất đai hay không."
+  ],
+  "k": "Bất động sản: đất đai + tài sản gắn liền với đất (nhà, công trình...) + tài sản khác do luật định. Động sản: định nghĩa bằng loại trừ (không phải bất động sản).",
+  "law": "Điều 107 Bộ luật Dân sự 2015.",
+  "ref": [
+   [
+    "DS1",
+    44
+   ],
+   [
+    "DS1",
+    46
+   ]
+  ]
+ },
+ {
+  "id": "D95",
+  "ch": 3,
+  "tp": "Tài sản",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo bài giảng, tài sản còn được phân loại theo những cặp tiêu chí nào khác (ngoài động sản/bất động sản)?",
+  "o": [
+   "Tài sản hiện có và tài sản hình thành trong tương lai; tài sản có đăng ký quyền sở hữu và tài sản không có đăng ký quyền sở hữu; tài sản tự do lưu thông, hạn chế lưu thông, cấm lưu thông.",
+   "Chỉ có duy nhất một cách phân loại là động sản và bất động sản, không có cách phân loại nào khác.",
+   "Tài sản của người lớn và tài sản của trẻ em, dựa trên độ tuổi chủ sở hữu.",
+   "Tài sản trong nước và tài sản ở nước ngoài, dựa trên vị trí địa lý duy nhất."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide trình bày các cách phân loại tài sản: \"Tài sản có đăng ký quyền sở hữu hoặc không có đăng ký quyền sở hữu; Tài sản tự do lưu thông; hạn chế lưu thông; cấm lưu thông\" và \"Tài sản hiện có và tài sản hình thành trong tương lai\", bên cạnh phân loại động sản/bất động sản và phân loại vật (vật chính/phụ, vật chia được/không chia được, vật tiêu hao/không tiêu hao, vật cùng loại/đặc định, vật đồng bộ).",
+  "w": [
+   "Đúng: slide liệt kê đúng các cách phân loại khác của tài sản ngoài động sản/bất động sản.",
+   "Sai: bài giảng trình bày nhiều cách phân loại tài sản khác nhau (theo thời điểm hình thành, theo đăng ký quyền sở hữu, theo khả năng lưu thông, theo vật chính/phụ...), không chỉ có cách phân loại động sản/bất động sản.",
+   "Sai: pháp luật dân sự không phân loại tài sản theo độ tuổi của chủ sở hữu; đây không phải là tiêu chí phân loại tài sản theo bài giảng.",
+   "Sai: mặc dù vị trí địa lý có thể liên quan đến một số vấn đề pháp lý khác (như thẩm quyền giải quyết tranh chấp), nhưng đây không phải là tiêu chí phân loại tài sản cơ bản mà bài giảng trình bày."
+  ],
+  "k": "Các cách phân loại tài sản: động sản/BĐS; hiện có/hình thành tương lai; có/không đăng ký quyền sở hữu; tự do/hạn chế/cấm lưu thông; và phân loại VẬT (chính-phụ, chia được-không chia được, tiêu hao-không tiêu hao, cùng loại-đặc định, đồng bộ).",
+  "law": "Bộ luật Dân sự 2015 (các quy định về phân loại tài sản, vật).",
+  "ref": [
+   [
+    "DS1",
+    42
+   ],
+   [
+    "DS1",
+    43
+   ]
+  ]
+ },
+ {
+  "id": "D96",
+  "ch": 3,
+  "tp": "Tài sản",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo bài giảng, \"vật đồng bộ\" là gì và được phân loại cùng nhóm với những cặp vật nào khác?",
+  "o": [
+   "Là một trong các cách phân loại vật, bên cạnh vật chính và vật phụ; vật chia được và vật không chia được; vật tiêu hao và vật không tiêu hao; vật cùng loại và vật đặc định.",
+   "Là loại vật duy nhất được pháp luật dân sự Việt Nam thừa nhận, không có cách phân loại vật nào khác.",
+   "Là một loại giấy tờ có giá, tương tự như cổ phiếu hoặc trái phiếu.",
+   "Là một loại quyền tài sản phát sinh từ hợp đồng vay tài sản."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"PHÂN LOẠI VẬT - Vật chính và vật phụ; vật chia được và vật không chia được; vật tiêu hao và vật không tiêu hao; vật cùng loại và vật đặc định; vật đồng bộ.\"",
+  "w": [
+   "Đúng: slide liệt kê \"vật đồng bộ\" là một trong năm cặp/khái niệm phân loại vật được bài giảng trình bày.",
+   "Sai: bài giảng trình bày tới 5 cách phân loại vật (vật chính-phụ, chia được-không chia được, tiêu hao-không tiêu hao, cùng loại-đặc định, đồng bộ), không chỉ có \"vật đồng bộ\" là cách phân loại duy nhất.",
+   "Sai: vật đồng bộ là một khái niệm thuộc phân loại VẬT (một loại tài sản hữu hình), hoàn toàn khác với giấy tờ có giá (như cổ phiếu, trái phiếu - một loại tài sản riêng theo Điều 105).",
+   "Sai: vật đồng bộ là một khái niệm về phân loại tài sản/vật, không phải là quyền tài sản phát sinh từ một loại hợp đồng cụ thể như hợp đồng vay."
+  ],
+  "k": "Phân loại vật (5 cặp/nhóm): chính-phụ; chia được-không chia được; tiêu hao-không tiêu hao; cùng loại-đặc định; đồng bộ.",
+  "law": "Bộ luật Dân sự 2015 (các quy định về vật).",
+  "ref": [
+   [
+    "DS1",
+    44
+   ]
+  ]
+ },
+ {
+  "id": "D97",
+  "ch": 3,
+  "tp": "Quyền đòi lại tài sản",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo bài giảng, quyền sở hữu đối với tài sản bao gồm những quyền năng nào?",
+  "o": [
+   "Quyền chiếm hữu, quyền sử dụng, quyền định đoạt.",
+   "Chỉ bao gồm quyền sử dụng duy nhất, không có quyền nào khác.",
+   "Quyền thừa kế và quyền tặng cho, không bao gồm quyền chiếm hữu hay sử dụng.",
+   "Quyền khởi kiện và quyền yêu cầu bồi thường thiệt hại."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"Khái niệm: Là các quyền năng cụ thể bao gồm quyền chiếm hữu, sử dụng, định đoạt tài sản của chủ sở hữu đối với tài sản thuộc quyền sở hữu hợp pháp của mình.\" (Điều 158 BLDS 2015).",
+  "w": [
+   "Đúng: slide định nghĩa đúng 3 quyền năng cấu thành quyền sở hữu theo Điều 158 BLDS 2015.",
+   "Sai: quyền sở hữu bao gồm đầy đủ 3 quyền năng: chiếm hữu, sử dụng, định đoạt, không chỉ riêng quyền sử dụng.",
+   "Sai: quyền thừa kế và quyền tặng cho là các QUYỀN CỤ THỂ phát sinh từ việc thực hiện quyền định đoạt tài sản, không phải là tên gọi của các quyền năng cấu thành quyền sở hữu.",
+   "Sai: quyền khởi kiện, quyền yêu cầu bồi thường thiệt hại là các quyền năng bảo vệ quyền sở hữu khi bị xâm phạm (theo Điều 164, 170), không phải là nội dung của khái niệm quyền sở hữu (vốn gồm chiếm hữu, sử dụng, định đoạt)."
+  ],
+  "k": "Quyền sở hữu = 3 quyền năng: chiếm hữu - sử dụng - định đoạt (Điều 158 BLDS 2015).",
+  "law": "Điều 158 Bộ luật Dân sự 2015.",
+  "ref": [
+   [
+    "DS1",
+    54
+   ],
+   [
+    "DS1",
+    55
+   ]
+  ]
+ },
+ {
+  "id": "D98",
+  "ch": 3,
+  "tp": "Quyền đòi lại tài sản",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo bài giảng, \"quyền sử dụng\" tài sản được hiểu như thế nào, và có giới hạn gì?",
+  "o": [
+   "Là quyền khai thác công dụng, hưởng hoa lợi, lợi tức từ tài sản; được sử dụng theo ý mình nhưng không được gây thiệt hại hoặc ảnh hưởng đến lợi ích của Nhà nước, công cộng, quyền và lợi ích của người khác.",
+   "Là quyền tuyệt đối, không có bất kỳ giới hạn nào, chủ sở hữu có thể sử dụng tài sản theo bất kỳ cách nào kể cả gây thiệt hại cho người khác.",
+   "Là quyền chuyển giao quyền sở hữu tài sản cho người khác hoặc từ bỏ quyền sở hữu đó.",
+   "Là quyền nắm giữ, chi phối tài sản một cách trực tiếp hoặc gián tiếp."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"QUYỀN SỬ DỤNG - Là quyền khai thác công dụng, hưởng hoa lợi, lợi tức từ tài sản. Được sử dụng tài sản theo ý mình nhưng không được gây thiệt hại hoặc làm ảnh hưởng đến lợi ích của nhà nước, công cộng, quyền và lợi ích của người khác.\"",
+  "w": [
+   "Đúng: slide định nghĩa đúng quyền sử dụng và giới hạn của nó (không gây thiệt hại/ảnh hưởng đến lợi ích Nhà nước, công cộng, người khác).",
+   "Sai: quyền sử dụng tài sản không phải quyền tuyệt đối vô giới hạn; slide nêu rõ giới hạn là \"không được gây thiệt hại hoặc làm ảnh hưởng đến lợi ích của nhà nước, công cộng, quyền và lợi ích của người khác\".",
+   "Sai: đây là định nghĩa của \"quyền định đoạt\", không phải quyền sử dụng; quyền định đoạt liên quan đến việc chuyển giao/từ bỏ quyền sở hữu, còn quyền sử dụng liên quan đến khai thác công dụng, hưởng hoa lợi/lợi tức.",
+   "Sai: đây là định nghĩa của \"quyền chiếm hữu\" (nắm giữ, chi phối tài sản), khác với quyền sử dụng (khai thác công dụng, hưởng hoa lợi/lợi tức)."
+  ],
+  "k": "Quyền sử dụng: khai thác công dụng + hưởng hoa lợi/lợi tức, GIỚI HẠN bởi việc không gây thiệt hại/ảnh hưởng lợi ích NN, công cộng, người khác.",
+  "law": "Điều 189, 190 Bộ luật Dân sự 2015.",
+  "ref": [
+   [
+    "DS1",
+    57
+   ]
+  ]
+ },
+ {
+  "id": "D99",
+  "ch": 3,
+  "tp": "Quyền đòi lại tài sản",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo bài giảng, điều kiện để một chủ thể thực hiện \"quyền định đoạt\" đối với tài sản là gì?",
+  "o": [
+   "Có năng lực hành vi dân sự; nếu pháp luật có quy định về thủ tục định đoạt thì phải tuân theo thủ tục đó; người không phải là chủ sở hữu chỉ có quyền định đoạt tài sản theo ủy quyền của chủ sở hữu hoặc theo quy định pháp luật.",
+   "Chỉ cần là người đang trực tiếp nắm giữ tài sản trên thực tế, không cần bất kỳ điều kiện nào khác.",
+   "Chỉ chủ sở hữu từ đủ 18 tuổi trở lên mới có quyền định đoạt, không có ngoại lệ nào.",
+   "Quyền định đoạt chỉ áp dụng đối với bất động sản, không áp dụng đối với động sản."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"QUYỀN ĐỊNH ĐOẠT - Là quyền chuyển giao quyền sở hữu tài sản hoặc từ bỏ quyền sở hữu đó. Điều kiện định đoạt: + Có năng lực hành vi dân sự. + Nếu pháp luật có qui định về thủ tục định đoạt thì phải tuân theo thủ tục đó. + Người không phải là chủ sở hữu chỉ có quyền định đoạt TS theo ủy quyền của chủ sở hữu hoặc theo qui định pháp luật.\"",
+  "w": [
+   "Đúng: slide liệt kê đúng 3 điều kiện định đoạt tài sản.",
+   "Sai: việc đang nắm giữ tài sản trên thực tế (chiếm hữu) không đương nhiên tạo ra quyền định đoạt; người chiếm hữu không phải chủ sở hữu chỉ có quyền định đoạt khi có ủy quyền của chủ sở hữu hoặc theo quy định pháp luật.",
+   "Sai: điều kiện là có NĂNG LỰC HÀNH VI DÂN SỰ phù hợp (có thể bao gồm cả người chưa đủ 18 tuổi nhưng có NLHVDS phù hợp theo quy định, ví dụ tự định đoạt tài sản riêng trong phạm vi luật cho phép), không nhất thiết phải đủ 18 tuổi trong mọi trường hợp.",
+   "Sai: quyền định đoạt áp dụng cho mọi loại tài sản thuộc quyền sở hữu hợp pháp, bao gồm cả động sản và bất động sản, không giới hạn riêng cho bất động sản."
+  ],
+  "k": "Quyền định đoạt: chuyển giao QSH hoặc từ bỏ QSH. Điều kiện: có NLHVDS + tuân thủ thủ tục định đoạt nếu luật quy định + người không phải chủ sở hữu chỉ định đoạt khi được ủy quyền/luật cho phép.",
+  "law": "Điều 192, 193, 195 Bộ luật Dân sự 2015.",
+  "ref": [
+   [
+    "DS1",
+    58
+   ]
+  ]
+ },
+ {
+  "id": "D100",
+  "ch": 3,
+  "tp": "Quyền đòi lại tài sản",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Phân biệt \"chiếm hữu ngay tình\" và \"chiếm hữu không ngay tình\" theo Điều 180, 181 Bộ luật Dân sự 2015 như thế nào?",
+  "o": [
+   "Chiếm hữu ngay tình là việc chiếm hữu mà người chiếm hữu có căn cứ để tin rằng mình có quyền đối với tài sản đang chiếm hữu; chiếm hữu không ngay tình là việc chiếm hữu mà người chiếm hữu biết hoặc phải biết rằng mình không có quyền đối với tài sản đang chiếm hữu.",
+   "Chiếm hữu ngay tình chỉ áp dụng cho bất động sản, chiếm hữu không ngay tình chỉ áp dụng cho động sản.",
+   "Chiếm hữu ngay tình là chiếm hữu có đăng ký tại cơ quan nhà nước, chiếm hữu không ngay tình là chiếm hữu không đăng ký.",
+   "Chiếm hữu ngay tình và chiếm hữu không ngay tình là hai tên gọi khác nhau của cùng một khái niệm pháp lý."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Điều 180 BLDS 2015: \"Chiếm hữu ngay tình là việc chiếm hữu mà người chiếm hữu có căn cứ để tin rằng mình có quyền đối với tài sản đang chiếm hữu.\" Điều 181 BLDS 2015: \"Chiếm hữu không ngay tình là việc chiếm hữu mà người chiếm hữu biết hoặc phải biết rằng mình không có quyền đối với tài sản đang chiếm hữu.\"",
+  "w": [
+   "Đúng: Điều 180, 181 BLDS 2015 định nghĩa đúng và phân biệt rõ 2 khái niệm dựa trên nhận thức chủ quan của người chiếm hữu về quyền của mình đối với tài sản.",
+   "Sai: sự phân biệt ngay tình/không ngay tình không dựa trên loại tài sản (động sản/bất động sản) mà dựa trên YẾU TỐ NHẬN THỨC của người chiếm hữu về quyền của mình đối với tài sản đó.",
+   "Sai: việc đăng ký quyền sở hữu tại cơ quan nhà nước là một vấn đề khác (liên quan đến loại tài sản phải đăng ký hay không), không phải là tiêu chí phân biệt ngay tình/không ngay tình.",
+   "Sai: đây là hai khái niệm khác nhau, có hệ quả pháp lý khác nhau (ví dụ liên quan đến quyền đòi lại tài sản theo Điều 167, 168), không phải cùng một khái niệm."
+  ],
+  "k": "Chiếm hữu ngay tình: tin (có căn cứ) rằng mình có quyền đối với tài sản. Chiếm hữu không ngay tình: biết hoặc phải biết mình không có quyền.",
+  "law": "Điều 180, Điều 181 Bộ luật Dân sự 2015.",
+  "ref": [
+   [
+    "DS1",
+    60
+   ],
+   [
+    "DS1",
+    61
+   ]
+  ]
+ },
+ {
+  "id": "D101",
+  "ch": 3,
+  "tp": "Quyền đòi lại tài sản",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo Điều 165 Bộ luật Dân sự 2015, trường hợp nào sau đây được coi là \"chiếm hữu có căn cứ pháp luật\"?",
+  "o": [
+   "Người được chủ sở hữu ủy quyền quản lý tài sản.",
+   "Người trộm cắp tài sản của người khác rồi cất giữ tài sản đó.",
+   "Người nhặt được tài sản của người khác nhưng cố tình không trả lại và không khai báo.",
+   "Người chiếm đoạt tài sản thông qua hành vi lừa đảo."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Điều 165 BLDS 2015 liệt kê các trường hợp chiếm hữu có căn cứ pháp luật, bao gồm: a) Chủ sở hữu chiếm hữu tài sản; b) Người được chủ sở hữu ủy quyền quản lý tài sản; c) Người được chuyển giao quyền chiếm hữu qua giao dịch dân sự phù hợp quy định pháp luật; d), đ) người phát hiện và giữ tài sản vô chủ/bị đánh rơi/gia súc thất lạc theo đúng điều kiện luật định; e) trường hợp khác do pháp luật quy định.",
+  "w": [
+   "Đúng: điểm b khoản 1 Điều 165 BLDS 2015 liệt kê \"người được chủ sở hữu ủy quyền quản lý tài sản\" là một trong các trường hợp chiếm hữu có căn cứ pháp luật.",
+   "Sai: hành vi trộm cắp tài sản là chiếm hữu KHÔNG có căn cứ pháp luật (và không ngay tình, vì người trộm cắp biết rõ mình không có quyền đối với tài sản đó).",
+   "Sai: việc cố tình không trả lại, không khai báo tài sản nhặt được trái với quy định tại Điều 165 (vốn chỉ coi là có căn cứ pháp luật khi \"phù hợp với điều kiện theo quy định\" - bao gồm nghĩa vụ thông báo, giao nộp theo thủ tục luật định).",
+   "Sai: chiếm hữu tài sản có được thông qua hành vi lừa đảo (một loại tội phạm/hành vi trái pháp luật) không thuộc các trường hợp được liệt kê tại Điều 165 là chiếm hữu có căn cứ pháp luật."
+  ],
+  "k": "Chiếm hữu có căn cứ pháp luật (Điều 165): chủ sở hữu, người được ủy quyền quản lý, người nhận chuyển giao hợp pháp, người phát hiện/giữ tài sản vô chủ/thất lạc ĐÚNG điều kiện luật định - loại trừ các hành vi chiếm đoạt bất hợp pháp (trộm cắp, lừa đảo, cố tình không trả tài sản nhặt được).",
+  "law": "Điều 165 Bộ luật Dân sự 2015.",
+  "ref": [
+   [
+    "DS1",
+    59
+   ]
+  ]
+ },
+ {
+  "id": "D102",
+  "ch": 3,
+  "tp": "Quyền đòi lại tài sản",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo Điều 159 Bộ luật Dân sự 2015, \"quyền khác đối với tài sản\" là gì và bao gồm những quyền nào?",
+  "o": [
+   "Là quyền của chủ thể trực tiếp nắm giữ, chi phối tài sản thuộc quyền sở hữu của chủ thể khác; bao gồm quyền đối với bất động sản liền kề, quyền hưởng dụng, quyền bề mặt.",
+   "Là quyền sở hữu đầy đủ của chủ sở hữu đối với tài sản của chính mình, bao gồm chiếm hữu, sử dụng, định đoạt.",
+   "Là quyền của Nhà nước trưng thu tài sản của tổ chức, cá nhân trong mọi trường hợp.",
+   "Là quyền khởi kiện yêu cầu bồi thường thiệt hại ngoài hợp đồng."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Điều 159 BLDS 2015: \"1. Quyền khác đối với tài sản là quyền của chủ thể trực tiếp nắm giữ, chi phối tài sản thuộc quyền sở hữu của chủ thể khác. 2. Quyền khác đối với tài sản bao gồm: a) Quyền đối với bất động sản liền kề; b) Quyền hưởng dụng; c) Quyền bề mặt.\"",
+  "w": [
+   "Đúng: Điều 159 BLDS 2015 định nghĩa đúng khái niệm và liệt kê đủ 3 loại quyền khác đối với tài sản.",
+   "Sai: đây là định nghĩa của \"quyền sở hữu\" (Điều 158), khác với \"quyền khác đối với tài sản\" - vốn là quyền của một chủ thể KHÁC (không phải chủ sở hữu) đối với tài sản thuộc sở hữu của người khác.",
+   "Sai: quyền trưng thu/trưng mua tài sản của Nhà nước là một chế định riêng, có điều kiện và thủ tục pháp lý đặc thù (ví dụ liên quan an ninh, quốc phòng, tình trạng khẩn cấp), không đồng nhất với khái niệm \"quyền khác đối với tài sản\" theo Điều 159 BLDS.",
+   "Sai: quyền khởi kiện yêu cầu bồi thường thiệt hại là một quyền tố tụng/dân sự khác, không phải là nội dung của khái niệm \"quyền khác đối với tài sản\" (vốn là các quyền vật quyền hạn chế: liền kề, hưởng dụng, bề mặt)."
+  ],
+  "k": "Quyền khác đối với tài sản (Điều 159): chủ thể KHÔNG phải chủ sở hữu nhưng trực tiếp nắm giữ/chi phối tài sản thuộc sở hữu người khác; gồm 3 loại: quyền với BĐS liền kề, quyền hưởng dụng, quyền bề mặt.",
+  "law": "Điều 159 Bộ luật Dân sự 2015.",
+  "ref": [
+   [
+    "DS1",
+    69
+   ]
+  ]
+ },
+ {
+  "id": "D103",
+  "ch": 3,
+  "tp": "Quyền đòi lại tài sản",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Điểm khác biệt cơ bản giữa \"quyền sở hữu\" (Điều 158) và \"quyền khác đối với tài sản\" (Điều 159) là gì?",
+  "o": [
+   "Quyền sở hữu là quyền của chính chủ sở hữu đối với tài sản thuộc về mình (chiếm hữu, sử dụng, định đoạt); quyền khác đối với tài sản là quyền của một chủ thể KHÁC chủ sở hữu, được trực tiếp nắm giữ, chi phối tài sản thuộc sở hữu của người khác (quyền liền kề, hưởng dụng, bề mặt).",
+   "Quyền sở hữu chỉ áp dụng cho pháp nhân, quyền khác đối với tài sản chỉ áp dụng cho cá nhân.",
+   "Quyền sở hữu và quyền khác đối với tài sản là hai tên gọi của cùng một quyền, không có sự khác biệt về chủ thể hay nội dung.",
+   "Quyền sở hữu chỉ tồn tại đối với động sản, quyền khác đối với tài sản chỉ tồn tại đối với bất động sản."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Điều 158 BLDS 2015 (quyền sở hữu: chiếm hữu, sử dụng, định đoạt của CHỦ SỞ HỮU) và Điều 159 BLDS 2015 (quyền khác đối với tài sản: quyền của chủ thể TRỰC TIẾP nắm giữ, chi phối tài sản thuộc sở hữu của CHỦ THỂ KHÁC) thể hiện rõ sự khác biệt về vị trí chủ thể trong quan hệ với tài sản.",
+  "w": [
+   "Đúng: điểm khác biệt mấu chốt là CHỦ THỂ của quyền - quyền sở hữu thuộc về chính chủ sở hữu (quyền đầy đủ: chiếm hữu, sử dụng, định đoạt), còn quyền khác đối với tài sản thuộc về người KHÔNG phải chủ sở hữu nhưng vẫn được trực tiếp nắm giữ, chi phối (một phần) tài sản đó.",
+   "Sai: cả quyền sở hữu và quyền khác đối với tài sản đều có thể áp dụng cho cả cá nhân và pháp nhân là chủ thể, không có sự phân chia theo loại chủ thể như phương án nêu.",
+   "Sai: đây là hai khái niệm pháp lý khác nhau về bản chất (chủ thể, nội dung quyền năng), được quy định tại hai điều luật riêng biệt (Điều 158 và Điều 159 BLDS 2015).",
+   "Sai: cả quyền sở hữu và quyền khác đối với tài sản đều có thể tồn tại đối với cả động sản và bất động sản (ví dụ quyền đối với bất động sản liền kề là một loại quyền khác đối với tài sản áp dụng cho bất động sản, nhưng quyền hưởng dụng có thể áp dụng cho cả động sản và bất động sản), không có sự phân chia tuyệt đối như phương án nêu."
+  ],
+  "k": "Quyền sở hữu: quyền của CHÍNH chủ sở hữu (đầy đủ 3 quyền năng). Quyền khác đối với tài sản: quyền của người KHÔNG PHẢI chủ sở hữu, chỉ được nắm giữ/chi phối MỘT PHẦN quyền năng (liền kề, hưởng dụng, bề mặt).",
+  "law": "Điều 158, Điều 159 Bộ luật Dân sự 2015.",
+  "ref": [
+   [
+    "DS1",
+    54
+   ],
+   [
+    "DS1",
+    69
+   ]
+  ]
+ },
+ {
+  "id": "D104",
+  "ch": 3,
+  "tp": "Tài sản",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo bài giảng, \"nghĩa vụ\" trong quan hệ pháp luật dân sự được định nghĩa là gì?",
+  "o": [
+   "Là việc mà theo đó, một hoặc nhiều chủ thể phải chuyển giao vật, chuyển giao quyền, trả tiền hoặc giấy tờ có giá, thực hiện công việc hoặc không được thực hiện công việc nhất định vì lợi ích của một hoặc nhiều chủ thể khác.",
+   "Là quyền của chủ sở hữu được khai thác công dụng, hưởng hoa lợi, lợi tức từ tài sản của mình.",
+   "Là văn bản ghi nhận sự thỏa thuận giữa các bên về việc xác lập, thay đổi hoặc chấm dứt quyền, nghĩa vụ dân sự.",
+   "Là biện pháp cưỡng chế do Tòa án áp dụng đối với bên vi phạm hợp đồng."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"3.2. NGHĨA VỤ DÂN SỰ - Nghĩa vụ là việc mà theo đó, một hoặc nhiều chủ thể phải chuyển giao vật, chuyển giao quyền, trả tiền hoặc giấy tờ có giá, thực hiện công việc hoặc không được thực hiện công việc nhất định vì lợi ích của một hoặc nhiều chủ thể khác.\"",
+  "w": [
+   "Đúng: slide định nghĩa đúng khái niệm nghĩa vụ dân sự.",
+   "Sai: đây là định nghĩa của \"quyền sử dụng\" (một quyền năng của quyền sở hữu), không phải định nghĩa của \"nghĩa vụ\" (vốn là một bên phải thực hiện/không thực hiện hành vi vì lợi ích của chủ thể khác).",
+   "Sai: đây là định nghĩa của \"hợp đồng\" (Điều 385 BLDS), nghĩa vụ là nội dung phát sinh TỪ các căn cứ khác nhau (bao gồm cả hợp đồng), không đồng nhất với khái niệm hợp đồng.",
+   "Sai: nghĩa vụ dân sự là một quan hệ pháp luật xác định quyền, nghĩa vụ giữa các bên, không phải là \"biện pháp cưỡng chế\" do Tòa án áp dụng (biện pháp cưỡng chế thi hành án là vấn đề khác thuộc lĩnh vực tố tụng/thi hành án dân sự)."
+  ],
+  "k": "Nghĩa vụ dân sự: một/nhiều chủ thể phải làm/không làm một việc (chuyển giao vật/quyền/tiền/giấy tờ có giá, thực hiện hoặc không thực hiện công việc) vì lợi ích của chủ thể khác.",
+  "law": "Điều 274 Bộ luật Dân sự 2015.",
+  "ref": [
+   [
+    "DS1",
+    70
+   ]
+  ]
+ },
+ {
+  "id": "D105",
+  "ch": 3,
+  "tp": "Tài sản",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo bài giảng, \"đối tượng của nghĩa vụ\" là gì?",
+  "o": [
+   "Là tài sản, công việc phải thực hiện hoặc không được thực hiện.",
+   "Là chủ thể có quyền trong quan hệ nghĩa vụ (bên có quyền).",
+   "Là chủ thể có nghĩa vụ trong quan hệ nghĩa vụ (bên có nghĩa vụ).",
+   "Là bản án, quyết định của Tòa án xác nhận quan hệ nghĩa vụ giữa các bên."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"Đối tượng của nghĩa vụ: là tài sản, công việc phải thực hiện hoặc không được thực hiện.\"",
+  "w": [
+   "Đúng: slide xác định đúng đối tượng của nghĩa vụ là tài sản, công việc phải thực hiện hoặc không được thực hiện.",
+   "Sai: bên có quyền (chủ nợ) là một trong các CHỦ THỂ của quan hệ nghĩa vụ, không phải là \"đối tượng\" của nghĩa vụ (vốn là cái mà nghĩa vụ hướng tới - tài sản/công việc).",
+   "Sai: bên có nghĩa vụ (người thụ trái) cũng là một CHỦ THỂ của quan hệ nghĩa vụ, không phải là đối tượng của nghĩa vụ.",
+   "Sai: bản án, quyết định của Tòa án là văn bản xác nhận/giải quyết tranh chấp về nghĩa vụ (nếu có tranh chấp), không phải là \"đối tượng\" mà nghĩa vụ hướng tới."
+  ],
+  "k": "Đối tượng của nghĩa vụ = tài sản + công việc phải thực hiện/không được thực hiện (phân biệt với CHỦ THỂ của nghĩa vụ là bên có quyền và bên có nghĩa vụ).",
+  "law": "Điều 276 Bộ luật Dân sự 2015.",
+  "ref": [
+   [
+    "DS1",
+    70
+   ]
+  ]
+ },
+ {
+  "id": "D106",
+  "ch": 3,
+  "tp": "Tài sản",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo bài giảng, để bảo đảm thực hiện nghĩa vụ dân sự, các chủ thể có thể dùng những biện pháp nào?",
+  "o": [
+   "Cầm cố tài sản, thế chấp tài sản, đặt cọc, ký cược, ký quỹ, bảo lãnh, tín chấp, bảo lưu quyền sở hữu, cầm giữ tài sản và chế tài phạt vi phạm, bồi thường thiệt hại.",
+   "Chỉ duy nhất biện pháp cầm cố tài sản, không có biện pháp nào khác được pháp luật dân sự thừa nhận.",
+   "Chỉ các biện pháp hình sự như phạt tù, cải tạo không giam giữ.",
+   "Chỉ biện pháp khởi kiện ra Tòa án, không có biện pháp nào mang tính thỏa thuận giữa các bên."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"3.3. BẢO ĐẢM THỰC HIỆN NGHĨA VỤ DÂN SỰ - Để bảo đảm thực hiện nghĩa vụ thì các chủ thể dùng một trong các biện pháp: cầm cố tài sản, thế chấp tài sản, đặt cọc, kí cược, kí quỹ, bảo lãnh, tín chấp, bảo lưu, cầm giữ và chế tài phạt vi phạm, bồi thường thiệt hại.\"",
+  "w": [
+   "Đúng: slide liệt kê đầy đủ các biện pháp bảo đảm thực hiện nghĩa vụ dân sự theo bài giảng.",
+   "Sai: pháp luật dân sự thừa nhận nhiều biện pháp bảo đảm khác nhau (cầm cố, thế chấp, đặt cọc, ký cược, ký quỹ, bảo lãnh, tín chấp, bảo lưu quyền sở hữu, cầm giữ tài sản...), không chỉ riêng cầm cố.",
+   "Sai: các biện pháp bảo đảm thực hiện nghĩa vụ DÂN SỰ là các biện pháp mang tính dân sự - tài sản (như cầm cố, thế chấp...), hoàn toàn khác với các hình phạt mang tính HÌNH SỰ (phạt tù, cải tạo không giam giữ - áp dụng cho người phạm tội).",
+   "Sai: các biện pháp bảo đảm (cầm cố, thế chấp, đặt cọc...) chính là các biện pháp MANG TÍNH THỎA THUẬN giữa các bên được xác lập TRƯỚC khi có tranh chấp, nhằm phòng ngừa rủi ro không thực hiện nghĩa vụ, khác với việc khởi kiện ra Tòa án (một biện pháp xử lý SAU KHI đã có vi phạm/tranh chấp)."
+  ],
+  "k": "Các biện pháp bảo đảm thực hiện nghĩa vụ dân sự: cầm cố - thế chấp - đặt cọc - ký cược - ký quỹ - bảo lãnh - tín chấp - bảo lưu quyền sở hữu - cầm giữ tài sản (+ chế tài phạt vi phạm, bồi thường thiệt hại).",
+  "law": "Điều 292 Bộ luật Dân sự 2015.",
+  "ref": [
+   [
+    "DS1",
+    71
+   ]
+  ]
+ },
+ {
+  "id": "D107",
+  "ch": 3,
+  "tp": "Tài sản",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo bài giảng, \"hợp đồng dân sự\" được định nghĩa là gì?",
+  "o": [
+   "Là sự thỏa thuận giữa các bên về việc xác lập, thay đổi hoặc chấm dứt quyền, nghĩa vụ dân sự.",
+   "Là quyết định đơn phương của một bên, không cần sự đồng ý của bên còn lại.",
+   "Là văn bản do cơ quan nhà nước có thẩm quyền ban hành để điều chỉnh quan hệ dân sự.",
+   "Là bản án của Tòa án giải quyết tranh chấp giữa các bên trong quan hệ dân sự."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"3.4. HỢP ĐỒNG DÂN SỰ - Hợp đồng là sự thỏa thuận giữa các bên về việc xác lập, thay đổi hoặc chấm dứt quyền, nghĩa vụ dân sự.\"",
+  "w": [
+   "Đúng: slide định nghĩa đúng khái niệm hợp đồng dân sự theo Điều 385 BLDS 2015.",
+   "Sai: hợp đồng, theo bản chất, là sự THỎA THUẬN giữa các bên (ít nhất hai bên cùng đồng ý), khác với hành vi pháp lý đơn phương (một bên tự mình xác lập mà không cần sự đồng ý của bên kia, ví dụ di chúc).",
+   "Sai: hợp đồng dân sự là kết quả của sự thỏa thuận giữa các CHỦ THỂ TƯ (cá nhân, pháp nhân) tham gia quan hệ dân sự, không phải là văn bản do cơ quan nhà nước ban hành (như luật, nghị định).",
+   "Sai: hợp đồng là sự thỏa thuận PHÁT SINH QUYỀN, NGHĨA VỤ giữa các bên trước khi có tranh chấp (nếu có); bản án của Tòa án chỉ là văn bản giải quyết khi có TRANH CHẤP xảy ra, không phải bản thân khái niệm hợp đồng."
+  ],
+  "k": "Hợp đồng dân sự = sự thỏa thuận giữa các bên về xác lập/thay đổi/chấm dứt quyền, nghĩa vụ dân sự (khác với hành vi pháp lý đơn phương như di chúc).",
+  "law": "Điều 385 Bộ luật Dân sự 2015.",
+  "ref": [
+   [
+    "DS1",
+    72
+   ]
+  ]
+ },
+ {
+  "id": "D108",
+  "ch": 3,
+  "tp": "Tài sản",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo bài giảng, trình tự xác lập, thực hiện hợp đồng dân sự thông thường trải qua các bước nào, và hợp đồng có hiệu lực từ thời điểm nào?",
+  "o": [
+   "Đề nghị giao kết hợp đồng và chấp nhận đề nghị giao kết hợp đồng; hợp đồng có hiệu lực từ thời điểm giao kết.",
+   "Chỉ cần một bên đơn phương tuyên bố ý chí của mình, không cần có sự chấp nhận của bên còn lại; hợp đồng có hiệu lực ngay khi tuyên bố.",
+   "Phải có quyết định phê duyệt của Ủy ban nhân dân cấp xã thì hợp đồng mới có hiệu lực.",
+   "Hợp đồng luôn chỉ có hiệu lực sau khi đã thực hiện xong toàn bộ nghĩa vụ của cả hai bên."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"Điều kiện có hiệu lực tại Điều 117 BLDS. Hình thức: lời nói, văn bản hoặc hành vi cụ thể. Trình tự xác lập, thực hiện hợp đồng: - Đề nghị giao kết hợp đồng và chấp nhận đề nghị giao kết hợp đồng. - Hợp đồng có hiệu lực từ thời điểm giao kết.\"",
+  "w": [
+   "Đúng: slide xác định đúng trình tự (đề nghị và chấp nhận đề nghị giao kết) và thời điểm có hiệu lực (từ thời điểm giao kết) của hợp đồng dân sự.",
+   "Sai: hợp đồng là sự THỎA THUẬN giữa các bên, đòi hỏi phải có cả đề nghị giao kết VÀ sự chấp nhận đề nghị đó từ phía bên kia, không thể chỉ dựa trên ý chí đơn phương của một bên.",
+   "Sai: hợp đồng dân sự thông thường có hiệu lực dựa trên sự thỏa thuận hợp pháp giữa các bên, không yêu cầu phải có quyết định phê duyệt của UBND cấp xã (trừ một số loại giao dịch đặc thù mà luật yêu cầu công chứng/chứng thực riêng).",
+   "Sai: slide nêu rõ \"Hợp đồng có hiệu lực từ thời điểm giao kết\" - tức là có hiệu lực pháp lý NGAY KHI CÁC BÊN ĐÃ THỎA THUẬN XONG (giao kết), không phải đợi đến khi đã thực hiện xong toàn bộ nghĩa vụ."
+  ],
+  "k": "Trình tự xác lập hợp đồng: đề nghị giao kết → chấp nhận đề nghị giao kết; hợp đồng có hiệu lực TỪ THỜI ĐIỂM GIAO KẾT (không phải từ khi thực hiện xong nghĩa vụ).",
+  "law": "Điều 386, Điều 400, Điều 401 Bộ luật Dân sự 2015.",
+  "ref": [
+   [
+    "DS1",
+    72
+   ]
+  ]
+ },
+ {
+  "id": "D109",
+  "ch": 3,
+  "tp": "Tài sản",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo bài giảng, \"trách nhiệm bồi thường thiệt hại ngoài hợp đồng\" được hiểu như thế nào?",
+  "o": [
+   "Là loại trách nhiệm bồi thường thiệt hại được hình thành giữa các chủ thể bất kỳ mà trước đó không có quan hệ hợp đồng, hoặc tuy có quan hệ hợp đồng nhưng hành vi gây thiệt hại không xuất phát từ việc thực hiện hợp đồng.",
+   "Chỉ áp dụng cho các bên đã ký kết hợp đồng với nhau và thiệt hại phát sinh từ chính việc thực hiện hợp đồng đó.",
+   "Là trách nhiệm hình sự áp dụng cho người gây thiệt hại, không mang bản chất dân sự.",
+   "Chỉ phát sinh khi có quyết định của cơ quan nhà nước có thẩm quyền công nhận thiệt hại."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"3.5. BỒI THƯỜNG THIỆT HẠI NGOÀI HỢP ĐỒNG - Trách nhiệm bồi thường thiệt hại ngoài hợp đồng là loại trách nhiệm bồi thường thiệt hại được hình thành giữa các chủ thể bất kỳ mà trước đó không có quan hệ hợp đồng hoặc tuy có quan hệ hợp đồng nhưng hành vi gây thiệt hại không xuất phát từ thực hiện hợp đồng.\"",
+  "w": [
+   "Đúng: slide định nghĩa đúng khái niệm trách nhiệm bồi thường thiệt hại ngoài hợp đồng.",
+   "Sai: đây chính là định nghĩa của trách nhiệm bồi thường thiệt hại TRONG hợp đồng (phát sinh từ việc vi phạm nghĩa vụ hợp đồng đã ký), khác với bồi thường thiệt hại NGOÀI hợp đồng (phát sinh khi không có quan hệ hợp đồng, hoặc có quan hệ hợp đồng nhưng thiệt hại không xuất phát từ việc thực hiện hợp đồng).",
+   "Sai: bồi thường thiệt hại ngoài hợp đồng là một chế định của pháp luật DÂN SỰ (nhằm khôi phục tình trạng tài sản/lợi ích bị xâm phạm), khác hẳn về bản chất với trách nhiệm HÌNH SỰ (nhằm trừng trị người phạm tội, do Nhà nước áp dụng).",
+   "Sai: trách nhiệm bồi thường thiệt hại ngoài hợp đồng phát sinh khi có đủ căn cứ theo luật định (có thiệt hại, có hành vi gây thiệt hại, có mối quan hệ nhân quả), không phụ thuộc vào việc phải có quyết định công nhận của cơ quan nhà nước mới phát sinh."
+  ],
+  "k": "Bồi thường thiệt hại ngoài hợp đồng: không có quan hệ hợp đồng TRƯỚC ĐÓ, HOẶC có quan hệ hợp đồng nhưng thiệt hại không xuất phát từ việc thực hiện hợp đồng đó.",
+  "law": "Điều 584 Bộ luật Dân sự 2015.",
+  "ref": [
+   [
+    "DS1",
+    73
+   ]
+  ]
+ },
+ {
+  "id": "D110",
+  "ch": 3,
+  "tp": "Tài sản",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo bài giảng, căn cứ phát sinh trách nhiệm bồi thường thiệt hại ngoài hợp đồng gồm những yếu tố nào?",
+  "o": [
+   "Có thiệt hại thực tế xảy ra; có hành vi gây ra thiệt hại; có mối quan hệ nhân quả giữa hành vi và thiệt hại (lưu ý thêm yếu tố lỗi).",
+   "Chỉ cần có hành vi vi phạm pháp luật, không cần xét đến thiệt hại thực tế.",
+   "Chỉ cần có thiệt hại xảy ra, không cần xác định có hành vi gây ra thiệt hại đó hay không.",
+   "Chỉ cần bên bị thiệt hại nộp đơn khởi kiện ra Tòa án là đủ căn cứ phát sinh trách nhiệm bồi thường."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"CĂN CỨ PHÁT SINH TRÁCH NHIỆM BỒI THƯỜNG THIỆT HẠI NGOÀI HỢP ĐỒNG - (1) Có thiệt hại thực tế xảy ra. (2) Có hành vi gây ra thiệt hại. (3) Có mối quan hệ nhân quả giữa hành vi và thiệt hại. Lưu ý: yếu tố lỗi.\"",
+  "w": [
+   "Đúng: slide liệt kê đúng 3 căn cứ phát sinh trách nhiệm bồi thường thiệt hại ngoài hợp đồng, kèm lưu ý về yếu tố lỗi.",
+   "Sai: nếu chỉ có hành vi vi phạm mà KHÔNG CÓ THIỆT HẠI THỰC TẾ xảy ra thì không đủ căn cứ để phát sinh trách nhiệm BỒI THƯỜNG (bồi thường nhằm bù đắp thiệt hại thực tế đã xảy ra).",
+   "Sai: nếu chỉ có thiệt hại mà KHÔNG XÁC ĐỊNH ĐƯỢC HÀNH VI GÂY RA THIỆT HẠI (và mối quan hệ nhân quả) thì không đủ căn cứ để quy trách nhiệm bồi thường cho một chủ thể cụ thể.",
+   "Sai: việc khởi kiện ra Tòa án là một THỦ TỤC TỐ TỤNG để giải quyết khi có tranh chấp, không phải là CĂN CỨ PHÁP LÝ làm phát sinh trách nhiệm bồi thường (trách nhiệm phát sinh dựa trên các yếu tố thiệt hại, hành vi, quan hệ nhân quả)."
+  ],
+  "k": "3 căn cứ phát sinh trách nhiệm BTTH ngoài hợp đồng: thiệt hại thực tế + hành vi gây thiệt hại + quan hệ nhân quả (lưu ý thêm yếu tố lỗi).",
+  "law": "Điều 584 Bộ luật Dân sự 2015.",
+  "ref": [
+   [
+    "DS1",
+    74
+   ]
+  ]
+ },
+ {
+  "id": "D111",
+  "ch": 3,
+  "tp": "Tài sản",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo bài giảng, \"nguyên tắc bồi thường toàn bộ và kịp thời\" trong bồi thường thiệt hại ngoài hợp đồng được hiểu như thế nào?",
+  "o": [
+   "Các bên có thể thỏa thuận về mức bồi thường, hình thức bồi thường (bằng tiền, bằng hiện vật hoặc thực hiện công việc), phương thức bồi thường (một lần hoặc nhiều lần); nếu không thỏa thuận được thì căn cứ vào từng loại thiệt hại, mức độ đã xảy ra và mức độ lỗi.",
+   "Người gây thiệt hại luôn phải bồi thường gấp đôi giá trị thiệt hại thực tế đã xảy ra.",
+   "Bên bị thiệt hại không có quyền thỏa thuận về hình thức bồi thường, mọi việc đều do Tòa án quyết định.",
+   "Bồi thường chỉ có thể thực hiện một lần duy nhất bằng tiền mặt, không được thực hiện bằng hiện vật hoặc nhiều lần."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"- Một là, nguyên tắc bồi thường toàn bộ và kịp thời: + Các bên có thể thỏa thuận về mức bồi thường, hình thức bồi thường bằng tiền, bằng hiện vật hoặc thực hiện một công việc, phương thức bồi thường một lần hoặc nhiều lần. + Nếu không thoả thuận được thì phải căn cứ từng loại thiệt hại bao gồm những khoản nào và đã xảy ra là bao nhiêu, mức độ lỗi.\"",
+  "w": [
+   "Đúng: slide trình bày đúng nội dung nguyên tắc bồi thường toàn bộ và kịp thời - ưu tiên thỏa thuận về mức/hình thức/phương thức, nếu không thỏa thuận được thì căn cứ vào thiệt hại thực tế và mức độ lỗi.",
+   "Sai: nguyên tắc là bồi thường \"toàn bộ\" thiệt hại thực tế đã xảy ra (không hơn, không kém một cách tùy tiện), không phải bắt buộc \"gấp đôi\" giá trị thiệt hại.",
+   "Sai: nguyên tắc cho phép các bên THỎA THUẬN về mức bồi thường và hình thức bồi thường trước, chỉ khi không thỏa thuận được mới cần căn cứ vào các yếu tố luật định (bao gồm việc Tòa án có thể can thiệp giải quyết nếu có tranh chấp).",
+   "Sai: slide nêu rõ các bên có thể thỏa thuận hình thức bồi thường \"bằng tiền, bằng hiện vật hoặc thực hiện một công việc\" và phương thức \"một lần hoặc nhiều lần\", không giới hạn chỉ một lần bằng tiền mặt."
+  ],
+  "k": "Nguyên tắc bồi thường toàn bộ và kịp thời: ưu tiên THỎA THUẬN (mức, hình thức, phương thức); không thỏa thuận được → căn cứ loại thiệt hại, mức độ xảy ra, mức độ lỗi.",
+  "law": "Điều 585 Bộ luật Dân sự 2015.",
+  "ref": [
+   [
+    "DS1",
+    75
+   ]
+  ]
+ },
+ {
+  "id": "D112",
+  "ch": 3,
+  "tp": "Tài sản",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo bài giảng, nguyên tắc nào trong bồi thường thiệt hại ngoài hợp đồng cho phép GIẢM mức bồi thường, và điều kiện áp dụng là gì?",
+  "o": [
+   "Nguyên tắc cho phép giảm mức bồi thường khi không có lỗi hoặc lỗi vô ý gây thiệt hại, áp dụng khi đồng thời: (i) không có lỗi hoặc có lỗi vô ý mà gây thiệt hại; (ii) thiệt hại xảy ra quá lớn so với khả năng kinh tế trước mắt và lâu dài của người gây thiệt hại.",
+   "Mức bồi thường luôn được giảm 50% nếu người gây thiệt hại là người có thu nhập thấp, không cần xét thêm điều kiện nào khác.",
+   "Mức bồi thường chỉ được giảm khi người bị thiệt hại đồng thời có hành vi phạm tội hình sự.",
+   "Không có bất kỳ trường hợp nào được giảm mức bồi thường thiệt hại ngoài hợp đồng theo pháp luật dân sự Việt Nam."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"- Hai là, nguyên tắc cho phép giảm mức bồi thường khi không có lỗi hoặc lỗi vô ý gây thiệt hại. Người gây thiệt hại chỉ có thể được giảm mức bồi thường khi có đủ hai điều kiện song song với nhau: (i). Do không có lỗi hoặc có lỗi vô ý mà gây thiệt hại; (ii). Thiệt hại xảy ra quá lớn so với khả năng kinh tế trước mắt và lâu dài của người gây thiệt hại.\"",
+  "w": [
+   "Đúng: slide trình bày đúng nội dung và 2 điều kiện song song (phải có đủ cả hai) để được giảm mức bồi thường theo nguyên tắc thứ hai.",
+   "Sai: pháp luật không ấn định một tỷ lệ cố định \"50%\"; việc giảm mức bồi thường (nếu đủ điều kiện) do các bên thỏa thuận hoặc Tòa án xem xét quyết định dựa trên hoàn cảnh cụ thể, không có mức giảm cố định chỉ dựa trên thu nhập thấp.",
+   "Sai: điều kiện giảm mức bồi thường liên quan đến YẾU TỐ LỖI của NGƯỜI GÂY THIỆT HẠI (không có lỗi/lỗi vô ý) và KHẢ NĂNG KINH TẾ của người đó, không liên quan đến việc người bị thiệt hại có phạm tội hình sự hay không.",
+   "Sai: slide nêu rõ có \"nguyên tắc cho phép giảm mức bồi thường khi không có lỗi hoặc lỗi vô ý gây thiệt hại\" với điều kiện cụ thể, đây chính là một trong các nguyên tắc bồi thường thiệt hại ngoài hợp đồng được pháp luật dân sự Việt Nam thừa nhận."
+  ],
+  "k": "Nguyên tắc giảm mức bồi thường: cần ĐỦ ĐỒNG THỜI 2 điều kiện - (i) không lỗi/lỗi vô ý, (ii) thiệt hại quá lớn so với khả năng kinh tế của người gây thiệt hại.",
+  "law": "Khoản 2 Điều 585 Bộ luật Dân sự 2015.",
+  "ref": [
+   [
+    "DS1",
+    76
+   ]
+  ]
+ },
+ {
+  "id": "D113",
+  "ch": 3,
+  "tp": "Tài sản",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo bài giảng, các loại thiệt hại được xem xét bồi thường trong trách nhiệm bồi thường thiệt hại ngoài hợp đồng bao gồm những loại nào?",
+  "o": [
+   "Thiệt hại do tài sản bị xâm phạm; thiệt hại do sức khỏe bị xâm phạm; thiệt hại do tính mạng bị xâm phạm; thiệt hại do danh dự, nhân phẩm, uy tín bị xâm phạm; thiệt hại do thi thể bị xâm phạm; thiệt hại do mồ mả bị xâm phạm.",
+   "Chỉ duy nhất thiệt hại về tài sản, không bao gồm thiệt hại về sức khỏe, tính mạng hay danh dự.",
+   "Chỉ bao gồm thiệt hại về tinh thần, không bao gồm bất kỳ thiệt hại vật chất nào.",
+   "Chỉ bao gồm thiệt hại xảy ra đối với người có quan hệ hợp đồng với người gây thiệt hại."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"Xác định thiệt hại được bồi thường: Thiệt hại do tài sản bị xâm phạm; Thiệt hại do sức khỏe bị xâm phạm; Thiệt hại do tính mạng bị xâm phạm; Thiệt hại do danh dự, nhân phẩm, uy tín bị xâm phạm; Thiệt hại do thi thể bị xâm phạm; Thiệt hại do mồ mả bị xâm phạm.\"",
+  "w": [
+   "Đúng: slide liệt kê đầy đủ 6 loại thiệt hại được xác định bồi thường theo bài giảng.",
+   "Sai: pháp luật dân sự quy định việc xác định thiệt hại được bồi thường rất đa dạng, bao gồm cả thiệt hại về sức khỏe, tính mạng, danh dự/nhân phẩm/uy tín, thi thể, mồ mả, không chỉ giới hạn ở thiệt hại tài sản.",
+   "Sai: các loại thiệt hại được liệt kê bao gồm cả thiệt hại VẬT CHẤT (tài sản, sức khỏe, tính mạng) và thiệt hại mang tính TINH THẦN (danh dự, nhân phẩm, uy tín), không chỉ riêng thiệt hại tinh thần.",
+   "Sai: đây là đặc trưng của bồi thường thiệt hại NGOÀI hợp đồng - tức là áp dụng cho các chủ thể BẤT KỲ mà trước đó KHÔNG CÓ quan hệ hợp đồng (hoặc thiệt hại không xuất phát từ hợp đồng), không giới hạn chỉ cho người có quan hệ hợp đồng."
+  ],
+  "k": "6 loại thiệt hại được bồi thường: tài sản - sức khỏe - tính mạng - danh dự/nhân phẩm/uy tín - thi thể - mồ mả.",
+  "law": "Điều 589-594 Bộ luật Dân sự 2015.",
+  "ref": [
+   [
+    "DS1",
+    81
+   ]
+  ]
+ },
+ {
+  "id": "D114",
+  "ch": 3,
+  "tp": "Pháp nhân",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo Điều 84 Bộ luật Dân sự 2015, \"chi nhánh\" và \"văn phòng đại diện\" của pháp nhân có tư cách pháp nhân hay không?",
+  "o": [
+   "Không; chi nhánh, văn phòng đại diện là đơn vị phụ thuộc của pháp nhân, không có tư cách pháp nhân.",
+   "Có; chi nhánh, văn phòng đại diện là pháp nhân độc lập hoàn toàn với pháp nhân đã lập ra nó.",
+   "Chỉ chi nhánh có tư cách pháp nhân, văn phòng đại diện thì không.",
+   "Chỉ văn phòng đại diện có tư cách pháp nhân, chi nhánh thì không."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide (lưu ý tại mục 2.2 về pháp nhân): \"chi nhánh/văn phòng đại diện KHÔNG có tư cách pháp nhân, là đơn vị phụ thuộc\" (Điều 84 BLDS 2015).",
+  "w": [
+   "Đúng: Điều 84 BLDS 2015 quy định rõ chi nhánh, văn phòng đại diện là đơn vị phụ thuộc, không có tư cách pháp nhân.",
+   "Sai: chi nhánh, văn phòng đại diện không phải là pháp nhân độc lập; chúng là đơn vị PHỤ THUỘC, nhân danh pháp nhân đã lập ra (pháp nhân \"mẹ\") khi thực hiện nhiệm vụ.",
+   "Sai: cả chi nhánh và văn phòng đại diện ĐỀU không có tư cách pháp nhân, không chỉ riêng một trong hai.",
+   "Sai: cả chi nhánh và văn phòng đại diện ĐỀU không có tư cách pháp nhân theo Điều 84 BLDS 2015."
+  ],
+  "k": "Chi nhánh, văn phòng đại diện (Điều 84): đơn vị PHỤ THUỘC của pháp nhân, KHÔNG có tư cách pháp nhân riêng.",
+  "law": "Điều 84 Bộ luật Dân sự 2015.",
+  "ref": [
+   [
+    "DS1",
+    29
+   ]
+  ]
+ },
+ {
+  "id": "D115",
+  "ch": 3,
+  "tp": "Pháp nhân",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo Điều 87 Bộ luật Dân sự 2015, trách nhiệm dân sự của pháp nhân được xác định như thế nào?",
+  "o": [
+   "Pháp nhân phải chịu trách nhiệm dân sự bằng tài sản của mình; không chịu trách nhiệm thay cho người của pháp nhân đối với nghĩa vụ dân sự do người của pháp nhân xác lập, thực hiện không nhân danh pháp nhân, trừ trường hợp luật khác có quy định.",
+   "Pháp nhân luôn phải chịu trách nhiệm liên đới cùng với mọi thành viên của mình trong mọi trường hợp.",
+   "Thành viên của pháp nhân phải dùng tài sản cá nhân để chịu trách nhiệm thay cho pháp nhân trong mọi trường hợp.",
+   "Pháp nhân không bao giờ phải chịu trách nhiệm dân sự về bất kỳ nghĩa vụ nào."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Điều 87 BLDS 2015 (qua slide): \"pháp nhân chịu trách nhiệm bằng tài sản của mình, không chịu trách nhiệm thay cho người của pháp nhân và ngược lại, trừ luật khác quy định.\"",
+  "w": [
+   "Đúng: Điều 87 BLDS 2015 quy định đúng nguyên tắc trách nhiệm dân sự của pháp nhân - chịu trách nhiệm bằng tài sản của mình, không chịu trách nhiệm thay cho thành viên và ngược lại.",
+   "Sai: nguyên tắc chung là TÁCH BẠCH trách nhiệm - pháp nhân chịu trách nhiệm bằng tài sản của chính mình, KHÔNG đương nhiên chịu trách nhiệm liên đới với mọi thành viên trong mọi trường hợp (trừ khi luật khác quy định riêng).",
+   "Sai: nguyên tắc là pháp nhân chịu trách nhiệm dân sự BẰNG TÀI SẢN CỦA CHÍNH PHÁP NHÂN; thành viên của pháp nhân không đương nhiên phải dùng tài sản cá nhân để chịu trách nhiệm thay pháp nhân (đây chính là một trong những lợi ích cốt lõi của tư cách pháp nhân - tách bạch tài sản).",
+   "Sai: pháp nhân VẪN PHẢI chịu trách nhiệm dân sự bằng tài sản của mình đối với các nghĩa vụ dân sự phát sinh từ hoạt động của pháp nhân, không phải \"không bao giờ chịu trách nhiệm\"."
+  ],
+  "k": "Trách nhiệm dân sự của pháp nhân (Điều 87): chịu trách nhiệm bằng TÀI SẢN CỦA CHÍNH PHÁP NHÂN, tách bạch với trách nhiệm cá nhân của thành viên/người của pháp nhân (trừ luật khác quy định).",
+  "law": "Điều 87 Bộ luật Dân sự 2015.",
+  "ref": [
+   [
+    "DS1",
+    29
+   ],
+   [
+    "DS1",
+    30
+   ]
+  ]
+ },
+ {
+  "id": "D116",
+  "ch": 3,
+  "tp": "Pháp nhân",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo Điều 86 Bộ luật Dân sự 2015, năng lực chủ thể của pháp nhân (gồm năng lực pháp luật dân sự và năng lực hành vi dân sự) được xác định như thế nào?",
+  "o": [
+   "Năng lực pháp luật dân sự của pháp nhân phát sinh từ thời điểm được cơ quan nhà nước có thẩm quyền thành lập hoặc cho phép thành lập, chấm dứt kể từ thời điểm chấm dứt pháp nhân; pháp nhân thực hiện năng lực hành vi dân sự thông qua người đại diện theo pháp luật của mình.",
+   "Năng lực pháp luật dân sự của pháp nhân phát sinh từ khi cá nhân sáng lập pháp nhân đó đủ 18 tuổi.",
+   "Pháp nhân tự mình trực tiếp thực hiện mọi giao dịch mà không cần thông qua bất kỳ cá nhân đại diện nào.",
+   "Năng lực pháp luật dân sự của pháp nhân không bao giờ chấm dứt, kể cả khi pháp nhân đã giải thể."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Điều 86 BLDS 2015 (qua slide): \"năng lực chủ thể pháp nhân = NLPLDS (Điều 86, phát sinh khi thành lập/đăng ký, chấm dứt khi pháp nhân chấm dứt) + NLHVDS (qua người đại diện theo pháp luật).\"",
+  "w": [
+   "Đúng: Điều 86 BLDS 2015 quy định đúng thời điểm phát sinh/chấm dứt NLPLDS và cách thức pháp nhân thực hiện NLHVDS (thông qua người đại diện theo pháp luật).",
+   "Sai: thời điểm phát sinh năng lực pháp luật dân sự của pháp nhân gắn với thời điểm được CƠ QUAN NHÀ NƯỚC CÓ THẨM QUYỀN thành lập/cho phép thành lập (hoặc đăng ký theo Điều 82), không phụ thuộc vào độ tuổi của cá nhân sáng lập.",
+   "Sai: vì pháp nhân là một chủ thể pháp lý trừu tượng (không phải con người cụ thể), nó phải thực hiện NLHVDS thông qua NGƯỜI ĐẠI DIỆN THEO PHÁP LUẬT, không thể tự mình trực tiếp hành động như cá nhân.",
+   "Sai: năng lực pháp luật dân sự của pháp nhân CHẤM DỨT kể từ thời điểm pháp nhân chấm dứt (giải thể, phá sản...), không phải tồn tại vĩnh viễn."
+  ],
+  "k": "Năng lực chủ thể pháp nhân: NLPLDS (phát sinh khi thành lập/đăng ký - chấm dứt khi pháp nhân chấm dứt) + NLHVDS (thực hiện qua người đại diện theo pháp luật, không tự mình trực tiếp như cá nhân).",
+  "law": "Điều 86 Bộ luật Dân sự 2015.",
+  "ref": [
+   [
+    "DS1",
+    28
+   ],
+   [
+    "DS1",
+    29
+   ]
+  ]
+ },
+ {
+  "id": "D117",
+  "ch": 3,
+  "tp": "Pháp nhân",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo bài giảng, ngoài cá nhân và pháp nhân, pháp luật dân sự còn ghi nhận những chủ thể nào khác của quan hệ pháp luật dân sự?",
+  "o": [
+   "Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam, cơ quan nhà nước ở trung ương và địa phương; hộ gia đình, tổ hợp tác; tổ chức khác không có tư cách pháp nhân.",
+   "Chỉ có cá nhân và pháp nhân là hai loại chủ thể duy nhất của quan hệ pháp luật dân sự, không có chủ thể nào khác.",
+   "Chỉ các doanh nghiệp có vốn nhà nước mới được coi là chủ thể đặc biệt của quan hệ pháp luật dân sự.",
+   "Chỉ có tổ chức quốc tế mới được coi là chủ thể khác ngoài cá nhân và pháp nhân."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"Chủ thể khác (Nhà nước CHXHCNVN, cơ quan nhà nước TW/địa phương; hộ gia đình, tổ hợp tác; tổ chức khác không có tư cách pháp nhân).\"",
+  "w": [
+   "Đúng: slide xác định đúng các \"chủ thể khác\" của quan hệ pháp luật dân sự ngoài cá nhân và pháp nhân.",
+   "Sai: Bộ luật Dân sự 2015 (Phần thứ nhất, Chương VI) có hẳn các quy định riêng về sự tham gia của Nhà nước, hộ gia đình, tổ hợp tác và các tổ chức khác không có tư cách pháp nhân vào quan hệ dân sự, bên cạnh cá nhân và pháp nhân.",
+   "Sai: \"chủ thể khác\" theo bài giảng không giới hạn ở doanh nghiệp có vốn nhà nước mà bao gồm cả Nhà nước (với tư cách chủ thể đặc biệt), hộ gia đình, tổ hợp tác, tổ chức khác không có tư cách pháp nhân.",
+   "Sai: tổ chức quốc tế không phải là nội dung mà bài giảng đề cập trong phần \"chủ thể khác\" của quan hệ pháp luật dân sự Việt Nam; các chủ thể được nêu là Nhà nước, hộ gia đình, tổ hợp tác, tổ chức khác không có tư cách pháp nhân."
+  ],
+  "k": "Chủ thể khác của quan hệ PLDS (ngoài cá nhân, pháp nhân): Nhà nước CHXHCNVN/cơ quan nhà nước; hộ gia đình, tổ hợp tác; tổ chức khác không có tư cách pháp nhân.",
+  "law": "Bộ luật Dân sự 2015 (Chương VI về sự tham gia của Nhà nước, hộ gia đình, tổ hợp tác, tổ chức khác không có tư cách pháp nhân).",
+  "ref": [
+   [
+    "DS1",
+    32
+   ]
+  ]
+ },
+ {
+  "id": "D118",
+  "ch": 3,
+  "tp": "Pháp nhân",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Khi tham gia quan hệ dân sự, hộ gia đình, tổ hợp tác, tổ chức khác không có tư cách pháp nhân có đặc điểm pháp lý gì khác biệt so với pháp nhân?",
+  "o": [
+   "Các chủ thể này không có tư cách pháp nhân độc lập; việc xác định quyền, nghĩa vụ dân sự của các thành viên trong các chủ thể này được thực hiện theo quy định riêng của Bộ luật Dân sự, khác với cơ chế trách nhiệm tài sản độc lập, tự chịu trách nhiệm của pháp nhân.",
+   "Hộ gia đình, tổ hợp tác đương nhiên có đầy đủ tư cách pháp nhân như doanh nghiệp.",
+   "Hộ gia đình, tổ hợp tác không được phép tham gia bất kỳ quan hệ dân sự nào.",
+   "Tổ chức khác không có tư cách pháp nhân có địa vị pháp lý hoàn toàn giống với pháp nhân thương mại."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Việc Bộ luật Dân sự 2015 dành một chương riêng (Chương VI) quy định cách thức hộ gia đình, tổ hợp tác, tổ chức khác không có tư cách pháp nhân tham gia quan hệ dân sự cho thấy các chủ thể này không đáp ứng đủ 4 điều kiện của pháp nhân (Điều 74: thành lập hợp pháp, cơ cấu tổ chức, tài sản độc lập tự chịu trách nhiệm, nhân danh mình tham gia quan hệ pháp luật độc lập), nên cần cơ chế xác định quyền, nghĩa vụ riêng (thường gắn với các thành viên cụ thể).",
+  "w": [
+   "Đúng: đặc điểm cốt lõi phân biệt các chủ thể này với pháp nhân chính là việc KHÔNG có tư cách pháp nhân độc lập (không có tài sản độc lập, tự chịu trách nhiệm bằng tài sản của chính mình như pháp nhân theo Điều 74), nên việc xác định quyền, nghĩa vụ phải theo cơ chế riêng.",
+   "Sai: đây chính là điểm khác biệt mấu chốt - hộ gia đình, tổ hợp tác, tổ chức khác không có tư cách pháp nhân, do đó KHÔNG đáp ứng điều kiện độc lập về tài sản và tự chịu trách nhiệm như một pháp nhân theo Điều 74 BLDS.",
+   "Sai: Bộ luật Dân sự 2015 vẫn thừa nhận và có quy định riêng cho phép hộ gia đình, tổ hợp tác tham gia vào các quan hệ dân sự (ví dụ xác lập, thực hiện giao dịch dân sự), không phải \"không được phép tham gia\".",
+   "Sai: đây chính là điểm khác biệt về bản chất pháp lý - tổ chức không có tư cách pháp nhân không đáp ứng các điều kiện của một pháp nhân (theo Điều 74), nên địa vị pháp lý của nó khác với pháp nhân thương mại (vốn có đầy đủ 4 điều kiện pháp nhân)."
+  ],
+  "k": "Hộ gia đình, tổ hợp tác, tổ chức khác không tư cách pháp nhân: KHÔNG đáp ứng đủ điều kiện pháp nhân (Điều 74) → cơ chế xác định quyền, nghĩa vụ dân sự khác với pháp nhân (không có tài sản độc lập/tự chịu trách nhiệm như pháp nhân).",
+  "law": "Điều 74, Chương VI Bộ luật Dân sự 2015.",
+  "ref": [
+   [
+    "DS1",
+    32
+   ]
+  ]
+ },
+ {
+  "id": "D119",
+  "ch": 3,
+  "tp": "Tài sản",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo Điều 33 Luật Hôn nhân và gia đình năm 2014, tài sản chung của vợ chồng bao gồm những loại nào?",
+  "o": [
+   "Tài sản do vợ, chồng tạo ra, thu nhập do lao động, hoạt động sản xuất, kinh doanh, hoa lợi, lợi tức phát sinh từ tài sản riêng và thu nhập hợp pháp khác trong thời kỳ hôn nhân (trừ một số trường hợp luật định); tài sản được thừa kế chung, tặng cho chung; quyền sử dụng đất có được sau khi kết hôn (trừ trường hợp được thừa kế/tặng cho riêng hoặc có từ giao dịch bằng tài sản riêng).",
+   "Chỉ bao gồm tài sản mà vợ hoặc chồng có trước khi kết hôn.",
+   "Chỉ bao gồm tài sản do một bên vợ hoặc chồng được thừa kế riêng trong thời kỳ hôn nhân.",
+   "Chỉ bao gồm các khoản tiền lương của chồng, không bao gồm thu nhập của vợ."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Điều 33 Luật HN&GĐ 2014: \"Tài sản chung của vợ chồng gồm tài sản do vợ, chồng tạo ra, thu nhập do lao động, hoạt động sản xuất, kinh doanh, hoa lợi, lợi tức phát sinh từ tài sản riêng và thu nhập hợp pháp khác trong thời kỳ hôn nhân... tài sản mà vợ chồng được thừa kế chung hoặc được tặng cho chung và tài sản khác mà vợ chồng thỏa thuận là tài sản chung. Quyền sử dụng đất mà vợ, chồng có được sau khi kết hôn là tài sản chung của vợ chồng, trừ trường hợp vợ hoặc chồng được thừa kế riêng, được tặng cho riêng hoặc có được thông qua giao dịch bằng tài sản riêng.\" => Sở hữu chung hợp nhất.",
+  "w": [
+   "Đúng: Điều 33 Luật HN&GĐ 2014 quy định đúng và đầy đủ các loại tài sản cấu thành tài sản chung của vợ chồng.",
+   "Sai: tài sản mà mỗi người CÓ TRƯỚC KHI KẾT HÔN là TÀI SẢN RIÊNG theo Điều 43 Luật HN&GĐ, không phải tài sản chung.",
+   "Sai: tài sản được THỪA KẾ RIÊNG (chỉ dành cho một bên) là tài sản riêng theo Điều 43; chỉ tài sản được thừa kế CHUNG (cho cả hai vợ chồng) mới là tài sản chung theo Điều 33.",
+   "Sai: tài sản chung của vợ chồng bao gồm thu nhập do lao động của CẢ HAI BÊN (không phân biệt vợ hay chồng) trong thời kỳ hôn nhân, không chỉ giới hạn ở tiền lương của chồng."
+  ],
+  "k": "Tài sản chung vợ chồng (Điều 33): tài sản/thu nhập trong thời kỳ hôn nhân (trừ ngoại lệ) + thừa kế/tặng cho CHUNG + QSD đất có sau kết hôn (trừ thừa kế/tặng cho riêng hoặc từ TS riêng) → sở hữu chung hợp nhất.",
+  "law": "Điều 33 Luật Hôn nhân và gia đình 2014.",
+  "ref": [
+   [
+    "TK",
+    11
+   ]
+  ]
+ },
+ {
+  "id": "D120",
+  "ch": 3,
+  "tp": "Tài sản",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo Điều 43 Luật Hôn nhân và gia đình năm 2014, tài sản riêng của vợ, chồng bao gồm những loại nào?",
+  "o": [
+   "Tài sản mỗi người có trước khi kết hôn; tài sản được thừa kế riêng, tặng cho riêng trong thời kỳ hôn nhân; tài sản được chia riêng theo thỏa thuận; tài sản phục vụ nhu cầu thiết yếu và tài sản khác mà pháp luật quy định thuộc sở hữu riêng.",
+   "Chỉ bao gồm tài sản được tạo ra trong thời kỳ hôn nhân từ thu nhập lao động chung của hai vợ chồng.",
+   "Chỉ bao gồm quyền sử dụng đất có được sau khi kết hôn do mua chung bằng tiền tiết kiệm chung.",
+   "Tài sản riêng không bao giờ tồn tại trong chế độ hôn nhân theo pháp luật Việt Nam."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Điều 43 Luật HN&GĐ 2014: \"Tài sản riêng của vợ, chồng gồm tài sản mà mỗi người có trước khi kết hôn; tài sản được thừa kế riêng, được tặng cho riêng trong thời kỳ hôn nhân; tài sản được chia riêng cho vợ, chồng theo quy định...; tài sản phục vụ nhu cầu thiết yếu của vợ, chồng và tài sản khác mà theo quy định của pháp luật thuộc sở hữu riêng của vợ, chồng.\"",
+  "w": [
+   "Đúng: Điều 43 Luật HN&GĐ 2014 quy định đúng và đầy đủ các loại tài sản cấu thành tài sản riêng của vợ, chồng.",
+   "Sai: tài sản tạo ra từ thu nhập lao động CHUNG trong thời kỳ hôn nhân thuộc về TÀI SẢN CHUNG theo Điều 33, không phải tài sản riêng.",
+   "Sai: quyền sử dụng đất mua CHUNG bằng tiền tiết kiệm chung trong thời kỳ hôn nhân thuộc tài sản CHUNG theo Điều 33, không phải tài sản riêng.",
+   "Sai: pháp luật hôn nhân và gia đình Việt Nam (Điều 43 Luật HN&GĐ 2014) THỪA NHẬN và quy định rõ về tài sản riêng của vợ, chồng tồn tại song song với tài sản chung, không phải \"không bao giờ tồn tại\"."
+  ],
+  "k": "Tài sản riêng vợ chồng (Điều 43): có trước kết hôn + thừa kế/tặng cho RIÊNG + được chia riêng theo thỏa thuận + tài sản thiết yếu cá nhân + tài sản khác luật định.",
+  "law": "Điều 43 Luật Hôn nhân và gia đình 2014.",
+  "ref": [
+   [
+    "TK",
+    13
+   ]
+  ]
+ },
+ {
+  "id": "D121",
+  "ch": 3,
+  "tp": "Tài sản",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo Điều 109 Bộ luật Dân sự 2015, \"hoa lợi\" và \"lợi tức\" được định nghĩa như thế nào?",
+  "o": [
+   "Hoa lợi là sản vật tự nhiên mà tài sản mang lại; lợi tức là khoản lợi thu được từ việc khai thác tài sản.",
+   "Hoa lợi và lợi tức là hai tên gọi khác nhau của cùng một khái niệm, không có sự phân biệt.",
+   "Hoa lợi là khoản tiền lãi từ gửi tiết kiệm ngân hàng; lợi tức là tiền lương từ lao động.",
+   "Hoa lợi chỉ áp dụng cho bất động sản; lợi tức chỉ áp dụng cho động sản."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Điều 109 BLDS 2015: \"1. Hoa lợi là sản vật tự nhiên mà tài sản mang lại. 2. Lợi tức là khoản lợi thu được từ việc khai thác tài sản.\"",
+  "w": [
+   "Đúng: Điều 109 BLDS 2015 định nghĩa đúng và phân biệt rõ hai khái niệm hoa lợi và lợi tức.",
+   "Sai: đây là hai khái niệm khác nhau được quy định tại hai khoản riêng của Điều 109 - hoa lợi là SẢN VẬT TỰ NHIÊN, còn lợi tức là KHOẢN LỢI từ việc KHAI THÁC tài sản.",
+   "Sai: tiền lãi tiết kiệm ngân hàng và tiền lương không phải là định nghĩa chính xác của hoa lợi/lợi tức theo Điều 109 BLDS (vốn là sản vật tự nhiên tài sản mang lại và khoản lợi từ khai thác tài sản nói chung, có thể áp dụng cho nhiều loại tài sản khác nhau).",
+   "Sai: Điều 109 BLDS không phân biệt hoa lợi/lợi tức theo loại tài sản động sản/bất động sản; cả hai khái niệm đều có thể áp dụng cho nhiều loại tài sản khác nhau tùy vào bản chất phát sinh (sản vật tự nhiên hay khoản lợi từ khai thác)."
+  ],
+  "k": "Hoa lợi = sản vật tự nhiên tài sản mang lại (ví dụ: trái cây từ cây, con non từ vật nuôi). Lợi tức = khoản lợi từ khai thác tài sản (ví dụ: tiền cho thuê nhà).",
+  "law": "Điều 109 Bộ luật Dân sự 2015.",
+  "ref": [
+   [
+    "TK",
+    12
+   ]
+  ]
+ },
+ {
+  "id": "D122",
+  "ch": 3,
+  "tp": "Thừa kế theo pháp luật",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo Điều 71 Bộ luật Dân sự 2015, Tòa án có thể tuyên bố một người là đã chết trong những trường hợp nào?",
+  "o": [
+   "Sau 03 năm kể từ ngày quyết định tuyên bố mất tích có hiệu lực mà vẫn không có tin tức còn sống; biệt tích trong chiến tranh sau 05 năm kể từ khi chiến tranh kết thúc; bị tai nạn/thảm họa/thiên tai mà sau 02 năm kể từ ngày chấm dứt vẫn không có tin tức; biệt tích 05 năm liền trở lên không có tin tức.",
+   "Chỉ cần người thân khai báo với chính quyền địa phương rằng người đó đã chết, không cần bất kỳ điều kiện thời gian nào.",
+   "Chỉ áp dụng khi tìm thấy thi thể của người đó và có kết quả giám định ADN.",
+   "Không có bất kỳ quy định nào về tuyên bố một người đã chết trong pháp luật dân sự Việt Nam."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Điều 71 BLDS 2015 liệt kê 4 trường hợp: (a) sau 03 năm kể từ ngày quyết định tuyên bố mất tích có hiệu lực mà không có tin tức còn sống; (b) biệt tích trong chiến tranh sau 05 năm kể từ khi chiến tranh kết thúc; (c) bị tai nạn/thảm họa/thiên tai, sau 02 năm kể từ ngày chấm dứt vẫn không có tin tức; (d) biệt tích 05 năm liền trở lên không có tin tức.",
+  "w": [
+   "Đúng: Điều 71 BLDS 2015 liệt kê đúng 4 trường hợp Tòa án có thể ra quyết định tuyên bố một người là đã chết.",
+   "Sai: việc tuyên bố một người đã chết phải qua THỦ TỤC TỐ TỤNG tại Tòa án và phải đáp ứng các ĐIỀU KIỆN VỀ THỜI GIAN cụ thể theo luật định (ví dụ đủ 2, 3 hoặc 5 năm tùy trường hợp), không chỉ dựa trên lời khai của người thân mà không có điều kiện gì.",
+   "Sai: nếu đã tìm thấy thi thể và xác định được danh tính qua giám định thì đây là trường hợp \"chết thực tế\" (có giấy chứng tử theo thủ tục hộ tịch thông thường), khác với \"tuyên bố chết\" theo Điều 71 (áp dụng khi KHÔNG xác định được người đó còn sống hay đã chết, dựa trên các mốc thời gian biệt tích/mất tích).",
+   "Sai: Điều 71 Bộ luật Dân sự 2015 quy định cụ thể, chi tiết về các trường hợp và thủ tục tuyên bố một người là đã chết; đây là một chế định quan trọng, có liên quan trực tiếp đến việc xác định thời điểm mở thừa kế."
+  ],
+  "k": "Tuyên bố chết (Điều 71): 4 trường hợp theo mốc thời gian biệt tích/mất tích (3 năm sau mất tích / 5 năm sau chiến tranh / 2 năm sau tai nạn-thảm họa / 5 năm biệt tích) - liên quan trực tiếp đến xác định thời điểm mở thừa kế.",
+  "law": "Điều 71 Bộ luật Dân sự 2015.",
+  "ref": [
+   [
+    "DS1",
+    6
+   ]
+  ]
+ },
+ {
+  "id": "D123",
+  "ch": 3,
+  "tp": "Thừa kế theo pháp luật",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo bài giảng, có mấy quan điểm về việc \"di sản\" có bao gồm nghĩa vụ về tài sản của người chết hay không?",
+  "o": [
+   "Ba quan điểm: (1) di sản = tài sản + tất cả nghĩa vụ về tài sản của người chết; (2) di sản = tài sản + nghĩa vụ về tài sản trong phạm vi di sản người chết để lại; (3) di sản = tài sản của người chết để lại, không gồm nghĩa vụ.",
+   "Chỉ có một quan điểm duy nhất được pháp luật thừa nhận, không có tranh luận nào khác.",
+   "Di sản chắc chắn không bao giồm bất kỳ nghĩa vụ nào của người chết trong mọi trường hợp, không có quan điểm nào khác.",
+   "Di sản luôn bao gồm toàn bộ nghĩa vụ của người chết mà không có bất kỳ giới hạn nào về phạm vi."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"A3. DI SẢN THỪA KẾ - Nghĩa vụ: Di sản bao gồm nghĩa vụ của người để lại di sản hay không? QĐ1: Di sản = Tài sản + tất cả các nghĩa vụ về tài sản của người chết. QĐ2: Di sản = Tài sản + nghĩa vụ về tài sản trong phạm vi di sản của người chết để lại. QĐ3: Di sản = Tài sản của người chết để lại, không gồm nghĩa vụ.\"",
+  "w": [
+   "Đúng: slide trình bày đúng 3 quan điểm (QĐ1, QĐ2, QĐ3) về vấn đề này, cho thấy đây là một vấn đề lý luận còn có nhiều cách tiếp cận khác nhau.",
+   "Sai: slide đưa ra 3 quan điểm khác nhau về việc di sản có bao gồm nghĩa vụ hay không và bao gồm ở mức độ nào, cho thấy đây không phải là một vấn đề có duy nhất một quan điểm thống nhất.",
+   "Sai: có ít nhất 2 trong 3 quan điểm (QĐ1 và QĐ2) cho rằng di sản VẪN BAO GỒM nghĩa vụ về tài sản (ở mức độ khác nhau - toàn bộ hoặc trong phạm vi di sản), không phải \"chắc chắn không bao gồm bất kỳ nghĩa vụ nào\".",
+   "Sai: quan điểm thứ hai (QĐ2) giới hạn nghĩa vụ \"TRONG PHẠM VI DI SẢN\" người chết để lại (có giới hạn), không phải \"không có bất kỳ giới hạn nào về phạm vi\" như phương án nêu."
+  ],
+  "k": "3 quan điểm về di sản và nghĩa vụ: (1) tài sản + TOÀN BỘ nghĩa vụ; (2) tài sản + nghĩa vụ TRONG PHẠM VI di sản; (3) chỉ tài sản, KHÔNG gồm nghĩa vụ - vấn đề lý luận còn nhiều cách tiếp cận.",
+  "law": "Không có (vấn đề lý luận, liên hệ Điều 615 Bộ luật Dân sự 2015 về thực hiện nghĩa vụ tài sản do người chết để lại).",
+  "ref": [
+   [
+    "TK",
+    17
+   ]
+  ]
+ },
+ {
+  "id": "D124",
+  "ch": 3,
+  "tp": "Người không được quyền hưởng di sản",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo khoản 2 Điều 621 Bộ luật Dân sự 2015, người thuộc diện \"không được quyền hưởng di sản\" (ví dụ do ngược đãi nghiêm trọng người để lại di sản) có thể VẪN được hưởng di sản trong trường hợp nào?",
+  "o": [
+   "Nếu người để lại di sản đã biết hành vi của người đó mà vẫn cho họ hưởng di sản theo di chúc.",
+   "Không có bất kỳ trường hợp ngoại lệ nào; một khi đã thuộc diện bị tước quyền hưởng di sản thì vĩnh viễn không được hưởng dưới bất kỳ hình thức nào.",
+   "Nếu người đó nộp đơn xin lỗi công khai trước tòa án, không cần biết người để lại di sản có đồng ý hay không.",
+   "Nếu người đó là người thừa kế duy nhất ở hàng thừa kế thứ nhất, bất kể người để lại di sản có di chúc cho hưởng hay không."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Khoản 2 Điều 621 BLDS 2015: \"Những người quy định tại khoản 1 Điều này vẫn được hưởng di sản, nếu người để lại di sản đã biết hành vi của những người đó, nhưng vẫn cho họ hưởng di sản theo di chúc.\"",
+  "w": [
+   "Đúng: khoản 2 Điều 621 BLDS 2015 quy định ngoại lệ: người thuộc diện bị tước quyền hưởng di sản vẫn được hưởng nếu người để lại di sản đã biết hành vi của họ mà vẫn cho hưởng di sản theo di chúc.",
+   "Sai: luật có quy định ngoại lệ rõ ràng tại khoản 2 Điều 621 - không phải \"vĩnh viễn không được hưởng dưới bất kỳ hình thức nào\" như phương án nêu.",
+   "Sai: điều kiện để được hưởng lại di sản không phải là việc tự mình xin lỗi công khai trước tòa án mà phải dựa trên Ý CHÍ CỦA CHÍNH NGƯỜI ĐỂ LẠI DI SẢN (đã biết hành vi vi phạm mà vẫn quyết định cho hưởng theo di chúc).",
+   "Sai: việc là người thừa kế duy nhất ở hàng thừa kế thứ nhất không tự động khôi phục quyền hưởng di sản nếu thuộc diện bị tước quyền theo khoản 1 Điều 621; điều kiện duy nhất để khôi phục là ý chí của người để lại di sản thể hiện qua di chúc."
+  ],
+  "k": "Người bị tước quyền hưởng di sản (khoản 1 Điều 621) vẫn có thể được hưởng lại nếu người để lại di sản ĐÃ BIẾT hành vi đó mà VẪN cho hưởng theo di chúc (khoản 2).",
+  "law": "Khoản 2 Điều 621 Bộ luật Dân sự 2015.",
+  "ref": [
+   [
+    "TK",
+    21
+   ],
+   [
+    "TK",
+    22
+   ]
+  ]
+ },
+ {
+  "id": "D125",
+  "ch": 3,
+  "tp": "Quy định chung về thừa kế",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo Điều 645 Bộ luật Dân sự 2015, di sản dùng vào việc thờ cúng và di sản để di tặng có đặc điểm chung gì về nghĩa vụ tài sản?",
+  "o": [
+   "Không phải thực hiện nghĩa vụ về tài sản, trừ trường hợp toàn bộ di sản không đủ để thanh toán nghĩa vụ tài sản của người để lại di sản.",
+   "Luôn phải ưu tiên thanh toán toàn bộ nghĩa vụ tài sản của người chết trước khi được dùng vào việc thờ cúng hoặc di tặng.",
+   "Chỉ di sản dùng vào việc thờ cúng được miễn trừ nghĩa vụ, còn di sản để di tặng luôn phải gánh nghĩa vụ tài sản.",
+   "Chỉ di sản để di tặng được miễn trừ nghĩa vụ, còn di sản dùng vào việc thờ cúng luôn phải gánh nghĩa vụ tài sản."
+  ],
+  "a": 0,
+  "st": "v",
+  "e": "Slide: \"DI SẢN - Dùng thờ cúng: Không phải thực hiện nghĩa vụ trừ trường hợp tổng tài sản không đủ. Để di tặng: Không phải thực hiện nghĩa vụ.\" Cả hai loại di sản này đều được ưu tiên giữ nguyên mục đích sử dụng (thờ cúng/di tặng) và không bị dùng để thanh toán nghĩa vụ của người chết, trừ khi phần di sản còn lại không đủ để thanh toán.",
+  "w": [
+   "Đúng: slide xác định cả di sản dùng thờ cúng và di sản để di tặng đều \"không phải thực hiện nghĩa vụ\" trừ trường hợp tổng tài sản không đủ để thanh toán nghĩa vụ.",
+   "Sai: nguyên tắc chung là KHÔNG phải ưu tiên thanh toán nghĩa vụ đối với phần di sản dùng thờ cúng/di tặng, TRỪ KHI toàn bộ tài sản còn lại không đủ để thanh toán nghĩa vụ của người để lại di sản - đây là ngoại lệ, không phải nguyên tắc chung bắt buộc.",
+   "Sai: theo slide, CẢ HAI loại di sản (thờ cúng và di tặng) đều được áp dụng nguyên tắc miễn trừ nghĩa vụ như nhau (trừ ngoại lệ chung), không có sự phân biệt chỉ một loại được miễn trừ.",
+   "Sai: tương tự, CẢ HAI loại (thờ cúng và di tặng) đều cùng được áp dụng nguyên tắc miễn trừ nghĩa vụ như nhau, không phải chỉ riêng di tặng được miễn trừ còn thờ cúng thì không."
+  ],
+  "k": "Di sản dùng thờ cúng và di sản để di tặng: đều KHÔNG phải thực hiện nghĩa vụ tài sản của người chết, TRỪ KHI toàn bộ di sản còn lại không đủ để thanh toán nghĩa vụ đó.",
+  "law": "Điều 645, Điều 646 Bộ luật Dân sự 2015.",
+  "ref": [
+   [
+    "TK",
+    59
+   ],
+   [
+    "TK",
+    60
+   ]
+  ]
+ }
+]
